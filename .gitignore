@@ -1,0 +1,5 @@
+scripts/__pycache__/
+scripts/geocode_cache.json
+geocoding_report.csv
+*.pyc
+.DS_Store
