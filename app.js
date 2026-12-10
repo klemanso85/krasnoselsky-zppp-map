@@ -104,7 +104,7 @@
     return normalizeText(str)
       .replace(/\([^)]*\)/g, ' ')
       .replace(/[,.;]/g, ' ')
-      .replace(/(^|\s)(санкт-петербург|город|красное село|горелово|хвойный|торики|улица|ул|проспект|пр-т|пр|шоссе|ш|бульвар|б-р|переулок|пер|дом|д)(?=\s|$)/g, ' ')
+      .replace(/(^|\s)(санкт-петербург|город|улица|ул|проспект|пр-т|пр|шоссе|ш|бульвар|б-р|переулок|пер|дом|д)(?=\s|$)/g, ' ')
       .replace(/(^|\s)(корпус|корп|к)\s*(\d+)/g, '$1к$3')
       .replace(/(^|\s)(строение|стр|с)\s*(\d+)/g, '$1с$3')
       .replace(/(^|\s)(литера|литер|лит)\s+[а-яa-z0-9]+(?=\s|$)/g, ' ')
@@ -537,16 +537,17 @@
   }
 
   // Find shelters whose assignedHouses list includes the searched address
-  function findAssignedSheltersForLabel(label) {
+  function findAssignedSheltersForLabel(label, originLat, originLon) {
     const matched = new Set();
     const key = normalizeHouseMatchKey(label);
-    if (key.length < 4) return matched;
+    if (key.length < 4 || !/[а-яa-z]/.test(key)) return matched;
 
     for (const shelter of activeShelters) {
       if (!Array.isArray(shelter.assignedHouses)) continue;
+      if (haversineMeters(originLat, originLon, shelter.lat, shelter.lon) > 3000) continue;
       for (const h of shelter.assignedHouses) {
         const hk = normalizeHouseMatchKey(h.address);
-        if (hk && (hk === key || key.includes(hk) || hk.includes(key))) {
+        if (hk && hk.length >= 4 && /[а-яa-z]/.test(hk) && hk === key) {
           matched.add(shelter.id);
           break;
         }
@@ -562,7 +563,10 @@
       : options.warning || '';
 
     currentOrigin = { lat, lon, label, warning };
-    assignedShelterIds = findAssignedSheltersForLabel(label);
+    assignedShelterIds = findAssignedSheltersForLabel(label, lat, lon);
+    if (!options.preferredShelterId) {
+      selectedShelterId = null;
+    }
 
     originLayer.clearLayers();
     const pinEl = document.createElement('div');
@@ -618,11 +622,8 @@
       straightMeters: haversineMeters(currentOrigin.lat, currentOrigin.lon, s.lat, s.lon),
     }));
 
-    // Put assigned-by-plan shelters first, then sort by straight-line distance
-    withDist.sort((a, b) => {
-      if (a.isAssigned !== b.isAssigned) return a.isAssigned ? -1 : 1;
-      return a.straightMeters - b.straightMeters;
-    });
+    // Always sort strictly nearest-first so default route goes to the closest shelter
+    withDist.sort((a, b) => a.straightMeters - b.straightMeters);
 
     currentNearest = withDist.slice(0, 5);
 
