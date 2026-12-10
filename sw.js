@@ -1,8 +1,8 @@
 'use strict';
 
-const APP_CACHE = 'zppp-map-app-v2';
-const DATA_CACHE = 'zppp-map-data-v2';
-const TILE_CACHE = 'zppp-map-tiles-v2';
+const APP_CACHE = 'zppp-map-app-v3';
+const DATA_CACHE = 'zppp-map-data-v3';
+const TILE_CACHE = 'zppp-map-tiles-v3';
 const MAX_TILE_ENTRIES = 250;
 
 const APP_SHELL_ASSETS = [
@@ -10,7 +10,6 @@ const APP_SHELL_ASSETS = [
   './index.html',
   './styles.css',
   './app.js',
-  './editor.js',
   './manifest.webmanifest',
   './assets/favicon.svg',
   './assets/icon-192.png',
@@ -64,12 +63,11 @@ self.addEventListener('fetch', (event) => {
 
   const url = new URL(request.url);
 
-  // Skip external routing / geocoding / GitHub API calls from SW caching
+  // Skip external routing / geocoding calls from SW caching
   if (
     url.hostname === 'nominatim.openstreetmap.org' ||
     url.hostname === 'routing.openstreetmap.de' ||
-    url.hostname === 'router.project-osrm.org' ||
-    url.hostname === 'api.github.com'
+    url.hostname === 'router.project-osrm.org'
   ) {
     return;
   }

@@ -5,3 +5,4 @@ geocoding_report.csv
 *.pyc
 *.xlsx
 .DS_Store
+local-admin/

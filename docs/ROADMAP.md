@@ -10,7 +10,8 @@
   - быстрые переходы по микрорайонам, мобильная выдвижная панель (bottom sheet), закладка «Мой дом» (`localStorage`);
   - генератор печатной памятки с QR-кодом (`vendor/qrcode/qrcode.js` + `@media print`);
   - офлайн-работа через PWA (`manifest.webmanifest` + `sw.js`);
-  - оба сценария правки данных сотрудниками (Вариант А: синхронизация Google Таблицы по CSV + GitHub Actions; Вариант Б: встроенный редактор на карте `?editor=1`).
+  - публичный сайт работает строго в режиме только для чтения (read-only);
+  - редактирование данных вынесено из публичного сайта в локальный инструмент `local-admin/` (исключён из Git) и скрипт `scripts/sync_google_sheet.py`.
 
 ---
 
@@ -27,7 +28,7 @@
 - [ ] **Режим встраивания / Telegram Mini App:** поддержка параметра `?embed=1` (компактная шапка, адаптация под WebView Telegram).
 
 ### Этап 3 — Автоматизация и сопровождение
-- [x] **Редактирование сотрудниками (Вариант А + Вариант Б):** синхронизация с Google Таблицей (`scripts/sync_google_sheet.py`, `.github/workflows/sync-google-sheet.yml`) и визуальный редактор на карте (`?editor=1`, `editor.js`), описано в `docs/EDITING_GUIDE.md`.
+- [x] **Безопасность и сопровождение:** публичный интерфейс сделан строго read-only (`LICENSE` All Rights Reserved), визуальный редактор и инструкция перенесены в локальный непубликуемый каталог `local-admin/`, а синхронизация с Google Таблицей выполняется через `scripts/sync_google_sheet.py`.
 - [ ] **GitHub Actions CI:** автоматически запускать `scripts/validate_data.py`, `py_compile` и `node --check app.js` на каждый `push` и `pull_request`.
 - [x] **Генератор QR-листовок для подъездов:** встроенная кнопка «Памятка / Печать с QR» с локальным `vendor/qrcode/qrcode.js` и стилями `@media print`.
 

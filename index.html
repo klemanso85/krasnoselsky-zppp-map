@@ -45,8 +45,6 @@
             <strong>Офлайн-режим:</strong> поиск адресов и список укрытий работают без интернета.
           </div>
 
-          <div id="editor-bar" class="editor-bar" hidden></div>
-
           <div id="demo-banner" class="demo-banner" hidden>
             <strong>Демо-режим:</strong> показаны тестовые точки. Загрузите свой реестр через
             <button type="button" class="link-inline-btn" id="btn-open-csv-inline">кнопку «О карте / CSV»</button>.
@@ -217,14 +215,6 @@
         </section>
 
         <section class="dialog-block">
-          <h2>Для сотрудников: редактирование базы</h2>
-          <p class="muted-note">
-            Поддерживаются два способа обновления карты: через <strong>Google Таблицу</strong> (автосборка в GitHub Actions)
-            и через встроенный визуальный <a href="?editor=1" class="inline-link">режим редактора на карте (<code>?editor=1</code>)</a>.
-          </p>
-        </section>
-
-        <section class="dialog-block">
           <h2>Быстрая проверка своего CSV-файла в браузере</h2>
           <div class="csv-controls">
             <label for="csv-file-input" class="file-label">
@@ -272,6 +262,9 @@
             <li><strong>Охват базы:</strong> 761 укрытие и 15 680+ адресов района</li>
             <li><strong>Возможности:</strong> поиск ближайших 5 укрытий, пешие маршруты, переходы в Яндекс.Карты и 2ГИС, печатные QR-памятки и офлайн-режим</li>
           </ul>
+          <p class="muted-note">
+            <strong>© 2026 Александр Малышев. Все права защищены.</strong> Копирование, распространение и перепубликация материалов проекта без согласия автора запрещены.
+          </p>
         </div>
       </div>
 
@@ -303,19 +296,6 @@
           <button type="submit" value="close" class="btn-secondary">Закрыть</button>
         </form>
       </div>
-    </div>
-  </dialog>
-
-  <!-- Редактор объектов (активируется при ?editor=1) -->
-  <dialog id="editor-dialog" closedby="any" aria-labelledby="editor-dialog-title">
-    <div class="dialog-inner">
-      <div class="dialog-header">
-        <h1 id="editor-dialog-title">Редактирование укрытия</h1>
-        <form method="dialog">
-          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
-        </form>
-      </div>
-      <div class="dialog-body" id="editor-dialog-body"></div>
     </div>
   </dialog>
 

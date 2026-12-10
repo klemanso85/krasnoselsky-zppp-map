@@ -25,7 +25,6 @@ REQUIRED_FILES = [
     "index.html",
     "styles.css",
     "app.js",
-    "editor.js",
     "sw.js",
     "manifest.webmanifest",
     "assets/favicon.svg",

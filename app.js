@@ -74,12 +74,10 @@
   let activeSuggestionIndex = -1;
   let currentSuggestions = [];
   let toastTimer = null;
-  let isEditorMode = new URLSearchParams(window.location.search).get('editor') === '1';
 
   // DOM references
   const sidebarEl = document.getElementById('sidebar');
   const offlineBannerEl = document.getElementById('offline-banner');
-  const editorBarEl = document.getElementById('editor-bar');
   const demoBannerEl = document.getElementById('demo-banner');
   const addressForm = document.getElementById('address-form');
   const addressInput = document.getElementById('address-input');
@@ -111,7 +109,6 @@
   const authorDialog = document.getElementById('author-dialog');
   const printDialog = document.getElementById('print-dialog');
   const printSheetEl = document.getElementById('print-sheet');
-  const editorDialog = document.getElementById('editor-dialog');
   const csvFileInput = document.getElementById('csv-file-input');
   const csvStatusEl = document.getElementById('csv-status');
   const btnResetDemo = document.getElementById('btn-reset-demo');
@@ -694,15 +691,6 @@
     btnPrint.addEventListener('click', () => openPrintModal(shelter));
     actions.appendChild(btnPrint);
 
-    if (isEditorMode && window.ZPPP_EDITOR_API) {
-      const btnEdit = document.createElement('button');
-      btnEdit.type = 'button';
-      btnEdit.className = 'btn-route-local';
-      btnEdit.textContent = 'Редактировать';
-      btnEdit.addEventListener('click', () => window.ZPPP_EDITOR_API.openEditModal(shelter.id));
-      actions.appendChild(btnEdit);
-    }
-
     selectedShelterCardEl.appendChild(actions);
   }
 
@@ -793,15 +781,6 @@
     gisLink.textContent = '2ГИС';
     linksDiv.appendChild(gisLink);
 
-    if (isEditorMode && window.ZPPP_EDITOR_API) {
-      const editBtn = document.createElement('button');
-      editBtn.type = 'button';
-      editBtn.className = 'btn-route-local';
-      editBtn.textContent = 'Редактировать';
-      editBtn.addEventListener('click', () => window.ZPPP_EDITOR_API.openEditModal(shelter.id));
-      linksDiv.appendChild(editBtn);
-    }
-
     wrap.appendChild(linksDiv);
     return wrap;
   }
@@ -818,7 +797,6 @@
       const marker = L.marker([shelter.lat, shelter.lon], {
         icon: createShelterIcon(shelter.type, isSelected),
         title: shelter.address,
-        draggable: isEditorMode,
       });
 
       marker.bindPopup(() => createPopupNode(shelter), { maxWidth: 320 });
@@ -835,15 +813,6 @@
           syncUrlState();
         }
       });
-
-      if (isEditorMode) {
-        marker.on('dragend', () => {
-          if (window.ZPPP_EDITOR_API) {
-            const pos = marker.getLatLng();
-            window.ZPPP_EDITOR_API.onMarkerDragged(shelter.id, pos.lat, pos.lng);
-          }
-        });
-      }
 
       markerById.set(shelter.id, marker);
       markers.push(marker);
@@ -1472,12 +1441,9 @@
     submitAddressForm();
   });
 
-  // Map click -> editor add mode OR set origin
+  // Map click -> set origin
   map.on('click', (e) => {
     const { lat, lng } = e.latlng;
-    if (isEditorMode && window.ZPPP_EDITOR_API && window.ZPPP_EDITOR_API.handleMapClick(lat, lng)) {
-      return;
-    }
     setOrigin(lat, lng, `Точка на карте (${lat.toFixed(5)}, ${lng.toFixed(5)})`);
   });
 
@@ -1588,7 +1554,7 @@
   btnToggleSheet.addEventListener('click', () => toggleMobileSheet());
 
   // Dialog setup (Invoker fallback + Safari closedby="any" fallback + returnValue reset)
-  const allDialogs = [infoDialog, authorDialog, printDialog, editorDialog];
+  const allDialogs = [infoDialog, authorDialog, printDialog];
   if (!('commandForElement' in HTMLButtonElement.prototype)) {
     [btnInfo, btnInfoText].forEach((btn) => {
       btn.addEventListener('click', () => infoDialog.showModal());
@@ -1815,37 +1781,6 @@
     localAddresses = addresses;
 
     renderShelterMarkers();
-
-    if (isEditorMode) {
-      window.ZPPP_MAP_BRIDGE = {
-        TYPE_META,
-        editorBarEl,
-        editorDialog,
-        getShelters: () => activeShelters,
-        setShelters: (next) => {
-          activeShelters = next;
-          routeCache.clear();
-          renderShelterMarkers();
-          if (selectedShelterId) {
-            const found = activeShelters.find((s) => s.id === selectedShelterId);
-            renderSelectedShelterDetail(found || null);
-          }
-          if (currentOrigin) recomputeNearest(selectedShelterId);
-        },
-        selectShelter: (id) => {
-          const found = activeShelters.find((s) => s.id === id);
-          if (found) {
-            selectedShelterId = id;
-            updateMarkerSelectionVisuals();
-            renderSelectedShelterDetail(found);
-          }
-        },
-        showToast,
-      };
-      const script = document.createElement('script');
-      script.src = 'editor.js';
-      document.body.appendChild(script);
-    }
 
     // Restore state from URL parameters if present
     const params = new URLSearchParams(window.location.search);
