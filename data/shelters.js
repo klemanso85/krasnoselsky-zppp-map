@@ -2073,6 +2073,202 @@ window.SHELTERS_DATA = [
   },
   {
     "id": "ZPPP-0066",
+    "planNumber": "66",
+    "address": "Буденного проспект, дом 21, корпус 4, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 246,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 21, корп. 4, строение 1",
+        "count": 246
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.844863,
+    "lon": 30.097416
+  },
+  {
+    "id": "ZPPP-0067",
+    "planNumber": "67",
+    "address": "Буденного проспект, дом 23, корпус 1, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 131,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 1, строение 1",
+        "count": 131
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.847199,
+    "lon": 30.092477
+  },
+  {
+    "id": "ZPPP-0068",
+    "planNumber": "68",
+    "address": "Буденного проспект, дом 23, корпус 2, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 276,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 2, строение 1",
+        "count": 276
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.848468,
+    "lon": 30.094533
+  },
+  {
+    "id": "ZPPP-0069",
+    "planNumber": "69",
+    "address": "Буденного проспект, дом 23, корпус 3, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 213,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 3, строение 1",
+        "count": 213
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.849257,
+    "lon": 30.097137
+  },
+  {
+    "id": "ZPPP-0070",
+    "planNumber": "70",
+    "address": "Буденного проспект, дом 23, корпус 4, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 109,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 4, строение 1",
+        "count": 109
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.848104,
+    "lon": 30.097218
+  },
+  {
+    "id": "ZPPP-0071",
+    "planNumber": "71",
+    "address": "Буденного проспект, дом 23, корпус 5, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 192,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 5, строение 1",
+        "count": 192
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.846902,
+    "lon": 30.097299
+  },
+  {
+    "id": "ZPPP-0072",
+    "planNumber": "72",
+    "address": "Буденного проспект, дом 23, корпус 6, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 211,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Буденного проспект, д. 23, корп. 6, строение 1",
+        "count": 211
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.847704,
+    "lon": 30.094561
+  },
+  {
+    "id": "ZPPP-0073",
     "planNumber": "73",
     "address": "Буденного, проспект, дом 19, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -2100,7 +2296,7 @@ window.SHELTERS_DATA = [
     "lon": 30.092758
   },
   {
-    "id": "ZPPP-0067",
+    "id": "ZPPP-0074",
     "planNumber": "74",
     "address": "Буденного, проспект, дом 21, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -2128,7 +2324,7 @@ window.SHELTERS_DATA = [
     "lon": 30.092638
   },
   {
-    "id": "ZPPP-0068",
+    "id": "ZPPP-0075",
     "planNumber": "75",
     "address": "Ветеранов проспект, дом 122, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2168,7 +2364,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17889
   },
   {
-    "id": "ZPPP-0069",
+    "id": "ZPPP-0076",
     "planNumber": "76",
     "address": "Ветеранов проспект, дом 129, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2200,7 +2396,7 @@ window.SHELTERS_DATA = [
     "lon": 30.109399
   },
   {
-    "id": "ZPPP-0070",
+    "id": "ZPPP-0077",
     "planNumber": "77",
     "address": "Ветеранов проспект, дом 130, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2228,7 +2424,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171189
   },
   {
-    "id": "ZPPP-0071",
+    "id": "ZPPP-0078",
     "planNumber": "78",
     "address": "Ветеранов проспект, дом 131, литера А, пом 1-Н",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2257,7 +2453,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157424
   },
   {
-    "id": "ZPPP-0072",
+    "id": "ZPPP-0079",
     "planNumber": "79",
     "address": "Ветеранов проспект, дом 133, клрп. 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2289,7 +2485,7 @@ window.SHELTERS_DATA = [
     "lon": 30.155397
   },
   {
-    "id": "ZPPP-0073",
+    "id": "ZPPP-0080",
     "planNumber": "80",
     "address": "Ветеранов проспект, дом 135, корпус 3, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2317,7 +2513,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151788
   },
   {
-    "id": "ZPPP-0074",
+    "id": "ZPPP-0081",
     "planNumber": "81",
     "address": "Ветеранов проспект, дом 136, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2345,7 +2541,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171219
   },
   {
-    "id": "ZPPP-0075",
+    "id": "ZPPP-0082",
     "planNumber": "82",
     "address": "Ветеранов проспект, дом 139, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2373,7 +2569,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149169
   },
   {
-    "id": "ZPPP-0076",
+    "id": "ZPPP-0083",
     "planNumber": "83",
     "address": "Ветеранов проспект, дом 141, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2401,7 +2597,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145095
   },
   {
-    "id": "ZPPP-0077",
+    "id": "ZPPP-0084",
     "planNumber": "84",
     "address": "Ветеранов проспект, дом 142, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2433,7 +2629,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166899
   },
   {
-    "id": "ZPPP-0078",
+    "id": "ZPPP-0085",
     "planNumber": "85",
     "address": "Ветеранов проспект, дом 144/21, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2461,7 +2657,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158565
   },
   {
-    "id": "ZPPP-0079",
+    "id": "ZPPP-0086",
     "planNumber": "86",
     "address": "Ветеранов проспект, дом 146/22, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2489,7 +2685,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157182
   },
   {
-    "id": "ZPPP-0080",
+    "id": "ZPPP-0087",
     "planNumber": "87",
     "address": "Ветеранов проспект, дом 148, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2517,7 +2713,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154987
   },
   {
-    "id": "ZPPP-0081",
+    "id": "ZPPP-0088",
     "planNumber": "88",
     "address": "Ветеранов проспект, дом 150, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2545,7 +2741,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153904
   },
   {
-    "id": "ZPPP-0082",
+    "id": "ZPPP-0089",
     "planNumber": "89",
     "address": "Ветеранов проспект, дом 151, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2585,7 +2781,7 @@ window.SHELTERS_DATA = [
     "lon": 30.131305
   },
   {
-    "id": "ZPPP-0083",
+    "id": "ZPPP-0090",
     "planNumber": "90",
     "address": "Ветеранов проспект, дом 152, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2617,7 +2813,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153208
   },
   {
-    "id": "ZPPP-0084",
+    "id": "ZPPP-0091",
     "planNumber": "91",
     "address": "Ветеранов проспект, дом 152, корпус 3, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2645,7 +2841,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152493
   },
   {
-    "id": "ZPPP-0085",
+    "id": "ZPPP-0092",
     "planNumber": "92",
     "address": "Ветеранов проспект, дом 152, корпус 4, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2673,7 +2869,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151747
   },
   {
-    "id": "ZPPP-0086",
+    "id": "ZPPP-0093",
     "planNumber": "93",
     "address": "Ветеранов проспект, дом 152, корпус 5, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2701,7 +2897,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150981
   },
   {
-    "id": "ZPPP-0087",
+    "id": "ZPPP-0094",
     "planNumber": "94",
     "address": "Ветеранов проспект, дом 153, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2733,7 +2929,7 @@ window.SHELTERS_DATA = [
     "lon": 30.130917
   },
   {
-    "id": "ZPPP-0088",
+    "id": "ZPPP-0095",
     "planNumber": "95",
     "address": "Ветеранов проспект, дом 154, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2761,7 +2957,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151064
   },
   {
-    "id": "ZPPP-0089",
+    "id": "ZPPP-0096",
     "planNumber": "96",
     "address": "Ветеранов проспект, дом 156, литер А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2797,7 +2993,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150286
   },
   {
-    "id": "ZPPP-0090",
+    "id": "ZPPP-0097",
     "planNumber": "97",
     "address": "Ветеранов проспект, дом 158, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2825,7 +3021,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148879
   },
   {
-    "id": "ZPPP-0091",
+    "id": "ZPPP-0098",
     "planNumber": "98",
     "address": "Ветеранов проспект, дом 160, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2853,7 +3049,7 @@ window.SHELTERS_DATA = [
     "lon": 30.144337
   },
   {
-    "id": "ZPPP-0092",
+    "id": "ZPPP-0099",
     "planNumber": "99",
     "address": "Ветеранов проспект, дом 169, корпус 1, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2881,7 +3077,7 @@ window.SHELTERS_DATA = [
     "lon": 30.11412
   },
   {
-    "id": "ZPPP-0093",
+    "id": "ZPPP-0100",
     "planNumber": "100",
     "address": "Ветеранов проспект, дом 169, корпус 2, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2909,7 +3105,7 @@ window.SHELTERS_DATA = [
     "lon": 30.114365
   },
   {
-    "id": "ZPPP-0094",
+    "id": "ZPPP-0101",
     "planNumber": "101",
     "address": "Ветеранов проспект, дом 169, корпус 3, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2937,7 +3133,7 @@ window.SHELTERS_DATA = [
     "lon": 30.11462
   },
   {
-    "id": "ZPPP-0095",
+    "id": "ZPPP-0102",
     "planNumber": "102",
     "address": "Ветеранов проспект, дом 169, корпус 6, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2965,7 +3161,7 @@ window.SHELTERS_DATA = [
     "lon": 30.113926
   },
   {
-    "id": "ZPPP-0096",
+    "id": "ZPPP-0103",
     "planNumber": "103",
     "address": "Ветеранов проспект, дом 171, корпус 1, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -2993,7 +3189,7 @@ window.SHELTERS_DATA = [
     "lon": 30.111809
   },
   {
-    "id": "ZPPP-0097",
+    "id": "ZPPP-0104",
     "planNumber": "104",
     "address": "Ветеранов проспект, дом 171, корпус 2, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3021,7 +3217,7 @@ window.SHELTERS_DATA = [
     "lon": 30.111156
   },
   {
-    "id": "ZPPP-0098",
+    "id": "ZPPP-0105",
     "planNumber": "105",
     "address": "Ветеранов проспект, дом 171, корпус 4, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3049,7 +3245,7 @@ window.SHELTERS_DATA = [
     "lon": 30.111785
   },
   {
-    "id": "ZPPP-0099",
+    "id": "ZPPP-0106",
     "planNumber": "106",
     "address": "Ветеранов проспект, дом 171, корпус 5, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3077,7 +3273,7 @@ window.SHELTERS_DATA = [
     "lon": 30.112472
   },
   {
-    "id": "ZPPP-0100",
+    "id": "ZPPP-0107",
     "planNumber": "107",
     "address": "Ветеранов проспект, дом 173, корпус 1, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3105,7 +3301,7 @@ window.SHELTERS_DATA = [
     "lon": 30.108571
   },
   {
-    "id": "ZPPP-0101",
+    "id": "ZPPP-0108",
     "planNumber": "108",
     "address": "Ветеранов проспект, дом 173, корпус 7, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3133,7 +3329,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110431
   },
   {
-    "id": "ZPPP-0102",
+    "id": "ZPPP-0109",
     "planNumber": "109",
     "address": "Ветеранов проспект, дом 175, корпус 4, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3161,7 +3357,7 @@ window.SHELTERS_DATA = [
     "lon": 30.108052
   },
   {
-    "id": "ZPPP-0103",
+    "id": "ZPPP-0110",
     "planNumber": "110",
     "address": "Ветеранов проспект, дом 175, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3189,7 +3385,7 @@ window.SHELTERS_DATA = [
     "lon": 30.107876
   },
   {
-    "id": "ZPPP-0104",
+    "id": "ZPPP-0111",
     "planNumber": "111",
     "address": "Ветеранов проспект, дом 179, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3217,7 +3413,7 @@ window.SHELTERS_DATA = [
     "lon": 30.102355
   },
   {
-    "id": "ZPPP-0105",
+    "id": "ZPPP-0112",
     "planNumber": "112",
     "address": "Ветеранов проспект, дом 181, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3245,7 +3441,7 @@ window.SHELTERS_DATA = [
     "lon": 30.100953
   },
   {
-    "id": "ZPPP-0106",
+    "id": "ZPPP-0113",
     "planNumber": "113",
     "address": "Ветеранов проспект, дом 183, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3273,7 +3469,7 @@ window.SHELTERS_DATA = [
     "lon": 30.098914
   },
   {
-    "id": "ZPPP-0107",
+    "id": "ZPPP-0114",
     "planNumber": "114",
     "address": "Ветеранов проспект, дом 185, корпус 2, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3301,7 +3497,7 @@ window.SHELTERS_DATA = [
     "lon": 30.09717
   },
   {
-    "id": "ZPPP-0108",
+    "id": "ZPPP-0115",
     "planNumber": "115",
     "address": "Ветеранов проспект, дом 185, корпус 3, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3329,7 +3525,7 @@ window.SHELTERS_DATA = [
     "lon": 30.097073
   },
   {
-    "id": "ZPPP-0109",
+    "id": "ZPPP-0116",
     "planNumber": "116",
     "address": "Ветеранов проспект, дом 194, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3357,7 +3553,7 @@ window.SHELTERS_DATA = [
     "lon": 30.114288
   },
   {
-    "id": "ZPPP-0110",
+    "id": "ZPPP-0117",
     "planNumber": "117",
     "address": "Ветеранов проспект, дом 196, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3385,7 +3581,7 @@ window.SHELTERS_DATA = [
     "lon": 30.112535
   },
   {
-    "id": "ZPPP-0111",
+    "id": "ZPPP-0118",
     "planNumber": "118",
     "address": "Ветеранов проспект, дом 198, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3413,7 +3609,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110396
   },
   {
-    "id": "ZPPP-0112",
+    "id": "ZPPP-0119",
     "planNumber": "119",
     "address": "Ветеранов проспект, дом 200, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3441,7 +3637,7 @@ window.SHELTERS_DATA = [
     "lon": 30.108821
   },
   {
-    "id": "ZPPP-0113",
+    "id": "ZPPP-0120",
     "planNumber": "120",
     "address": "Ветеранов проспект, дом 202, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3469,7 +3665,7 @@ window.SHELTERS_DATA = [
     "lon": 30.107356
   },
   {
-    "id": "ZPPP-0114",
+    "id": "ZPPP-0121",
     "planNumber": "121",
     "address": "Ветеранов проспект, дом 204, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3497,7 +3693,7 @@ window.SHELTERS_DATA = [
     "lon": 30.105825
   },
   {
-    "id": "ZPPP-0115",
+    "id": "ZPPP-0122",
     "planNumber": "122",
     "address": "Ветеранов проспект, дом 206, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3525,7 +3721,7 @@ window.SHELTERS_DATA = [
     "lon": 30.104238
   },
   {
-    "id": "ZPPP-0116",
+    "id": "ZPPP-0123",
     "planNumber": "123",
     "address": "Ветеранов проспект, дом 210, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3553,7 +3749,7 @@ window.SHELTERS_DATA = [
     "lon": 30.100633
   },
   {
-    "id": "ZPPP-0117",
+    "id": "ZPPP-0124",
     "planNumber": "124",
     "address": "Ветеранов проспект, дом 212, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3581,7 +3777,7 @@ window.SHELTERS_DATA = [
     "lon": 30.099316
   },
   {
-    "id": "ZPPP-0118",
+    "id": "ZPPP-0125",
     "planNumber": "125",
     "address": "Ветеранов проспект, дом 214, строение 1",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -3609,7 +3805,7 @@ window.SHELTERS_DATA = [
     "lon": 30.09734
   },
   {
-    "id": "ZPPP-0119",
+    "id": "ZPPP-0126",
     "planNumber": "126",
     "address": "Владимира Пчелинцева улица, дом 3, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3637,7 +3833,7 @@ window.SHELTERS_DATA = [
     "lon": 30.109267
   },
   {
-    "id": "ZPPP-0120",
+    "id": "ZPPP-0127",
     "planNumber": "127",
     "address": "Владимира Пчелинцева улица, дом 4, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3665,7 +3861,7 @@ window.SHELTERS_DATA = [
     "lon": 30.11149
   },
   {
-    "id": "ZPPP-0121",
+    "id": "ZPPP-0128",
     "planNumber": "128",
     "address": "Владимира Пчелинцева улица, дом 5, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3693,7 +3889,7 @@ window.SHELTERS_DATA = [
     "lon": 30.108347
   },
   {
-    "id": "ZPPP-0122",
+    "id": "ZPPP-0129",
     "planNumber": "129",
     "address": "Владимира Пчелинцева улица, дом 6, корпус 2, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3721,7 +3917,7 @@ window.SHELTERS_DATA = [
     "lon": 30.112571
   },
   {
-    "id": "ZPPP-0123",
+    "id": "ZPPP-0130",
     "planNumber": "130",
     "address": "Владимира Пчелинцева улица, дом 6, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3749,7 +3945,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110565
   },
   {
-    "id": "ZPPP-0124",
+    "id": "ZPPP-0131",
     "planNumber": "131",
     "address": "Генерала Кравченко улица, дом 3, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3777,7 +3973,35 @@ window.SHELTERS_DATA = [
     "lon": 30.10349
   },
   {
-    "id": "ZPPP-0125",
+    "id": "ZPPP-0132",
+    "planNumber": "132",
+    "address": "Генерала Кравченко улица, дом 3, корпус 2, строение 1",
+    "districtPart": "Сергиево / Новосергиево",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 710,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Генерала Кравченко улица, д. 3, корп. 2, строение 1",
+        "count": 710
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.842864,
+    "lon": 30.101419
+  },
+  {
+    "id": "ZPPP-0133",
     "planNumber": "133",
     "address": "Генерала Кравченко улица, дом 5, корпус 2, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3805,7 +4029,7 @@ window.SHELTERS_DATA = [
     "lon": 30.10149
   },
   {
-    "id": "ZPPP-0126",
+    "id": "ZPPP-0134",
     "planNumber": "134",
     "address": "Генерала Кравченко улица, дом 7, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3833,7 +4057,7 @@ window.SHELTERS_DATA = [
     "lon": 30.103131
   },
   {
-    "id": "ZPPP-0127",
+    "id": "ZPPP-0135",
     "planNumber": "135",
     "address": "Генерала Кравченко улица, дом 7, корпус 3, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3861,7 +4085,7 @@ window.SHELTERS_DATA = [
     "lon": 30.099366
   },
   {
-    "id": "ZPPP-0128",
+    "id": "ZPPP-0136",
     "planNumber": "136",
     "address": "Генерала Кравченко улица, дом 8, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3889,7 +4113,7 @@ window.SHELTERS_DATA = [
     "lon": 30.104781
   },
   {
-    "id": "ZPPP-0129",
+    "id": "ZPPP-0137",
     "planNumber": "137",
     "address": "Генерала Кравченко улица, дом 9, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -3917,7 +4141,7 @@ window.SHELTERS_DATA = [
     "lon": 30.102941
   },
   {
-    "id": "ZPPP-0130",
+    "id": "ZPPP-0138",
     "planNumber": "138",
     "address": "Героев проспект, дом 18, строение 1",
     "districtPart": "Юго-Запад",
@@ -3945,7 +4169,7 @@ window.SHELTERS_DATA = [
     "lon": 30.168847
   },
   {
-    "id": "ZPPP-0131",
+    "id": "ZPPP-0139",
     "planNumber": "139",
     "address": "Героев проспект, дом 23, литера А",
     "districtPart": "Юго-Запад",
@@ -3973,7 +4197,7 @@ window.SHELTERS_DATA = [
     "lon": 30.161667
   },
   {
-    "id": "ZPPP-0132",
+    "id": "ZPPP-0140",
     "planNumber": "140",
     "address": "Героев проспект, дом 24, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -4001,7 +4225,7 @@ window.SHELTERS_DATA = [
     "lon": 30.164915
   },
   {
-    "id": "ZPPP-0133",
+    "id": "ZPPP-0141",
     "planNumber": "141",
     "address": "Героев проспект, дом 24, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -4029,7 +4253,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166575
   },
   {
-    "id": "ZPPP-0134",
+    "id": "ZPPP-0142",
     "planNumber": "142",
     "address": "Героев проспект, дом 25, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -4057,7 +4281,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160319
   },
   {
-    "id": "ZPPP-0135",
+    "id": "ZPPP-0143",
     "planNumber": "143",
     "address": "Героев проспект, дом 26, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -4085,7 +4309,7 @@ window.SHELTERS_DATA = [
     "lon": 30.1625
   },
   {
-    "id": "ZPPP-0136",
+    "id": "ZPPP-0144",
     "planNumber": "144",
     "address": "Героев проспект, дом 26, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -4113,7 +4337,7 @@ window.SHELTERS_DATA = [
     "lon": 30.164518
   },
   {
-    "id": "ZPPP-0137",
+    "id": "ZPPP-0145",
     "planNumber": "145",
     "address": "Героев проспект, дом 26, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -4141,7 +4365,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162715
   },
   {
-    "id": "ZPPP-0138",
+    "id": "ZPPP-0146",
     "planNumber": "146",
     "address": "Героев проспект, дом 27, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -4169,7 +4393,7 @@ window.SHELTERS_DATA = [
     "lon": 30.159054
   },
   {
-    "id": "ZPPP-0139",
+    "id": "ZPPP-0147",
     "planNumber": "147",
     "address": "Героев проспект, дом 30, строение 1",
     "districtPart": "Юго-Запад",
@@ -4197,7 +4421,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154446
   },
   {
-    "id": "ZPPP-0140",
+    "id": "ZPPP-0148",
     "planNumber": "148",
     "address": "Героев проспект, дом 31, строение 1",
     "districtPart": "Юго-Запад",
@@ -4225,7 +4449,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152632
   },
   {
-    "id": "ZPPP-0141",
+    "id": "ZPPP-0149",
     "planNumber": "149",
     "address": "Героев проспект, дом 32, строение 1",
     "districtPart": "Юго-Запад",
@@ -4253,7 +4477,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151992
   },
   {
-    "id": "ZPPP-0142",
+    "id": "ZPPP-0150",
     "planNumber": "150",
     "address": "Героев проспект, дом 33, строение 1",
     "districtPart": "Юго-Запад",
@@ -4281,7 +4505,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149552
   },
   {
-    "id": "ZPPP-0143",
+    "id": "ZPPP-0151",
     "planNumber": "151",
     "address": "Героев проспект, дом 34, строение 1",
     "districtPart": "Юго-Запад",
@@ -4309,7 +4533,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14923
   },
   {
-    "id": "ZPPP-0144",
+    "id": "ZPPP-0152",
     "planNumber": "152",
     "address": "Героев проспект, дом 35, строение 1",
     "districtPart": "Юго-Запад",
@@ -4337,7 +4561,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145543
   },
   {
-    "id": "ZPPP-0145",
+    "id": "ZPPP-0153",
     "planNumber": "153",
     "address": "Горелово, Коммунаров улица, дом 188, корпус 3, строение 1",
     "districtPart": "Горелово",
@@ -4377,7 +4601,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158096
   },
   {
-    "id": "ZPPP-0146",
+    "id": "ZPPP-0154",
     "planNumber": "154",
     "address": "Горелово, Коммунаров улица, дом 116, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -4405,7 +4629,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149299
   },
   {
-    "id": "ZPPP-0147",
+    "id": "ZPPP-0155",
     "planNumber": "155",
     "address": "Горелово, Коммунаров улица, дом 118, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -4433,7 +4657,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149586
   },
   {
-    "id": "ZPPP-0148",
+    "id": "ZPPP-0156",
     "planNumber": "156",
     "address": "Горелово, Коммунаров улица, дом 118, литера А",
     "districtPart": "Горелово",
@@ -4461,7 +4685,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150194
   },
   {
-    "id": "ZPPP-0149",
+    "id": "ZPPP-0157",
     "planNumber": "157",
     "address": "Горелово, Коммунаров улица, дом 114, литера А",
     "districtPart": "Горелово",
@@ -4489,7 +4713,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147567
   },
   {
-    "id": "ZPPP-0150",
+    "id": "ZPPP-0158",
     "planNumber": "158",
     "address": "Горелово, Коммунаров улица, дом 116, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -4517,7 +4741,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148455
   },
   {
-    "id": "ZPPP-0151",
+    "id": "ZPPP-0159",
     "planNumber": "159",
     "address": "Горелово, Коммунаров улица, дом 118, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -4545,7 +4769,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150633
   },
   {
-    "id": "ZPPP-0152",
+    "id": "ZPPP-0160",
     "planNumber": "160",
     "address": "Горелово, Коммунаров улица, дом 120, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -4573,7 +4797,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151623
   },
   {
-    "id": "ZPPP-0153",
+    "id": "ZPPP-0161",
     "planNumber": "161",
     "address": "Горелово, Коммунаров улица, дом 122, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -4601,7 +4825,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152207
   },
   {
-    "id": "ZPPP-0154",
+    "id": "ZPPP-0162",
     "planNumber": "162",
     "address": "Горелово, Коммунаров улица, дом 124, литера А",
     "districtPart": "Горелово",
@@ -4629,7 +4853,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152135
   },
   {
-    "id": "ZPPP-0155",
+    "id": "ZPPP-0163",
     "planNumber": "163",
     "address": "Горелово, Красносельское шоссе, 46 корпус 4, литера А",
     "districtPart": "Горелово",
@@ -4657,7 +4881,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150826
   },
   {
-    "id": "ZPPP-0156",
+    "id": "ZPPP-0164",
     "planNumber": "164",
     "address": "Горелово, Красносельское шоссе, дом 36, литера А",
     "districtPart": "Горелово",
@@ -4685,7 +4909,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147426
   },
   {
-    "id": "ZPPP-0157",
+    "id": "ZPPP-0165",
     "planNumber": "165",
     "address": "Горелово, Красносельское шоссе, дом 38, литера А",
     "districtPart": "Горелово",
@@ -4713,7 +4937,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145961
   },
   {
-    "id": "ZPPP-0158",
+    "id": "ZPPP-0166",
     "planNumber": "166",
     "address": "Горелово, Красносельское шоссе, дом 40, литера А",
     "districtPart": "Горелово",
@@ -4741,7 +4965,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145173
   },
   {
-    "id": "ZPPP-0159",
+    "id": "ZPPP-0167",
     "planNumber": "167",
     "address": "Горелово, Красносельское шоссе, дом 42, литера А",
     "districtPart": "Горелово",
@@ -4769,7 +4993,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146882
   },
   {
-    "id": "ZPPP-0160",
+    "id": "ZPPP-0168",
     "planNumber": "168",
     "address": "Горелово, Красносельское шоссе, дом 44, корпус 3, литера А",
     "districtPart": "Горелово",
@@ -4801,7 +5025,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14847
   },
   {
-    "id": "ZPPP-0161",
+    "id": "ZPPP-0169",
     "planNumber": "169",
     "address": "Горелово, Красносельское шоссе, дом 46, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -4829,7 +5053,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149645
   },
   {
-    "id": "ZPPP-0162",
+    "id": "ZPPP-0170",
     "planNumber": "170",
     "address": "Горелово, Красносельское шоссе, дом 46, корпус 3, литера А",
     "districtPart": "Горелово",
@@ -4861,7 +5085,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148366
   },
   {
-    "id": "ZPPP-0163",
+    "id": "ZPPP-0171",
     "planNumber": "171",
     "address": "Горелово, Красносельское шоссе, дом 48, литера А",
     "districtPart": "Горелово",
@@ -4889,7 +5113,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146723
   },
   {
-    "id": "ZPPP-0164",
+    "id": "ZPPP-0172",
     "planNumber": "172",
     "address": "Горелово, Красносельское шоссе, дом 52, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -4917,7 +5141,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150649
   },
   {
-    "id": "ZPPP-0165",
+    "id": "ZPPP-0173",
     "planNumber": "173",
     "address": "Горелово, Красносельское шоссе, дом 52, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -4945,7 +5169,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149626
   },
   {
-    "id": "ZPPP-0166",
+    "id": "ZPPP-0174",
     "planNumber": "174",
     "address": "Горелово, Красносельское шоссе, дом 52, корпус 3, литера А",
     "districtPart": "Горелово",
@@ -4973,7 +5197,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148777
   },
   {
-    "id": "ZPPP-0167",
+    "id": "ZPPP-0175",
     "planNumber": "175",
     "address": "Горелово, Красносельское шоссе, дом 54, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -5001,7 +5225,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151487
   },
   {
-    "id": "ZPPP-0168",
+    "id": "ZPPP-0176",
     "planNumber": "176",
     "address": "Горелово, Красносельское шоссе, дом 54, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -5033,7 +5257,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150042
   },
   {
-    "id": "ZPPP-0169",
+    "id": "ZPPP-0177",
     "planNumber": "177",
     "address": "Горелово, Красносельское шоссе, дом 54, корпус 4, литера А",
     "districtPart": "Горелово",
@@ -5069,7 +5293,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153167
   },
   {
-    "id": "ZPPP-0170",
+    "id": "ZPPP-0178",
     "planNumber": "178",
     "address": "Горелово, Красносельское шоссе, дом 56, корпус 1, литера А",
     "districtPart": "Горелово",
@@ -5097,7 +5321,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153136
   },
   {
-    "id": "ZPPP-0171",
+    "id": "ZPPP-0179",
     "planNumber": "179",
     "address": "Горелово, Красносельское шоссе, дом 56, корпус 2, литера А",
     "districtPart": "Горелово",
@@ -5125,7 +5349,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154342
   },
   {
-    "id": "ZPPP-0172",
+    "id": "ZPPP-0180",
     "planNumber": "180",
     "address": "Горелово, Красносельское шоссе, дом 56, корпус 3, литера А",
     "districtPart": "Горелово",
@@ -5153,7 +5377,7 @@ window.SHELTERS_DATA = [
     "lon": 30.155644
   },
   {
-    "id": "ZPPP-0173",
+    "id": "ZPPP-0181",
     "planNumber": "181",
     "address": "Горелово, Школьная улица, дом 43, литера А",
     "districtPart": "Горелово",
@@ -5181,7 +5405,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146386
   },
   {
-    "id": "ZPPP-0174",
+    "id": "ZPPP-0182",
     "planNumber": "182",
     "address": "город Красное Село, Ленина проспект, дом 69, литера А",
     "districtPart": "Красное Село",
@@ -5209,7 +5433,7 @@ window.SHELTERS_DATA = [
     "lon": 30.088409
   },
   {
-    "id": "ZPPP-0175",
+    "id": "ZPPP-0183",
     "planNumber": "183",
     "address": "город Красное Село, Ленина проспект, дом 90, литера А",
     "districtPart": "Красное Село",
@@ -5237,7 +5461,7 @@ window.SHELTERS_DATA = [
     "lon": 30.090514
   },
   {
-    "id": "ZPPP-0176",
+    "id": "ZPPP-0184",
     "planNumber": "184",
     "address": "город Красное Село, Гатчинское шоссе, дом 8, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -5265,7 +5489,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083577
   },
   {
-    "id": "ZPPP-0177",
+    "id": "ZPPP-0185",
     "planNumber": "185",
     "address": "город Красное Село, Гатчинское шоссе, дом 8, корпус 4, литера А",
     "districtPart": "Красное Село",
@@ -5293,7 +5517,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083412
   },
   {
-    "id": "ZPPP-0178",
+    "id": "ZPPP-0186",
     "planNumber": "186",
     "address": "город Красное Село, Гатчинское шоссе, дом 10 а, литера А (наемный дом социального использования)",
     "districtPart": "Красное Село",
@@ -5321,7 +5545,35 @@ window.SHELTERS_DATA = [
     "lon": 30.081096
   },
   {
-    "id": "ZPPP-0179",
+    "id": "ZPPP-0187",
+    "planNumber": "187",
+    "address": "город Красное Село, Гатчинское шоссе, дом 10 в, литера А (наемный дом социального использования)",
+    "districtPart": "Красное Село",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 92,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Красное Село, Гатчинское шоссе, д. 10 в, лит. А",
+        "count": 92
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.719932,
+    "lon": 30.08174
+  },
+  {
+    "id": "ZPPP-0188",
     "planNumber": "188",
     "address": "город Красное Село, Гатчинское шоссе, дом 11, литера А",
     "districtPart": "Красное Село",
@@ -5349,7 +5601,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078147
   },
   {
-    "id": "ZPPP-0180",
+    "id": "ZPPP-0189",
     "planNumber": "189",
     "address": "город Красное Село, Гатчинское шоссе, дом 12, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5377,7 +5629,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081269
   },
   {
-    "id": "ZPPP-0181",
+    "id": "ZPPP-0190",
     "planNumber": "190",
     "address": "город Красное Село, Гатчинское шоссе, дом 12, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5405,7 +5657,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082116
   },
   {
-    "id": "ZPPP-0182",
+    "id": "ZPPP-0191",
     "planNumber": "191",
     "address": "город Красное Село, Гатчинское шоссе, дом 12, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -5433,7 +5685,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083589
   },
   {
-    "id": "ZPPP-0183",
+    "id": "ZPPP-0192",
     "planNumber": "192",
     "address": "город Красное Село, Гатчинское шоссе, дом 4, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5461,7 +5713,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081444
   },
   {
-    "id": "ZPPP-0184",
+    "id": "ZPPP-0193",
     "planNumber": "193",
     "address": "город Красное Село, Гатчинское шоссе, дом 4, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5489,7 +5741,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081325
   },
   {
-    "id": "ZPPP-0185",
+    "id": "ZPPP-0194",
     "planNumber": "194",
     "address": "город Красное Село, Гатчинское шоссе, дом 4, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -5517,7 +5769,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084151
   },
   {
-    "id": "ZPPP-0186",
+    "id": "ZPPP-0195",
     "planNumber": "195",
     "address": "город Красное Село, Гатчинское шоссе, дом 5, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5545,7 +5797,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078709
   },
   {
-    "id": "ZPPP-0187",
+    "id": "ZPPP-0196",
     "planNumber": "196",
     "address": "город Красное Село, Гатчинское шоссе, дом 5, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -5573,7 +5825,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077669
   },
   {
-    "id": "ZPPP-0188",
+    "id": "ZPPP-0197",
     "planNumber": "197",
     "address": "город Красное Село, Гатчинское шоссе, дом 6, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5605,7 +5857,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084524
   },
   {
-    "id": "ZPPP-0189",
+    "id": "ZPPP-0198",
     "planNumber": "198",
     "address": "город Красное Село, Гатчинское шоссе, дом 60, корпус 1, строение 1",
     "districtPart": "Красное Село",
@@ -5637,7 +5889,7 @@ window.SHELTERS_DATA = [
     "lon": 30.103202
   },
   {
-    "id": "ZPPP-0190",
+    "id": "ZPPP-0199",
     "planNumber": "199",
     "address": "город Красное Село, Гатчинское шоссе, дом 7, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5665,7 +5917,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077683
   },
   {
-    "id": "ZPPP-0191",
+    "id": "ZPPP-0200",
     "planNumber": "200",
     "address": "город Красное Село, Гатчинское шоссе, дом 7, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5693,7 +5945,7 @@ window.SHELTERS_DATA = [
     "lon": 30.076244
   },
   {
-    "id": "ZPPP-0192",
+    "id": "ZPPP-0201",
     "planNumber": "201",
     "address": "город Красное Село, Гатчинское шоссе, дом 8, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5721,7 +5973,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081142
   },
   {
-    "id": "ZPPP-0193",
+    "id": "ZPPP-0202",
     "planNumber": "202",
     "address": "город Красное Село, Гатчинское шоссе, дом 8, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -5749,7 +6001,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082166
   },
   {
-    "id": "ZPPP-0194",
+    "id": "ZPPP-0203",
     "planNumber": "203",
     "address": "город Красное Село, Гатчинское шоссе, дом 8, корпус 5, литера А",
     "districtPart": "Красное Село",
@@ -5777,7 +6029,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084611
   },
   {
-    "id": "ZPPP-0195",
+    "id": "ZPPP-0204",
     "planNumber": "204",
     "address": "город Красное Село, Гатчинское шоссе, дом 9, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5817,7 +6069,7 @@ window.SHELTERS_DATA = [
     "lon": 30.079447
   },
   {
-    "id": "ZPPP-0196",
+    "id": "ZPPP-0205",
     "planNumber": "205",
     "address": "город Красное Село, Гвардейская улица, 18, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5853,7 +6105,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082229
   },
   {
-    "id": "ZPPP-0197",
+    "id": "ZPPP-0206",
     "planNumber": "206",
     "address": "город Красное Село, Гвардейская улица, дом 10, литера А",
     "districtPart": "Красное Село",
@@ -5885,7 +6137,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085881
   },
   {
-    "id": "ZPPP-0198",
+    "id": "ZPPP-0207",
     "planNumber": "207",
     "address": "город Красное Село, Гвардейская улица, дом 19, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -5913,7 +6165,7 @@ window.SHELTERS_DATA = [
     "lon": 30.080828
   },
   {
-    "id": "ZPPP-0199",
+    "id": "ZPPP-0208",
     "planNumber": "208",
     "address": "город Красное Село, Гвардейская улица, дом 19, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -5941,7 +6193,7 @@ window.SHELTERS_DATA = [
     "lon": 30.080254
   },
   {
-    "id": "ZPPP-0200",
+    "id": "ZPPP-0209",
     "planNumber": "209",
     "address": "город Красное Село, Гвардейская улица, дом 21, литера А",
     "districtPart": "Красное Село",
@@ -5969,7 +6221,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078557
   },
   {
-    "id": "ZPPP-0201",
+    "id": "ZPPP-0210",
     "planNumber": "210",
     "address": "город Красное Село, Гвардейская улица, дом 5, литера А",
     "districtPart": "Красное Село",
@@ -6001,7 +6253,7 @@ window.SHELTERS_DATA = [
     "lon": 30.087723
   },
   {
-    "id": "ZPPP-0202",
+    "id": "ZPPP-0211",
     "planNumber": "211",
     "address": "город Красное Село, Гвардейская улица, дом 7, литера А",
     "districtPart": "Красное Село",
@@ -6029,7 +6281,7 @@ window.SHELTERS_DATA = [
     "lon": 30.086614
   },
   {
-    "id": "ZPPP-0203",
+    "id": "ZPPP-0212",
     "planNumber": "212",
     "address": "город Красное Село, Гвардейская улица, дом 6, корпус 1, литера А, пом. б/н 1",
     "districtPart": "Красное Село",
@@ -6058,7 +6310,7 @@ window.SHELTERS_DATA = [
     "lon": 30.087644
   },
   {
-    "id": "ZPPP-0204",
+    "id": "ZPPP-0213",
     "planNumber": "213",
     "address": "город Красное Село, Гвардейская улица, дом 6, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Красное Село",
@@ -6087,7 +6339,7 @@ window.SHELTERS_DATA = [
     "lon": 30.087107
   },
   {
-    "id": "ZPPP-0205",
+    "id": "ZPPP-0214",
     "planNumber": "214",
     "address": "город Красное Село, Гвардейская улица, дом 8, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6119,7 +6371,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085972
   },
   {
-    "id": "ZPPP-0206",
+    "id": "ZPPP-0215",
     "planNumber": "215",
     "address": "город Красное Село, Гвардейская улица, дом 9, литера А",
     "districtPart": "Красное Село",
@@ -6147,7 +6399,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085283
   },
   {
-    "id": "ZPPP-0207",
+    "id": "ZPPP-0216",
     "planNumber": "216",
     "address": "город Красное Село, Геологическая улица, дом 42, литера А",
     "districtPart": "Красное Село",
@@ -6175,7 +6427,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082871
   },
   {
-    "id": "ZPPP-0208",
+    "id": "ZPPP-0217",
     "planNumber": "217",
     "address": "город Красное Село, Геологическая улица, дом 44, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6203,7 +6455,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081928
   },
   {
-    "id": "ZPPP-0209",
+    "id": "ZPPP-0218",
     "planNumber": "218",
     "address": "город Красное Село, Геологическая улица, дом 46, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6231,7 +6483,7 @@ window.SHELTERS_DATA = [
     "lon": 30.080199
   },
   {
-    "id": "ZPPP-0210",
+    "id": "ZPPP-0219",
     "planNumber": "219",
     "address": "город Красное Село, Геологическая улица, дом 46, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -6259,7 +6511,7 @@ window.SHELTERS_DATA = [
     "lon": 30.079072
   },
   {
-    "id": "ZPPP-0211",
+    "id": "ZPPP-0220",
     "planNumber": "220",
     "address": "город Красное Село, Геологическая улица, дом 75, корпус 5, литера А",
     "districtPart": "Красное Село",
@@ -6303,7 +6555,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077733
   },
   {
-    "id": "ZPPP-0212",
+    "id": "ZPPP-0221",
     "planNumber": "221",
     "address": "город Красное Село, Геологическая улица, дом 75, корпус 7, литера А",
     "districtPart": "Красное Село",
@@ -6355,7 +6607,7 @@ window.SHELTERS_DATA = [
     "lon": 30.073922
   },
   {
-    "id": "ZPPP-0213",
+    "id": "ZPPP-0222",
     "planNumber": "222",
     "address": "город Красное Село, Кингисеппское шоссе, дом 12, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -6387,7 +6639,7 @@ window.SHELTERS_DATA = [
     "lon": 30.070358
   },
   {
-    "id": "ZPPP-0214",
+    "id": "ZPPP-0223",
     "planNumber": "223",
     "address": "город Красное Село, Кингисеппское шоссе, дом 12, корпус 4, литера А",
     "districtPart": "Красное Село",
@@ -6415,7 +6667,7 @@ window.SHELTERS_DATA = [
     "lon": 30.069453
   },
   {
-    "id": "ZPPP-0215",
+    "id": "ZPPP-0224",
     "planNumber": "224",
     "address": "город Красное Село, Кингисеппское шоссе, дом 6, литера А",
     "districtPart": "Красное Село",
@@ -6447,7 +6699,7 @@ window.SHELTERS_DATA = [
     "lon": 30.076215
   },
   {
-    "id": "ZPPP-0216",
+    "id": "ZPPP-0225",
     "planNumber": "225",
     "address": "город Красное Село, Красногородская улица, дом 19, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6475,7 +6727,7 @@ window.SHELTERS_DATA = [
     "lon": 30.073706
   },
   {
-    "id": "ZPPP-0217",
+    "id": "ZPPP-0226",
     "planNumber": "226",
     "address": "город Красное Село, Красногородская улица, дом 11, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6503,7 +6755,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082362
   },
   {
-    "id": "ZPPP-0218",
+    "id": "ZPPP-0227",
     "planNumber": "227",
     "address": "город Красное Село, Красногородская улица, дом 13, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6531,7 +6783,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081503
   },
   {
-    "id": "ZPPP-0219",
+    "id": "ZPPP-0228",
     "planNumber": "228",
     "address": "город Красное Село, Красногородская улица, дом 15, литера А",
     "districtPart": "Красное Село",
@@ -6559,7 +6811,7 @@ window.SHELTERS_DATA = [
     "lon": 30.07823
   },
   {
-    "id": "ZPPP-0220",
+    "id": "ZPPP-0229",
     "planNumber": "229",
     "address": "город Красное Село, Красногородская улица, дом 17, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6587,7 +6839,7 @@ window.SHELTERS_DATA = [
     "lon": 30.073813
   },
   {
-    "id": "ZPPP-0221",
+    "id": "ZPPP-0230",
     "planNumber": "230",
     "address": "город Красное Село, Красногородская улица, дом 5, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6615,7 +6867,7 @@ window.SHELTERS_DATA = [
     "lon": 30.086911
   },
   {
-    "id": "ZPPP-0222",
+    "id": "ZPPP-0231",
     "planNumber": "231",
     "address": "город Красное Село, Красногородская улица, дом 5, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6643,7 +6895,7 @@ window.SHELTERS_DATA = [
     "lon": 30.086903
   },
   {
-    "id": "ZPPP-0223",
+    "id": "ZPPP-0232",
     "planNumber": "232",
     "address": "город Красное Село, Красногородская улица, дом 7, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6671,7 +6923,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085352
   },
   {
-    "id": "ZPPP-0224",
+    "id": "ZPPP-0233",
     "planNumber": "233",
     "address": "город Красное Село, Красногородская улица, дом 7, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6699,7 +6951,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085048
   },
   {
-    "id": "ZPPP-0225",
+    "id": "ZPPP-0234",
     "planNumber": "234",
     "address": "город Красное Село, Красногородская улица, дом 9, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6727,7 +6979,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083751
   },
   {
-    "id": "ZPPP-0226",
+    "id": "ZPPP-0235",
     "planNumber": "235",
     "address": "город Красное Село, Красногородская улица, дом 9, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -6755,7 +7007,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08325
   },
   {
-    "id": "ZPPP-0227",
+    "id": "ZPPP-0236",
     "planNumber": "236",
     "address": "город Красное Село, Ленина проспект, дом 100/ 4, литера А",
     "districtPart": "Красное Село",
@@ -6804,7 +7056,7 @@ window.SHELTERS_DATA = [
     "lon": 30.089714
   },
   {
-    "id": "ZPPP-0228",
+    "id": "ZPPP-0237",
     "planNumber": "237",
     "address": "город Красное Село, Ленина проспект, дом 102, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -6848,7 +7100,7 @@ window.SHELTERS_DATA = [
     "lon": 30.089267
   },
   {
-    "id": "ZPPP-0229",
+    "id": "ZPPP-0238",
     "planNumber": "238",
     "address": "город Красное Село, Массальского улица, дом 11, литера А, пом. б/н 1",
     "districtPart": "Красное Село",
@@ -6877,7 +7129,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08627
   },
   {
-    "id": "ZPPP-0230",
+    "id": "ZPPP-0239",
     "planNumber": "239",
     "address": "город Красное Село, Ленина проспект, дом 104, литера А",
     "districtPart": "Красное Село",
@@ -6917,7 +7169,7 @@ window.SHELTERS_DATA = [
     "lon": 30.089156
   },
   {
-    "id": "ZPPP-0231",
+    "id": "ZPPP-0240",
     "planNumber": "240",
     "address": "город Красное Село, Ленина проспект, дом 49/8, литера А",
     "districtPart": "Красное Село",
@@ -6985,7 +7237,7 @@ window.SHELTERS_DATA = [
     "lon": 30.090929
   },
   {
-    "id": "ZPPP-0232",
+    "id": "ZPPP-0241",
     "planNumber": "241",
     "address": "город Красное Село, Ленина проспект, дом 67, литера А",
     "districtPart": "Красное Село",
@@ -7029,7 +7281,7 @@ window.SHELTERS_DATA = [
     "lon": 30.088529
   },
   {
-    "id": "ZPPP-0233",
+    "id": "ZPPP-0242",
     "planNumber": "242",
     "address": "город Красное Село, Ленина проспект, дом 89, литера А",
     "districtPart": "Красное Село",
@@ -7065,7 +7317,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082376
   },
   {
-    "id": "ZPPP-0234",
+    "id": "ZPPP-0243",
     "planNumber": "243",
     "address": "город Красное Село, Ленина проспект, дом 91, литера А",
     "districtPart": "Красное Село",
@@ -7093,7 +7345,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081405
   },
   {
-    "id": "ZPPP-0235",
+    "id": "ZPPP-0244",
     "planNumber": "244",
     "address": "город Красное Село, Ленина проспект, дом 96, литера А",
     "districtPart": "Красное Село",
@@ -7129,7 +7381,7 @@ window.SHELTERS_DATA = [
     "lon": 30.089605
   },
   {
-    "id": "ZPPP-0236",
+    "id": "ZPPP-0245",
     "planNumber": "245",
     "address": "город Красное Село, Лермонтова улица, дом 12. корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7173,7 +7425,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084618
   },
   {
-    "id": "ZPPP-0237",
+    "id": "ZPPP-0246",
     "planNumber": "246",
     "address": "город Красное Село, Лермонтова улица, дом 15, литера А",
     "districtPart": "Красное Село",
@@ -7213,7 +7465,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083069
   },
   {
-    "id": "ZPPP-0238",
+    "id": "ZPPP-0247",
     "planNumber": "247",
     "address": "город Красное Село, Лермонтова улица, дом 18, литера А",
     "districtPart": "Красное Село",
@@ -7241,7 +7493,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08399
   },
   {
-    "id": "ZPPP-0239",
+    "id": "ZPPP-0248",
     "planNumber": "248",
     "address": "город Красное Село, Лермонтова улица, дом 22, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -7269,7 +7521,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083605
   },
   {
-    "id": "ZPPP-0240",
+    "id": "ZPPP-0249",
     "planNumber": "249",
     "address": "город Красное Село, Лермонтова улица, дом 26, литера А",
     "districtPart": "Красное Село",
@@ -7313,7 +7565,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082034
   },
   {
-    "id": "ZPPP-0241",
+    "id": "ZPPP-0250",
     "planNumber": "250",
     "address": "город Красное Село, Лермонтова улица, дом 9, литера А",
     "districtPart": "Красное Село",
@@ -7345,7 +7597,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083439
   },
   {
-    "id": "ZPPP-0242",
+    "id": "ZPPP-0251",
     "planNumber": "251",
     "address": "город Красное Село, Нагорная улица, 47/1, литера А",
     "districtPart": "Красное Село",
@@ -7381,7 +7633,7 @@ window.SHELTERS_DATA = [
     "lon": 30.090434
   },
   {
-    "id": "ZPPP-0243",
+    "id": "ZPPP-0252",
     "planNumber": "252",
     "address": "город Красное Село, Нагорная улица, дом 39, литера А",
     "districtPart": "Красное Село",
@@ -7421,7 +7673,7 @@ window.SHELTERS_DATA = [
     "lon": 30.091977
   },
   {
-    "id": "ZPPP-0244",
+    "id": "ZPPP-0253",
     "planNumber": "253",
     "address": "город Красное Село, Нагорная улица, дом 43/2, литера А",
     "districtPart": "Красное Село",
@@ -7464,7 +7716,7 @@ window.SHELTERS_DATA = [
     "lon": 30.090919
   },
   {
-    "id": "ZPPP-0245",
+    "id": "ZPPP-0254",
     "planNumber": "254",
     "address": "город Красное Село, Нарвская улица, дом 12, литера А",
     "districtPart": "Красное Село",
@@ -7492,7 +7744,7 @@ window.SHELTERS_DATA = [
     "lon": 30.071882
   },
   {
-    "id": "ZPPP-0246",
+    "id": "ZPPP-0255",
     "planNumber": "255",
     "address": "город Красное Село, Нарвская улица, дом 4, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7528,7 +7780,7 @@ window.SHELTERS_DATA = [
     "lon": 30.06975
   },
   {
-    "id": "ZPPP-0247",
+    "id": "ZPPP-0256",
     "planNumber": "256",
     "address": "город Красное Село, Нарвская улица, дом 8, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7560,7 +7812,7 @@ window.SHELTERS_DATA = [
     "lon": 30.070774
   },
   {
-    "id": "ZPPP-0248",
+    "id": "ZPPP-0257",
     "planNumber": "257",
     "address": "город Красное Село, Нарвская улица, дом 8, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -7588,7 +7840,7 @@ window.SHELTERS_DATA = [
     "lon": 30.071753
   },
   {
-    "id": "ZPPP-0249",
+    "id": "ZPPP-0258",
     "planNumber": "258",
     "address": "город Красное Село, Октябрьская улица, дом 15, литера А",
     "districtPart": "Красное Село",
@@ -7620,7 +7872,7 @@ window.SHELTERS_DATA = [
     "lon": 30.043059
   },
   {
-    "id": "ZPPP-0250",
+    "id": "ZPPP-0259",
     "planNumber": "259",
     "address": "город Красное Село, Октябрьская улица, дом 17, литера А",
     "districtPart": "Красное Село",
@@ -7660,7 +7912,7 @@ window.SHELTERS_DATA = [
     "lon": 30.041653
   },
   {
-    "id": "ZPPP-0251",
+    "id": "ZPPP-0260",
     "planNumber": "260",
     "address": "город Красное Село, Освобождения улица, дом 21, литера А",
     "districtPart": "Красное Село",
@@ -7692,7 +7944,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08451
   },
   {
-    "id": "ZPPP-0252",
+    "id": "ZPPP-0261",
     "planNumber": "261",
     "address": "город Красное Село, Освобождения улица, дом 23, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7720,7 +7972,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08378
   },
   {
-    "id": "ZPPP-0253",
+    "id": "ZPPP-0262",
     "planNumber": "262",
     "address": "город Красное Село, Освобождения улица, дом 25, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7748,7 +8000,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082188
   },
   {
-    "id": "ZPPP-0254",
+    "id": "ZPPP-0263",
     "planNumber": "263",
     "address": "город Красное Село, Освобождения улица, дом 25, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -7776,7 +8028,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082361
   },
   {
-    "id": "ZPPP-0255",
+    "id": "ZPPP-0264",
     "planNumber": "264",
     "address": "город Красное Село, Освобождения улица, дом 25, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -7816,7 +8068,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082552
   },
   {
-    "id": "ZPPP-0256",
+    "id": "ZPPP-0265",
     "planNumber": "265",
     "address": "город Красное Село, Освобождения улица, дом 27, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7848,7 +8100,7 @@ window.SHELTERS_DATA = [
     "lon": 30.081348
   },
   {
-    "id": "ZPPP-0257",
+    "id": "ZPPP-0266",
     "planNumber": "266",
     "address": "город Красное Село, Освобождения улица, дом 29, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7876,7 +8128,7 @@ window.SHELTERS_DATA = [
     "lon": 30.080025
   },
   {
-    "id": "ZPPP-0258",
+    "id": "ZPPP-0267",
     "planNumber": "267",
     "address": "город Красное Село, Освобождения улица, дом 31, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -7904,7 +8156,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077546
   },
   {
-    "id": "ZPPP-0259",
+    "id": "ZPPP-0268",
     "planNumber": "268",
     "address": "город Красное Село, Освобождения улица, дом 31, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -7932,7 +8184,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078474
   },
   {
-    "id": "ZPPP-0260",
+    "id": "ZPPP-0269",
     "planNumber": "269",
     "address": "город Красное Село, Освобождения улица, дом 31, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -7960,7 +8212,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078987
   },
   {
-    "id": "ZPPP-0261",
+    "id": "ZPPP-0270",
     "planNumber": "270",
     "address": "город Красное Село, Освобождения улица, дом 31, корпус 4, литера А",
     "districtPart": "Красное Село",
@@ -7988,7 +8240,7 @@ window.SHELTERS_DATA = [
     "lon": 30.079439
   },
   {
-    "id": "ZPPP-0262",
+    "id": "ZPPP-0271",
     "planNumber": "271",
     "address": "город Красное Село, Освобождения улица, дом 33, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8016,7 +8268,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077199
   },
   {
-    "id": "ZPPP-0263",
+    "id": "ZPPP-0272",
     "planNumber": "272",
     "address": "город Красное Село, Освобождения улица, дом 33, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8044,7 +8296,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077754
   },
   {
-    "id": "ZPPP-0264",
+    "id": "ZPPP-0273",
     "planNumber": "273",
     "address": "город Красное Село, Освобождения улица, дом 36, литера А",
     "districtPart": "Красное Село",
@@ -8080,7 +8332,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085798
   },
   {
-    "id": "ZPPP-0265",
+    "id": "ZPPP-0274",
     "planNumber": "274",
     "address": "город Красное Село, Первого Мая улица, дом 1, корпус 3, строение 1",
     "districtPart": "Красное Село",
@@ -8108,7 +8360,7 @@ window.SHELTERS_DATA = [
     "lon": 30.100538
   },
   {
-    "id": "ZPPP-0266",
+    "id": "ZPPP-0275",
     "planNumber": "275",
     "address": "город Красное Село, Первого Мая улица, дом 1, корпус 1, строение 1",
     "districtPart": "Красное Село",
@@ -8136,7 +8388,7 @@ window.SHELTERS_DATA = [
     "lon": 30.103658
   },
   {
-    "id": "ZPPP-0267",
+    "id": "ZPPP-0276",
     "planNumber": "276",
     "address": "город Красное Село, Первого Мая улица, дом 1, корпус 2, строение 1",
     "districtPart": "Красное Село",
@@ -8164,7 +8416,7 @@ window.SHELTERS_DATA = [
     "lon": 30.099566
   },
   {
-    "id": "ZPPP-0268",
+    "id": "ZPPP-0277",
     "planNumber": "277",
     "address": "город Красное Село, Первого Мая улица, дом 1, корпус 4, строение 1",
     "districtPart": "Красное Село",
@@ -8192,7 +8444,7 @@ window.SHELTERS_DATA = [
     "lon": 30.100627
   },
   {
-    "id": "ZPPP-0269",
+    "id": "ZPPP-0278",
     "planNumber": "278",
     "address": "город Красное Село, Первого Мая улица, дом 3, литера А",
     "districtPart": "Красное Село",
@@ -8220,7 +8472,7 @@ window.SHELTERS_DATA = [
     "lon": 30.100007
   },
   {
-    "id": "ZPPP-0270",
+    "id": "ZPPP-0279",
     "planNumber": "279",
     "address": "Пионерстроя улица, дом 19, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -8248,7 +8500,7 @@ window.SHELTERS_DATA = [
     "lon": 30.126329
   },
   {
-    "id": "ZPPP-0271",
+    "id": "ZPPP-0280",
     "planNumber": "280",
     "address": "город Красное Село, Спирина улица, дом 3, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8276,7 +8528,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083867
   },
   {
-    "id": "ZPPP-0272",
+    "id": "ZPPP-0281",
     "planNumber": "281",
     "address": "город Красное Село, Спирина улица, дом 1, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8304,7 +8556,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083478
   },
   {
-    "id": "ZPPP-0273",
+    "id": "ZPPP-0282",
     "planNumber": "282",
     "address": "город Красное Село, Спирина улица, дом 1, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8332,7 +8584,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082694
   },
   {
-    "id": "ZPPP-0274",
+    "id": "ZPPP-0283",
     "planNumber": "283",
     "address": "город Красное Село, Спирина улица, дом 1, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -8364,7 +8616,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082471
   },
   {
-    "id": "ZPPP-0275",
+    "id": "ZPPP-0284",
     "planNumber": "284",
     "address": "город Красное Село, Спирина улица, дом 12, литера А",
     "districtPart": "Красное Село",
@@ -8400,7 +8652,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084134
   },
   {
-    "id": "ZPPP-0276",
+    "id": "ZPPP-0285",
     "planNumber": "285",
     "address": "город Красное Село, Спирина улица, дом 15, литера А",
     "districtPart": "Красное Село",
@@ -8440,7 +8692,7 @@ window.SHELTERS_DATA = [
     "lon": 30.078009
   },
   {
-    "id": "ZPPP-0277",
+    "id": "ZPPP-0286",
     "planNumber": "286",
     "address": "город Красное Село, Спирина улица, дом 3, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8468,7 +8720,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083465
   },
   {
-    "id": "ZPPP-0278",
+    "id": "ZPPP-0287",
     "planNumber": "287",
     "address": "город Красное Село, Спирина улица, дом 3, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -8496,7 +8748,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082766
   },
   {
-    "id": "ZPPP-0279",
+    "id": "ZPPP-0288",
     "planNumber": "288",
     "address": "город Красное Село, Спирина улица, дом 5, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8524,7 +8776,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084484
   },
   {
-    "id": "ZPPP-0280",
+    "id": "ZPPP-0289",
     "planNumber": "289",
     "address": "город Красное Село, Спирина улица, дом 5, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8552,7 +8804,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083759
   },
   {
-    "id": "ZPPP-0281",
+    "id": "ZPPP-0290",
     "planNumber": "290",
     "address": "город Красное Село, Спирина улица, дом 5, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -8580,7 +8832,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083043
   },
   {
-    "id": "ZPPP-0282",
+    "id": "ZPPP-0291",
     "planNumber": "291",
     "address": "город Красное Село, Спирина улица, дом 7, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8608,7 +8860,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084907
   },
   {
-    "id": "ZPPP-0283",
+    "id": "ZPPP-0292",
     "planNumber": "292",
     "address": "город Красное Село, Спирина улица, дом 7, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8636,7 +8888,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084082
   },
   {
-    "id": "ZPPP-0284",
+    "id": "ZPPP-0293",
     "planNumber": "293",
     "address": "город Красное Село, Спирина улица, дом 7, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -8664,7 +8916,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08343
   },
   {
-    "id": "ZPPP-0285",
+    "id": "ZPPP-0294",
     "planNumber": "294",
     "address": "город Красное Село, Спирина улица, дом 9, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -8692,7 +8944,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085291
   },
   {
-    "id": "ZPPP-0286",
+    "id": "ZPPP-0295",
     "planNumber": "295",
     "address": "город Красное Село, Спирина улица, дом 9, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -8720,7 +8972,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084538
   },
   {
-    "id": "ZPPP-0287",
+    "id": "ZPPP-0296",
     "planNumber": "296",
     "address": "город Красное Село, Суворова улица, дом 11, литера А",
     "districtPart": "Красное Село",
@@ -8748,7 +9000,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085939
   },
   {
-    "id": "ZPPP-0288",
+    "id": "ZPPP-0297",
     "planNumber": "297",
     "address": "город Красное Село, Суворова улица, дом 2, литера А",
     "districtPart": "Красное Село",
@@ -8785,7 +9037,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08431
   },
   {
-    "id": "ZPPP-0289",
+    "id": "ZPPP-0298",
     "planNumber": "298",
     "address": "город Красное Село, Суворова улица, дом 13, литера А",
     "districtPart": "Красное Село",
@@ -8821,7 +9073,7 @@ window.SHELTERS_DATA = [
     "lon": 30.084778
   },
   {
-    "id": "ZPPP-0290",
+    "id": "ZPPP-0299",
     "planNumber": "299",
     "address": "город Красное Село, Суворова улица, дом 9, литера А",
     "districtPart": "Красное Село",
@@ -8849,7 +9101,7 @@ window.SHELTERS_DATA = [
     "lon": 30.086795
   },
   {
-    "id": "ZPPP-0291",
+    "id": "ZPPP-0300",
     "planNumber": "300",
     "address": "город Красное Село, Театральная улица, дом 5",
     "districtPart": "Красное Село",
@@ -8881,7 +9133,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083823
   },
   {
-    "id": "ZPPP-0292",
+    "id": "ZPPP-0301",
     "planNumber": "301",
     "address": "город Красное Село, Театральная улица, дом 7",
     "districtPart": "Красное Село",
@@ -8909,7 +9161,7 @@ window.SHELTERS_DATA = [
     "lon": 30.085308
   },
   {
-    "id": "ZPPP-0293",
+    "id": "ZPPP-0302",
     "planNumber": "302",
     "address": "город Красное Село, Театральная улица, дом 3",
     "districtPart": "Красное Село",
@@ -8937,7 +9189,7 @@ window.SHELTERS_DATA = [
     "lon": 30.082619
   },
   {
-    "id": "ZPPP-0294",
+    "id": "ZPPP-0303",
     "planNumber": "303",
     "address": "город Красное Село, улица Нагорная, 41/1, литера А",
     "districtPart": "Красное Село",
@@ -8965,7 +9217,7 @@ window.SHELTERS_DATA = [
     "lon": 30.091662
   },
   {
-    "id": "ZPPP-0295",
+    "id": "ZPPP-0304",
     "planNumber": "304",
     "address": "город Красное Село, улица Нагорная, дом 45, литера А",
     "districtPart": "Красное Село",
@@ -9001,7 +9253,7 @@ window.SHELTERS_DATA = [
     "lon": 30.090829
   },
   {
-    "id": "ZPPP-0296",
+    "id": "ZPPP-0305",
     "planNumber": "305",
     "address": "город Красное Село, улица Юных Пионеров, дом 20, литера А",
     "districtPart": "Красное Село",
@@ -9029,7 +9281,7 @@ window.SHELTERS_DATA = [
     "lon": 30.075238
   },
   {
-    "id": "ZPPP-0297",
+    "id": "ZPPP-0306",
     "planNumber": "306",
     "address": "город Красное Село, Юных Пионеров улица, дом 13, литера А",
     "districtPart": "Красное Село",
@@ -9073,7 +9325,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083126
   },
   {
-    "id": "ZPPP-0298",
+    "id": "ZPPP-0307",
     "planNumber": "307",
     "address": "город Красное Село, Юных Пионеров улица, дом 18, корпус 3, литера А",
     "districtPart": "Красное Село",
@@ -9113,7 +9365,7 @@ window.SHELTERS_DATA = [
     "lon": 30.077396
   },
   {
-    "id": "ZPPP-0299",
+    "id": "ZPPP-0308",
     "planNumber": "308",
     "address": "город Красное Село, Юных Пионеров улица, дом 18, корпус 4, литера А",
     "districtPart": "Красное Село",
@@ -9141,7 +9393,7 @@ window.SHELTERS_DATA = [
     "lon": 30.076964
   },
   {
-    "id": "ZPPP-0300",
+    "id": "ZPPP-0309",
     "planNumber": "309",
     "address": "город Красное Село, Юных Пионеров улица, дом 18, корпус 5",
     "districtPart": "Красное Село",
@@ -9169,7 +9421,7 @@ window.SHELTERS_DATA = [
     "lon": 30.076817
   },
   {
-    "id": "ZPPP-0301",
+    "id": "ZPPP-0310",
     "planNumber": "310",
     "address": "город Красное Село, Юных Пионеров улица, дом 8, литера А",
     "districtPart": "Красное Село",
@@ -9201,7 +9453,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083682
   },
   {
-    "id": "ZPPP-0302",
+    "id": "ZPPP-0311",
     "planNumber": "311",
     "address": "Десантников улица, дом 20, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9233,7 +9485,7 @@ window.SHELTERS_DATA = [
     "lon": 30.20261
   },
   {
-    "id": "ZPPP-0303",
+    "id": "ZPPP-0312",
     "planNumber": "312",
     "address": "Десантников улица, дом 20, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -9265,7 +9517,7 @@ window.SHELTERS_DATA = [
     "lon": 30.201074
   },
   {
-    "id": "ZPPP-0304",
+    "id": "ZPPP-0313",
     "planNumber": "313",
     "address": "Десантников улица, дом 22, литера А",
     "districtPart": "Юго-Запад",
@@ -9293,7 +9545,7 @@ window.SHELTERS_DATA = [
     "lon": 30.200523
   },
   {
-    "id": "ZPPP-0305",
+    "id": "ZPPP-0314",
     "planNumber": "314",
     "address": "Десантников улица, дом 24, литера А",
     "districtPart": "Юго-Запад",
@@ -9329,7 +9581,7 @@ window.SHELTERS_DATA = [
     "lon": 30.199522
   },
   {
-    "id": "ZPPP-0306",
+    "id": "ZPPP-0315",
     "planNumber": "315",
     "address": "Десантников улица, дом 32, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -9357,7 +9609,7 @@ window.SHELTERS_DATA = [
     "lon": 30.19988
   },
   {
-    "id": "ZPPP-0307",
+    "id": "ZPPP-0316",
     "planNumber": "316",
     "address": "Десантников улица, дом 32, корпус 2, литера Б",
     "districtPart": "Юго-Запад",
@@ -9389,7 +9641,7 @@ window.SHELTERS_DATA = [
     "lon": 30.19988
   },
   {
-    "id": "ZPPP-0308",
+    "id": "ZPPP-0317",
     "planNumber": "317",
     "address": "Десантников улица, дом 34, литера А",
     "districtPart": "Юго-Запад",
@@ -9417,7 +9669,7 @@ window.SHELTERS_DATA = [
     "lon": 30.198891
   },
   {
-    "id": "ZPPP-0309",
+    "id": "ZPPP-0318",
     "planNumber": "318",
     "address": "Доблести улица, дом 20, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9445,7 +9697,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178239
   },
   {
-    "id": "ZPPP-0310",
+    "id": "ZPPP-0319",
     "planNumber": "319",
     "address": "Доблести улица, дом 26, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9473,7 +9725,7 @@ window.SHELTERS_DATA = [
     "lon": 30.176904
   },
   {
-    "id": "ZPPP-0311",
+    "id": "ZPPP-0320",
     "planNumber": "320",
     "address": "Доблести улица, дом 14, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9501,7 +9753,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183034
   },
   {
-    "id": "ZPPP-0312",
+    "id": "ZPPP-0321",
     "planNumber": "321",
     "address": "Доблести улица, дом 14, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -9529,7 +9781,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183294
   },
   {
-    "id": "ZPPP-0313",
+    "id": "ZPPP-0322",
     "planNumber": "322",
     "address": "Доблести улица, дом 17, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -9557,7 +9809,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173264
   },
   {
-    "id": "ZPPP-0314",
+    "id": "ZPPP-0323",
     "planNumber": "323",
     "address": "Доблести улица, дом 18, корпус 1 литера В",
     "districtPart": "Юго-Запад",
@@ -9593,7 +9845,7 @@ window.SHELTERS_DATA = [
     "lon": 30.180006
   },
   {
-    "id": "ZPPP-0315",
+    "id": "ZPPP-0324",
     "planNumber": "324",
     "address": "Доблести улица, дом 24, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9625,7 +9877,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17709
   },
   {
-    "id": "ZPPP-0316",
+    "id": "ZPPP-0325",
     "planNumber": "325",
     "address": "Доблести улица, дом 28, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9657,7 +9909,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177195
   },
   {
-    "id": "ZPPP-0317",
+    "id": "ZPPP-0326",
     "planNumber": "326",
     "address": "Доблести улица, дом 7, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -9685,7 +9937,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179833
   },
   {
-    "id": "ZPPP-0318",
+    "id": "ZPPP-0327",
     "planNumber": "327",
     "address": "Доблести улица, дом 7, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -9713,7 +9965,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179699
   },
   {
-    "id": "ZPPP-0319",
+    "id": "ZPPP-0328",
     "planNumber": "328",
     "address": "Добровольцев улица, дом 10, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9757,7 +10009,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167715
   },
   {
-    "id": "ZPPP-0320",
+    "id": "ZPPP-0329",
     "planNumber": "329",
     "address": "Добровольцев улица, дом 16, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9785,7 +10037,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167356
   },
   {
-    "id": "ZPPP-0321",
+    "id": "ZPPP-0330",
     "planNumber": "330",
     "address": "Добровольцев улица, дом 18, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9813,7 +10065,7 @@ window.SHELTERS_DATA = [
     "lon": 30.170209
   },
   {
-    "id": "ZPPP-0322",
+    "id": "ZPPP-0331",
     "planNumber": "331",
     "address": "Добровольцев улица, дом 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9841,7 +10093,7 @@ window.SHELTERS_DATA = [
     "lon": 30.16791
   },
   {
-    "id": "ZPPP-0323",
+    "id": "ZPPP-0332",
     "planNumber": "332",
     "address": "Добровольцев улица, дом 22, корпус 1",
     "districtPart": "Сосновая Поляна",
@@ -9877,7 +10129,7 @@ window.SHELTERS_DATA = [
     "lon": 30.168718
   },
   {
-    "id": "ZPPP-0324",
+    "id": "ZPPP-0333",
     "planNumber": "333",
     "address": "Добровольцев улица, дом 38, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9917,7 +10169,7 @@ window.SHELTERS_DATA = [
     "lon": 30.165739
   },
   {
-    "id": "ZPPP-0325",
+    "id": "ZPPP-0334",
     "planNumber": "334",
     "address": "Добровольцев улица, дом 46, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9949,7 +10201,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166268
   },
   {
-    "id": "ZPPP-0326",
+    "id": "ZPPP-0335",
     "planNumber": "335",
     "address": "Добровольцев улица, дом 48, литера А",
     "districtPart": "Сосновая Поляна",
@@ -9981,7 +10233,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167475
   },
   {
-    "id": "ZPPP-0327",
+    "id": "ZPPP-0336",
     "planNumber": "336",
     "address": "Добровольцев улица, дом 50, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10013,7 +10265,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166583
   },
   {
-    "id": "ZPPP-0328",
+    "id": "ZPPP-0337",
     "planNumber": "337",
     "address": "Добровольцев улица, дом 54, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10041,7 +10293,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167012
   },
   {
-    "id": "ZPPP-0329",
+    "id": "ZPPP-0338",
     "planNumber": "338",
     "address": "Добровольцев улица, дом 56, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10069,7 +10321,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169462
   },
   {
-    "id": "ZPPP-0330",
+    "id": "ZPPP-0339",
     "planNumber": "339",
     "address": "Добровольцев улица, дом 56, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10097,7 +10349,7 @@ window.SHELTERS_DATA = [
     "lon": 30.168227
   },
   {
-    "id": "ZPPP-0331",
+    "id": "ZPPP-0340",
     "planNumber": "340",
     "address": "Добровольцев улица, дом 58, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10125,7 +10377,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167283
   },
   {
-    "id": "ZPPP-0332",
+    "id": "ZPPP-0341",
     "planNumber": "341",
     "address": "Добровольцев улица, дом 62, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10153,7 +10405,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169057
   },
   {
-    "id": "ZPPP-0333",
+    "id": "ZPPP-0342",
     "planNumber": "342",
     "address": "Добровольцев улица, дом 62, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10181,7 +10433,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169567
   },
   {
-    "id": "ZPPP-0334",
+    "id": "ZPPP-0343",
     "planNumber": "343",
     "address": "Добровольцев улица, дом 62, литера А",
     "districtPart": "Сосновая Поляна",
@@ -10209,7 +10461,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167725
   },
   {
-    "id": "ZPPP-0335",
+    "id": "ZPPP-0344",
     "planNumber": "344",
     "address": "Здоровцева улица, дом 35, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -10237,7 +10489,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162674
   },
   {
-    "id": "ZPPP-0336",
+    "id": "ZPPP-0345",
     "planNumber": "345",
     "address": "Здоровцева улица, дом 25, литера А",
     "districtPart": "Красносельский район",
@@ -10265,7 +10517,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160183
   },
   {
-    "id": "ZPPP-0337",
+    "id": "ZPPP-0346",
     "planNumber": "346",
     "address": "Здоровцева улица, дом 27, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -10301,7 +10553,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160932
   },
   {
-    "id": "ZPPP-0338",
+    "id": "ZPPP-0347",
     "planNumber": "347",
     "address": "Здоровцева улица, дом 31, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -10329,7 +10581,7 @@ window.SHELTERS_DATA = [
     "lon": 30.16153
   },
   {
-    "id": "ZPPP-0339",
+    "id": "ZPPP-0348",
     "planNumber": "348",
     "address": "Здоровцева улица, дом 31, корпус 2, литера А",
     "districtPart": "Красносельский район",
@@ -10357,7 +10609,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160395
   },
   {
-    "id": "ZPPP-0340",
+    "id": "ZPPP-0349",
     "planNumber": "349",
     "address": "Здоровцева улица, дом 33, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -10385,7 +10637,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162264
   },
   {
-    "id": "ZPPP-0341",
+    "id": "ZPPP-0350",
     "planNumber": "350",
     "address": "Ивана Куликова улица, дом 12, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -10413,7 +10665,7 @@ window.SHELTERS_DATA = [
     "lon": 30.107429
   },
   {
-    "id": "ZPPP-0342",
+    "id": "ZPPP-0351",
     "planNumber": "351",
     "address": "Ивана Куликова улица, дом 3, корпус 1, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -10441,7 +10693,7 @@ window.SHELTERS_DATA = [
     "lon": 30.115747
   },
   {
-    "id": "ZPPP-0343",
+    "id": "ZPPP-0352",
     "planNumber": "352",
     "address": "Ивана Куликова улица, дом 4, корпус 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -10469,7 +10721,7 @@ window.SHELTERS_DATA = [
     "lon": 30.115
   },
   {
-    "id": "ZPPP-0344",
+    "id": "ZPPP-0353",
     "planNumber": "353",
     "address": "Ивана Куликова улица, дом 4, корпус 2, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -10497,7 +10749,7 @@ window.SHELTERS_DATA = [
     "lon": 30.11439
   },
   {
-    "id": "ZPPP-0345",
+    "id": "ZPPP-0354",
     "planNumber": "354",
     "address": "Катерников улица, дом 10, корпус 2, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10525,7 +10777,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157844
   },
   {
-    "id": "ZPPP-0346",
+    "id": "ZPPP-0355",
     "planNumber": "355",
     "address": "Катерников улица, дом 10, корпус 3, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10553,7 +10805,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157842
   },
   {
-    "id": "ZPPP-0347",
+    "id": "ZPPP-0356",
     "planNumber": "356",
     "address": "Катерников улица, дом 10, корпус 4, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10581,7 +10833,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157812
   },
   {
-    "id": "ZPPP-0348",
+    "id": "ZPPP-0357",
     "planNumber": "357",
     "address": "Катерников улица, дом 10, корпус 5, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10609,7 +10861,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157835
   },
   {
-    "id": "ZPPP-0349",
+    "id": "ZPPP-0358",
     "planNumber": "358",
     "address": "Катерников улица, дом 10, корпус1, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10637,7 +10889,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156815
   },
   {
-    "id": "ZPPP-0350",
+    "id": "ZPPP-0359",
     "planNumber": "359",
     "address": "Катерников улица, дом 3, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -10665,7 +10917,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154533
   },
   {
-    "id": "ZPPP-0351",
+    "id": "ZPPP-0360",
     "planNumber": "360",
     "address": "Катерников улица, дом 5, корпус 1, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10693,7 +10945,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154788
   },
   {
-    "id": "ZPPP-0352",
+    "id": "ZPPP-0361",
     "planNumber": "361",
     "address": "Катерников улица, дом 5, корпус 2, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10721,7 +10973,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152833
   },
   {
-    "id": "ZPPP-0353",
+    "id": "ZPPP-0362",
     "planNumber": "362",
     "address": "Катерников улица, дом 6, корпус 1, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10749,7 +11001,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157104
   },
   {
-    "id": "ZPPP-0354",
+    "id": "ZPPP-0363",
     "planNumber": "363",
     "address": "Катерников улица, дом 6, корпус 2, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10777,7 +11029,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157838
   },
   {
-    "id": "ZPPP-0355",
+    "id": "ZPPP-0364",
     "planNumber": "364",
     "address": "Катерников улица, дом 6, корпус 3, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10805,7 +11057,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157852
   },
   {
-    "id": "ZPPP-0356",
+    "id": "ZPPP-0365",
     "planNumber": "365",
     "address": "Катерников улица, дом 7, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10833,7 +11085,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154792
   },
   {
-    "id": "ZPPP-0357",
+    "id": "ZPPP-0366",
     "planNumber": "366",
     "address": "Катерников улица, дом 8, литера А",
     "districtPart": "Балтийская жемчужина",
@@ -10861,7 +11113,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15656
   },
   {
-    "id": "ZPPP-0358",
+    "id": "ZPPP-0367",
     "planNumber": "367",
     "address": "Котина улица, дом 4, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -10889,7 +11141,7 @@ window.SHELTERS_DATA = [
     "lon": 30.209037
   },
   {
-    "id": "ZPPP-0359",
+    "id": "ZPPP-0368",
     "planNumber": "368",
     "address": "Котина улица, дом 5, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -10917,7 +11169,7 @@ window.SHELTERS_DATA = [
     "lon": 30.212668
   },
   {
-    "id": "ZPPP-0360",
+    "id": "ZPPP-0369",
     "planNumber": "369",
     "address": "Котина улица, дом 6, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -10949,7 +11201,7 @@ window.SHELTERS_DATA = [
     "lon": 30.210323
   },
   {
-    "id": "ZPPP-0361",
+    "id": "ZPPP-0370",
     "planNumber": "370",
     "address": "Котина улица, дом 7, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -10977,7 +11229,7 @@ window.SHELTERS_DATA = [
     "lon": 30.214152
   },
   {
-    "id": "ZPPP-0362",
+    "id": "ZPPP-0371",
     "planNumber": "371",
     "address": "Красное Село, Лермонтова улица, дом 11, корпус 1, литера А",
     "districtPart": "Красное Село",
@@ -11005,7 +11257,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083077
   },
   {
-    "id": "ZPPP-0363",
+    "id": "ZPPP-0372",
     "planNumber": "372",
     "address": "Красное Село, Лермонтова улица, дом 11, корпус 1, литера Б",
     "districtPart": "Красное Село",
@@ -11033,7 +11285,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083077
   },
   {
-    "id": "ZPPP-0364",
+    "id": "ZPPP-0373",
     "planNumber": "373",
     "address": "Красное Село, Лермонтова улица, дом 11, корпус 1, литера В",
     "districtPart": "Красное Село",
@@ -11061,7 +11313,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083077
   },
   {
-    "id": "ZPPP-0365",
+    "id": "ZPPP-0374",
     "planNumber": "374",
     "address": "Красное Село, Лермонтова улица, дом 12, корпус 2, литера А",
     "districtPart": "Красное Село",
@@ -11089,7 +11341,7 @@ window.SHELTERS_DATA = [
     "lon": 30.08518
   },
   {
-    "id": "ZPPP-0366",
+    "id": "ZPPP-0375",
     "planNumber": "375",
     "address": "Красное Село, Хвойный, дом 119, литера А",
     "districtPart": "Хвойный",
@@ -11117,7 +11369,7 @@ window.SHELTERS_DATA = [
     "lon": 30.073282
   },
   {
-    "id": "ZPPP-0367",
+    "id": "ZPPP-0376",
     "planNumber": "376",
     "address": "Красное Село, Хвойный, дом 38, литера А",
     "districtPart": "Хвойный",
@@ -11165,7 +11417,7 @@ window.SHELTERS_DATA = [
     "lon": 30.071797
   },
   {
-    "id": "ZPPP-0368",
+    "id": "ZPPP-0377",
     "planNumber": "377",
     "address": "Красное Село, Хвойный, дом 39, литера А",
     "districtPart": "Хвойный",
@@ -11221,7 +11473,7 @@ window.SHELTERS_DATA = [
     "lon": 30.070368
   },
   {
-    "id": "ZPPP-0369",
+    "id": "ZPPP-0378",
     "planNumber": "378",
     "address": "Красное Село, Хвойный, дом 66, литера А",
     "districtPart": "Хвойный",
@@ -11249,7 +11501,7 @@ window.SHELTERS_DATA = [
     "lon": 30.066714
   },
   {
-    "id": "ZPPP-0370",
+    "id": "ZPPP-0379",
     "planNumber": "379",
     "address": "Красное Село, Хвойный, дом 90, литера А",
     "districtPart": "Хвойный",
@@ -11281,7 +11533,35 @@ window.SHELTERS_DATA = [
     "lon": 30.073707
   },
   {
-    "id": "ZPPP-0371",
+    "id": "ZPPP-0380",
+    "planNumber": "380",
+    "address": "Красное Село, Хвойный, дом 93, литера А",
+    "districtPart": "Хвойный",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 214,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Красное Село Хвойный, д. 92, лит. А",
+        "count": 214
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.668329,
+    "lon": 30.071688
+  },
+  {
+    "id": "ZPPP-0381",
     "planNumber": "381",
     "address": "Кузнецова проспект, дом 17 литера В",
     "districtPart": "Юго-Запад",
@@ -11309,7 +11589,7 @@ window.SHELTERS_DATA = [
     "lon": 30.185353
   },
   {
-    "id": "ZPPP-0372",
+    "id": "ZPPP-0382",
     "planNumber": "382",
     "address": "Кузнецова проспект дом 17, литера Б",
     "districtPart": "Юго-Запад",
@@ -11337,7 +11617,7 @@ window.SHELTERS_DATA = [
     "lon": 30.185353
   },
   {
-    "id": "ZPPP-0373",
+    "id": "ZPPP-0383",
     "planNumber": "383",
     "address": "Кузнецова проспект, дом 11, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11365,7 +11645,7 @@ window.SHELTERS_DATA = [
     "lon": 30.18957
   },
   {
-    "id": "ZPPP-0374",
+    "id": "ZPPP-0384",
     "planNumber": "384",
     "address": "Кузнецова проспект, дом 11, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11393,7 +11673,7 @@ window.SHELTERS_DATA = [
     "lon": 30.189577
   },
   {
-    "id": "ZPPP-0375",
+    "id": "ZPPP-0385",
     "planNumber": "385",
     "address": "Кузнецова проспект, дом 11, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -11421,7 +11701,7 @@ window.SHELTERS_DATA = [
     "lon": 30.188941
   },
   {
-    "id": "ZPPP-0376",
+    "id": "ZPPP-0386",
     "planNumber": "386",
     "address": "Кузнецова проспект, дом 10, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11449,7 +11729,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192995
   },
   {
-    "id": "ZPPP-0377",
+    "id": "ZPPP-0387",
     "planNumber": "387",
     "address": "Кузнецова проспект, дом 10, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11477,7 +11757,7 @@ window.SHELTERS_DATA = [
     "lon": 30.19438
   },
   {
-    "id": "ZPPP-0378",
+    "id": "ZPPP-0388",
     "planNumber": "388",
     "address": "Кузнецова проспект, дом 14, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11505,7 +11785,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192583
   },
   {
-    "id": "ZPPP-0379",
+    "id": "ZPPP-0389",
     "planNumber": "389",
     "address": "Кузнецова проспект, дом 17, литера Г",
     "districtPart": "Юго-Запад",
@@ -11537,7 +11817,7 @@ window.SHELTERS_DATA = [
     "lon": 30.185353
   },
   {
-    "id": "ZPPP-0380",
+    "id": "ZPPP-0390",
     "planNumber": "390",
     "address": "Кузнецова проспект, дом 22, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11573,7 +11853,7 @@ window.SHELTERS_DATA = [
     "lon": 30.187323
   },
   {
-    "id": "ZPPP-0381",
+    "id": "ZPPP-0391",
     "planNumber": "391",
     "address": "Кузнецова проспект, дом 25, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11609,7 +11889,7 @@ window.SHELTERS_DATA = [
     "lon": 30.18286
   },
   {
-    "id": "ZPPP-0382",
+    "id": "ZPPP-0392",
     "planNumber": "392",
     "address": "Кузнецова проспект, дом 29, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11637,7 +11917,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183121
   },
   {
-    "id": "ZPPP-0383",
+    "id": "ZPPP-0393",
     "planNumber": "393",
     "address": "Кузнецова проспект, дом 29, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -11665,7 +11945,7 @@ window.SHELTERS_DATA = [
     "lon": 30.181949
   },
   {
-    "id": "ZPPP-0384",
+    "id": "ZPPP-0394",
     "planNumber": "394",
     "address": "Кузнецова улица, дом 14, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11705,7 +11985,7 @@ window.SHELTERS_DATA = [
     "lon": 30.191583
   },
   {
-    "id": "ZPPP-0385",
+    "id": "ZPPP-0395",
     "planNumber": "395",
     "address": "Ленинский проспект, дом 79, корпус 1, литера А Б",
     "districtPart": "Юго-Запад",
@@ -11733,7 +12013,7 @@ window.SHELTERS_DATA = [
     "lon": 30.193816
   },
   {
-    "id": "ZPPP-0386",
+    "id": "ZPPP-0396",
     "planNumber": "396",
     "address": "Ленинский проспект, дом 79, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11761,7 +12041,7 @@ window.SHELTERS_DATA = [
     "lon": 30.194777
   },
   {
-    "id": "ZPPP-0387",
+    "id": "ZPPP-0397",
     "planNumber": "397",
     "address": "Ленинский проспект, дом 77, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11789,7 +12069,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190567
   },
   {
-    "id": "ZPPP-0388",
+    "id": "ZPPP-0398",
     "planNumber": "398",
     "address": "Ленинский проспект, дом 77, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -11817,7 +12097,7 @@ window.SHELTERS_DATA = [
     "lon": 30.19259
   },
   {
-    "id": "ZPPP-0389",
+    "id": "ZPPP-0399",
     "planNumber": "399",
     "address": "Ленинский проспект дом 69, корпус 1 литера А",
     "districtPart": "Юго-Запад",
@@ -11845,7 +12125,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183323
   },
   {
-    "id": "ZPPP-0390",
+    "id": "ZPPP-0400",
     "planNumber": "400",
     "address": "Ленинский проспект, дом 97, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11873,7 +12153,7 @@ window.SHELTERS_DATA = [
     "lon": 30.217853
   },
   {
-    "id": "ZPPP-0391",
+    "id": "ZPPP-0401",
     "planNumber": "401",
     "address": "Ленинский проспект, 67, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11901,7 +12181,7 @@ window.SHELTERS_DATA = [
     "lon": 30.18259
   },
   {
-    "id": "ZPPP-0392",
+    "id": "ZPPP-0402",
     "planNumber": "402",
     "address": "Ленинский проспект, 93, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11929,7 +12209,7 @@ window.SHELTERS_DATA = [
     "lon": 30.208582
   },
   {
-    "id": "ZPPP-0393",
+    "id": "ZPPP-0403",
     "planNumber": "403",
     "address": "Ленинский проспект, 95, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -11957,7 +12237,7 @@ window.SHELTERS_DATA = [
     "lon": 30.213799
   },
   {
-    "id": "ZPPP-0394",
+    "id": "ZPPP-0404",
     "planNumber": "404",
     "address": "Ленинский проспект, дом 100, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -11985,7 +12265,7 @@ window.SHELTERS_DATA = [
     "lon": 30.221321
   },
   {
-    "id": "ZPPP-0395",
+    "id": "ZPPP-0405",
     "planNumber": "405",
     "address": "Ленинский проспект, дом 43, строение 1",
     "districtPart": "Юго-Запад",
@@ -12013,7 +12293,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157093
   },
   {
-    "id": "ZPPP-0396",
+    "id": "ZPPP-0406",
     "planNumber": "406",
     "address": "Ленинский проспект, дом 45, строение 1",
     "districtPart": "Юго-Запад",
@@ -12041,7 +12321,7 @@ window.SHELTERS_DATA = [
     "lon": 30.159469
   },
   {
-    "id": "ZPPP-0397",
+    "id": "ZPPP-0407",
     "planNumber": "407",
     "address": "Ленинский проспект, дом 51, литера А",
     "districtPart": "Юго-Запад",
@@ -12069,7 +12349,7 @@ window.SHELTERS_DATA = [
     "lon": 30.16698
   },
   {
-    "id": "ZPPP-0398",
+    "id": "ZPPP-0408",
     "planNumber": "408",
     "address": "Ленинский проспект, дом 53, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12097,7 +12377,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169506
   },
   {
-    "id": "ZPPP-0399",
+    "id": "ZPPP-0409",
     "planNumber": "409",
     "address": "Ленинский проспект, дом 53, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -12125,7 +12405,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169292
   },
   {
-    "id": "ZPPP-0400",
+    "id": "ZPPP-0410",
     "planNumber": "410",
     "address": "Ленинский проспект, дом 53, корпус 4, литера А",
     "districtPart": "Юго-Запад",
@@ -12153,7 +12433,7 @@ window.SHELTERS_DATA = [
     "lon": 30.168069
   },
   {
-    "id": "ZPPP-0401",
+    "id": "ZPPP-0411",
     "planNumber": "411",
     "address": "Ленинский проспект, дом 54, строение 1",
     "districtPart": "Юго-Запад",
@@ -12181,7 +12461,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156655
   },
   {
-    "id": "ZPPP-0402",
+    "id": "ZPPP-0412",
     "planNumber": "412",
     "address": "Ленинский проспект, дом 55, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12209,7 +12489,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172341
   },
   {
-    "id": "ZPPP-0403",
+    "id": "ZPPP-0413",
     "planNumber": "413",
     "address": "Ленинский проспект, дом 55, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12237,7 +12517,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171761
   },
   {
-    "id": "ZPPP-0404",
+    "id": "ZPPP-0414",
     "planNumber": "414",
     "address": "Ленинский проспект, дом 55, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -12265,7 +12545,7 @@ window.SHELTERS_DATA = [
     "lon": 30.170576
   },
   {
-    "id": "ZPPP-0405",
+    "id": "ZPPP-0415",
     "planNumber": "415",
     "address": "Ленинский проспект, дом 56, строение 1",
     "districtPart": "Юго-Запад",
@@ -12293,7 +12573,7 @@ window.SHELTERS_DATA = [
     "lon": 30.159775
   },
   {
-    "id": "ZPPP-0406",
+    "id": "ZPPP-0416",
     "planNumber": "416",
     "address": "Ленинский проспект, дом 57, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12321,7 +12601,7 @@ window.SHELTERS_DATA = [
     "lon": 30.175315
   },
   {
-    "id": "ZPPP-0407",
+    "id": "ZPPP-0417",
     "planNumber": "417",
     "address": "Ленинский проспект, дом 57, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12349,7 +12629,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174752
   },
   {
-    "id": "ZPPP-0408",
+    "id": "ZPPP-0418",
     "planNumber": "418",
     "address": "Ленинский проспект, дом 64, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12377,7 +12657,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169586
   },
   {
-    "id": "ZPPP-0409",
+    "id": "ZPPP-0419",
     "planNumber": "419",
     "address": "Ленинский проспект, дом 66, корпус 2, строение 1",
     "districtPart": "Юго-Запад",
@@ -12409,7 +12689,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173403
   },
   {
-    "id": "ZPPP-0410",
+    "id": "ZPPP-0420",
     "planNumber": "420",
     "address": "Ленинский проспект, дом 67, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12437,7 +12717,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183843
   },
   {
-    "id": "ZPPP-0411",
+    "id": "ZPPP-0421",
     "planNumber": "421",
     "address": "Ленинский проспект, дом 72, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12469,7 +12749,7 @@ window.SHELTERS_DATA = [
     "lon": 30.182564
   },
   {
-    "id": "ZPPP-0412",
+    "id": "ZPPP-0422",
     "planNumber": "422",
     "address": "Ленинский проспект, дом 74, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12497,7 +12777,7 @@ window.SHELTERS_DATA = [
     "lon": 30.185369
   },
   {
-    "id": "ZPPP-0413",
+    "id": "ZPPP-0423",
     "planNumber": "423",
     "address": "Ленинский проспект, дом 74, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12529,7 +12809,7 @@ window.SHELTERS_DATA = [
     "lon": 30.185449
   },
   {
-    "id": "ZPPP-0414",
+    "id": "ZPPP-0424",
     "planNumber": "424",
     "address": "Ленинский проспект, дом 75, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12557,7 +12837,7 @@ window.SHELTERS_DATA = [
     "lon": 30.189535
   },
   {
-    "id": "ZPPP-0415",
+    "id": "ZPPP-0425",
     "planNumber": "425",
     "address": "Ленинский проспект, дом 75, корпус 2 литера А",
     "districtPart": "Юго-Запад",
@@ -12585,7 +12865,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190093
   },
   {
-    "id": "ZPPP-0416",
+    "id": "ZPPP-0426",
     "planNumber": "426",
     "address": "Ленинский проспект, дом 75, корпус 2 литера В",
     "districtPart": "Юго-Запад",
@@ -12613,7 +12893,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190093
   },
   {
-    "id": "ZPPP-0417",
+    "id": "ZPPP-0427",
     "planNumber": "427",
     "address": "Ленинский проспект, дом 75, корпус 2, литера Б",
     "districtPart": "Юго-Запад",
@@ -12641,7 +12921,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190093
   },
   {
-    "id": "ZPPP-0418",
+    "id": "ZPPP-0428",
     "planNumber": "428",
     "address": "Ленинский проспект, дом 76, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12669,7 +12949,7 @@ window.SHELTERS_DATA = [
     "lon": 30.187999
   },
   {
-    "id": "ZPPP-0419",
+    "id": "ZPPP-0429",
     "planNumber": "429",
     "address": "Ленинский проспект, дом 78, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12697,7 +12977,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192014
   },
   {
-    "id": "ZPPP-0420",
+    "id": "ZPPP-0430",
     "planNumber": "430",
     "address": "Ленинский проспект, дом 78, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12725,7 +13005,7 @@ window.SHELTERS_DATA = [
     "lon": 30.193548
   },
   {
-    "id": "ZPPP-0421",
+    "id": "ZPPP-0431",
     "planNumber": "431",
     "address": "Ленинский проспект, дом 79, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -12753,7 +13033,7 @@ window.SHELTERS_DATA = [
     "lon": 30.195731
   },
   {
-    "id": "ZPPP-0422",
+    "id": "ZPPP-0432",
     "planNumber": "432",
     "address": "Ленинский проспект, дом 80, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12781,7 +13061,7 @@ window.SHELTERS_DATA = [
     "lon": 30.194573
   },
   {
-    "id": "ZPPP-0423",
+    "id": "ZPPP-0433",
     "planNumber": "433",
     "address": "Ленинский проспект, дом 81, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12809,7 +13089,7 @@ window.SHELTERS_DATA = [
     "lon": 30.197998
   },
   {
-    "id": "ZPPP-0424",
+    "id": "ZPPP-0434",
     "planNumber": "434",
     "address": "Ленинский проспект, дом 82, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12837,7 +13117,7 @@ window.SHELTERS_DATA = [
     "lon": 30.196468
   },
   {
-    "id": "ZPPP-0425",
+    "id": "ZPPP-0435",
     "planNumber": "435",
     "address": "Ленинский проспект, дом 82, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12865,7 +13145,7 @@ window.SHELTERS_DATA = [
     "lon": 30.195972
   },
   {
-    "id": "ZPPP-0426",
+    "id": "ZPPP-0436",
     "planNumber": "436",
     "address": "Ленинский проспект, дом 82, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -12893,7 +13173,7 @@ window.SHELTERS_DATA = [
     "lon": 30.19745
   },
   {
-    "id": "ZPPP-0427",
+    "id": "ZPPP-0437",
     "planNumber": "437",
     "address": "Ленинский проспект, дом 84, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12921,7 +13201,7 @@ window.SHELTERS_DATA = [
     "lon": 30.200082
   },
   {
-    "id": "ZPPP-0428",
+    "id": "ZPPP-0438",
     "planNumber": "438",
     "address": "Ленинский проспект, дом 84, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -12949,7 +13229,7 @@ window.SHELTERS_DATA = [
     "lon": 30.199472
   },
   {
-    "id": "ZPPP-0429",
+    "id": "ZPPP-0439",
     "planNumber": "439",
     "address": "Ленинский проспект, дом 87, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -12977,7 +13257,7 @@ window.SHELTERS_DATA = [
     "lon": 30.203976
   },
   {
-    "id": "ZPPP-0430",
+    "id": "ZPPP-0440",
     "planNumber": "440",
     "address": "Ленинский проспект, дом 88, литера А",
     "districtPart": "Юго-Запад",
@@ -13005,7 +13285,7 @@ window.SHELTERS_DATA = [
     "lon": 30.205088
   },
   {
-    "id": "ZPPP-0431",
+    "id": "ZPPP-0441",
     "planNumber": "441",
     "address": "Ленинский проспект, дом 90, литера А",
     "districtPart": "Юго-Запад",
@@ -13037,7 +13317,7 @@ window.SHELTERS_DATA = [
     "lon": 30.208067
   },
   {
-    "id": "ZPPP-0432",
+    "id": "ZPPP-0442",
     "planNumber": "442",
     "address": "Ленинский проспект, дом 91, литера А",
     "districtPart": "Юго-Запад",
@@ -13065,7 +13345,7 @@ window.SHELTERS_DATA = [
     "lon": 30.206364
   },
   {
-    "id": "ZPPP-0433",
+    "id": "ZPPP-0443",
     "planNumber": "443",
     "address": "Ленинский проспект, дом 93, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -13093,7 +13373,7 @@ window.SHELTERS_DATA = [
     "lon": 30.207142
   },
   {
-    "id": "ZPPP-0434",
+    "id": "ZPPP-0444",
     "planNumber": "444",
     "address": "Ленинский проспект, дом 95, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -13121,7 +13401,7 @@ window.SHELTERS_DATA = [
     "lon": 30.211237
   },
   {
-    "id": "ZPPP-0435",
+    "id": "ZPPP-0445",
     "planNumber": "445",
     "address": "Ленинский проспект, дом 96, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -13165,7 +13445,7 @@ window.SHELTERS_DATA = [
     "lon": 30.216065
   },
   {
-    "id": "ZPPP-0436",
+    "id": "ZPPP-0446",
     "planNumber": "446",
     "address": "Ленинский проспект, дом 97, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -13193,7 +13473,7 @@ window.SHELTERS_DATA = [
     "lon": 30.213961
   },
   {
-    "id": "ZPPP-0437",
+    "id": "ZPPP-0447",
     "planNumber": "447",
     "address": "Летчика Лихолетова улица, дом 14, корпус 2, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -13221,7 +13501,7 @@ window.SHELTERS_DATA = [
     "lon": 30.10522
   },
   {
-    "id": "ZPPP-0438",
+    "id": "ZPPP-0448",
     "planNumber": "448",
     "address": "Летчика Лихолетова улица, дом 14, корпус 3, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -13249,7 +13529,7 @@ window.SHELTERS_DATA = [
     "lon": 30.106312
   },
   {
-    "id": "ZPPP-0439",
+    "id": "ZPPP-0449",
     "planNumber": "449",
     "address": "Летчика Лихолетова улица, дом 14, корпус 4, строение 1",
     "districtPart": "Сергиево / Новосергиево",
@@ -13277,7 +13557,7 @@ window.SHELTERS_DATA = [
     "lon": 30.105285
   },
   {
-    "id": "ZPPP-0440",
+    "id": "ZPPP-0450",
     "planNumber": "450",
     "address": "Летчика Пилютова улица, дом 10, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13313,7 +13593,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140989
   },
   {
-    "id": "ZPPP-0441",
+    "id": "ZPPP-0451",
     "planNumber": "451",
     "address": "Лётчика Пилютова улица, дом 12, литера А, пом. 1-Н, 2-Н, 3-Н, 4-Н",
     "districtPart": "Сосновая Поляна",
@@ -13342,7 +13622,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140734
   },
   {
-    "id": "ZPPP-0442",
+    "id": "ZPPP-0452",
     "planNumber": "452",
     "address": "Лётчика Пилютова улица, дом 14, литера А, пом. 1-Н, б/н1, б/н2",
     "districtPart": "Сосновая Поляна",
@@ -13371,7 +13651,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140638
   },
   {
-    "id": "ZPPP-0443",
+    "id": "ZPPP-0453",
     "planNumber": "453",
     "address": "Лётчика Пилютова улица, дом 16, корпус 1, литера А, пом. б/н1, 2-Н",
     "districtPart": "Сосновая Поляна",
@@ -13400,7 +13680,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140626
   },
   {
-    "id": "ZPPP-0444",
+    "id": "ZPPP-0454",
     "planNumber": "454",
     "address": "Лётчика Пилютова улица, дом 20, корпус 1, литера А, пом. 2-Н",
     "districtPart": "Сосновая Поляна",
@@ -13437,7 +13717,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140736
   },
   {
-    "id": "ZPPP-0445",
+    "id": "ZPPP-0455",
     "planNumber": "455",
     "address": "Лётчика Пилютова улица, дом 28, корпус 1, литера А, пом. 1-Н, б/н1",
     "districtPart": "Сосновая Поляна",
@@ -13466,7 +13746,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140577
   },
   {
-    "id": "ZPPP-0446",
+    "id": "ZPPP-0456",
     "planNumber": "456",
     "address": "Лётчика Пилютова улица, дом 28, корпус 2, литера А, пом. 1-Н",
     "districtPart": "Сосновая Поляна",
@@ -13495,7 +13775,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141234
   },
   {
-    "id": "ZPPP-0447",
+    "id": "ZPPP-0457",
     "planNumber": "457",
     "address": "Летчика Пилютова улица, дом 13, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13523,7 +13803,7 @@ window.SHELTERS_DATA = [
     "lon": 30.13739
   },
   {
-    "id": "ZPPP-0448",
+    "id": "ZPPP-0458",
     "planNumber": "458",
     "address": "Летчика Пилютова улица, дом 24, литер А",
     "districtPart": "Сосновая Поляна",
@@ -13571,7 +13851,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141288
   },
   {
-    "id": "ZPPP-0449",
+    "id": "ZPPP-0459",
     "planNumber": "459",
     "address": "Летчика Пилютова улица, дом 26, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13607,7 +13887,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141873
   },
   {
-    "id": "ZPPP-0450",
+    "id": "ZPPP-0460",
     "planNumber": "460",
     "address": "Лётчика Пилютова улица, дом 30, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -13636,7 +13916,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14106
   },
   {
-    "id": "ZPPP-0451",
+    "id": "ZPPP-0461",
     "planNumber": "461",
     "address": "Лётчика Пилютова улица, дом 32, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -13665,7 +13945,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140546
   },
   {
-    "id": "ZPPP-0452",
+    "id": "ZPPP-0462",
     "planNumber": "462",
     "address": "Лётчика Пилютова улица, дом 34, корпус 1, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -13694,7 +13974,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140611
   },
   {
-    "id": "ZPPP-0453",
+    "id": "ZPPP-0463",
     "planNumber": "463",
     "address": "Летчика Пилютова улица, дом 36, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13722,7 +14002,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140655
   },
   {
-    "id": "ZPPP-0454",
+    "id": "ZPPP-0464",
     "planNumber": "464",
     "address": "Летчика Пилютова улица, дом 40, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13750,7 +14030,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140674
   },
   {
-    "id": "ZPPP-0455",
+    "id": "ZPPP-0465",
     "planNumber": "465",
     "address": "Летчика Пилютова улица, дом 40, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13778,7 +14058,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141392
   },
   {
-    "id": "ZPPP-0456",
+    "id": "ZPPP-0466",
     "planNumber": "466",
     "address": "Летчика Пилютова улица, дом 44, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13806,7 +14086,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141161
   },
   {
-    "id": "ZPPP-0457",
+    "id": "ZPPP-0467",
     "planNumber": "467",
     "address": "Летчика Пилютова улица, дом 44, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13834,7 +14114,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14121
   },
   {
-    "id": "ZPPP-0458",
+    "id": "ZPPP-0468",
     "planNumber": "468",
     "address": "Летчика Пилютова улица, дом 5, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13862,7 +14142,7 @@ window.SHELTERS_DATA = [
     "lon": 30.137277
   },
   {
-    "id": "ZPPP-0459",
+    "id": "ZPPP-0469",
     "planNumber": "469",
     "address": "Летчика Пилютова улица, дом 50, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13890,7 +14170,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140695
   },
   {
-    "id": "ZPPP-0460",
+    "id": "ZPPP-0470",
     "planNumber": "470",
     "address": "Летчика Пилютова улица, дом 50, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13918,7 +14198,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141621
   },
   {
-    "id": "ZPPP-0461",
+    "id": "ZPPP-0471",
     "planNumber": "471",
     "address": "Летчика Пилютова улица, дом 54, корпус 1",
     "districtPart": "Сосновая Поляна",
@@ -13946,7 +14226,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140609
   },
   {
-    "id": "ZPPP-0462",
+    "id": "ZPPP-0472",
     "planNumber": "472",
     "address": "Летчика Пилютова улица, дом 54, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -13974,7 +14254,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141363
   },
   {
-    "id": "ZPPP-0463",
+    "id": "ZPPP-0473",
     "planNumber": "473",
     "address": "Лётчика Пилютова улица, дом 4, корпус 2, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -14003,7 +14283,7 @@ window.SHELTERS_DATA = [
     "lon": 30.141456
   },
   {
-    "id": "ZPPP-0464",
+    "id": "ZPPP-0474",
     "planNumber": "474",
     "address": "Лётчика Пилютова улица, дом 6, корпус 1, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -14032,7 +14312,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140647
   },
   {
-    "id": "ZPPP-0465",
+    "id": "ZPPP-0475",
     "planNumber": "475",
     "address": "Летчика Пилютова улица, дом 8, литера А",
     "districtPart": "Сосновая Поляна",
@@ -14079,7 +14359,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140708
   },
   {
-    "id": "ZPPP-0466",
+    "id": "ZPPP-0476",
     "planNumber": "476",
     "address": "Маршала Жукова проспект, дом 33, корпус 3, литера А",
     "districtPart": "Красносельский район",
@@ -14111,7 +14391,7 @@ window.SHELTERS_DATA = [
     "lon": 30.222401
   },
   {
-    "id": "ZPPP-0467",
+    "id": "ZPPP-0477",
     "planNumber": "477",
     "address": "Маршала Жукова проспект, дом 35, корпус 3, литера А",
     "districtPart": "Красносельский район",
@@ -14139,7 +14419,7 @@ window.SHELTERS_DATA = [
     "lon": 30.223041
   },
   {
-    "id": "ZPPP-0468",
+    "id": "ZPPP-0478",
     "planNumber": "478",
     "address": "Маршала Жукова проспект, дом 37, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -14167,7 +14447,7 @@ window.SHELTERS_DATA = [
     "lon": 30.223073
   },
   {
-    "id": "ZPPP-0469",
+    "id": "ZPPP-0479",
     "planNumber": "479",
     "address": "Маршала Жукова проспект, дом 37, корпус 3, литера А",
     "districtPart": "Красносельский район",
@@ -14195,7 +14475,7 @@ window.SHELTERS_DATA = [
     "lon": 30.220847
   },
   {
-    "id": "ZPPP-0470",
+    "id": "ZPPP-0480",
     "planNumber": "480",
     "address": "Маршала Жукова проспект, дом 41, литера Б",
     "districtPart": "Красносельский район",
@@ -14223,7 +14503,7 @@ window.SHELTERS_DATA = [
     "lon": 30.219486
   },
   {
-    "id": "ZPPP-0471",
+    "id": "ZPPP-0481",
     "planNumber": "481",
     "address": "Маршала Жукова проспект, дом 45, литера А",
     "districtPart": "Красносельский район",
@@ -14255,7 +14535,7 @@ window.SHELTERS_DATA = [
     "lon": 30.214871
   },
   {
-    "id": "ZPPP-0472",
+    "id": "ZPPP-0482",
     "planNumber": "482",
     "address": "Маршала Жукова проспект, дом 47, литера А",
     "districtPart": "Красносельский район",
@@ -14283,7 +14563,7 @@ window.SHELTERS_DATA = [
     "lon": 30.212572
   },
   {
-    "id": "ZPPP-0473",
+    "id": "ZPPP-0483",
     "planNumber": "483",
     "address": "Маршала Захарова проспект, дом 50, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -14315,7 +14595,7 @@ window.SHELTERS_DATA = [
     "lon": 30.203584
   },
   {
-    "id": "ZPPP-0474",
+    "id": "ZPPP-0484",
     "planNumber": "484",
     "address": "Маршала Захарова проспект, дом 17, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14347,7 +14627,7 @@ window.SHELTERS_DATA = [
     "lon": 30.18939
   },
   {
-    "id": "ZPPP-0475",
+    "id": "ZPPP-0485",
     "planNumber": "485",
     "address": "Маршала Захарова проспект, дом 22, корпус 1 литера В",
     "districtPart": "Юго-Запад",
@@ -14379,7 +14659,7 @@ window.SHELTERS_DATA = [
     "lon": 30.181265
   },
   {
-    "id": "ZPPP-0476",
+    "id": "ZPPP-0486",
     "planNumber": "486",
     "address": "Маршала Захарова проспект, дом 27, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -14415,7 +14695,7 @@ window.SHELTERS_DATA = [
     "lon": 30.203883
   },
   {
-    "id": "ZPPP-0477",
+    "id": "ZPPP-0487",
     "planNumber": "487",
     "address": "Маршала Захарова проспект, дом 30, корпус 1, литер А",
     "districtPart": "Юго-Запад",
@@ -14443,7 +14723,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192197
   },
   {
-    "id": "ZPPP-0478",
+    "id": "ZPPP-0488",
     "planNumber": "488",
     "address": "Маршала Захарова проспект, дом 30, корпус 1, литера В",
     "districtPart": "Юго-Запад",
@@ -14487,7 +14767,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192197
   },
   {
-    "id": "ZPPP-0479",
+    "id": "ZPPP-0489",
     "planNumber": "489",
     "address": "Маршала Захарова проспект, дом 37, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14515,7 +14795,7 @@ window.SHELTERS_DATA = [
     "lon": 30.210787
   },
   {
-    "id": "ZPPP-0480",
+    "id": "ZPPP-0490",
     "planNumber": "490",
     "address": "Маршала Захарова проспект, дом 39, литера А",
     "districtPart": "Юго-Запад",
@@ -14543,7 +14823,7 @@ window.SHELTERS_DATA = [
     "lon": 30.212101
   },
   {
-    "id": "ZPPP-0481",
+    "id": "ZPPP-0491",
     "planNumber": "491",
     "address": "Маршала Захарова проспект, дом 62, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -14575,7 +14855,7 @@ window.SHELTERS_DATA = [
     "lon": 30.214044
   },
   {
-    "id": "ZPPP-0482",
+    "id": "ZPPP-0492",
     "planNumber": "492",
     "address": "Маршала Захарова улица, дом 10, строение 1",
     "districtPart": "Юго-Запад",
@@ -14603,7 +14883,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156771
   },
   {
-    "id": "ZPPP-0483",
+    "id": "ZPPP-0493",
     "planNumber": "493",
     "address": "Маршала Захарова улица, дом 11, литера А",
     "districtPart": "Юго-Запад",
@@ -14631,7 +14911,7 @@ window.SHELTERS_DATA = [
     "lon": 30.181487
   },
   {
-    "id": "ZPPP-0484",
+    "id": "ZPPP-0494",
     "planNumber": "494",
     "address": "Маршала Захарова улица, дом 12, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -14659,7 +14939,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160076
   },
   {
-    "id": "ZPPP-0485",
+    "id": "ZPPP-0495",
     "planNumber": "495",
     "address": "Маршала Захарова улица, дом 12, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14687,7 +14967,7 @@ window.SHELTERS_DATA = [
     "lon": 30.161774
   },
   {
-    "id": "ZPPP-0486",
+    "id": "ZPPP-0496",
     "planNumber": "496",
     "address": "Маршала Захарова улица, дом 13, литера А",
     "districtPart": "Юго-Запад",
@@ -14715,7 +14995,7 @@ window.SHELTERS_DATA = [
     "lon": 30.183538
   },
   {
-    "id": "ZPPP-0487",
+    "id": "ZPPP-0497",
     "planNumber": "497",
     "address": "Маршала Захарова улица, дом 14, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14743,7 +15023,7 @@ window.SHELTERS_DATA = [
     "lon": 30.164636
   },
   {
-    "id": "ZPPP-0488",
+    "id": "ZPPP-0498",
     "planNumber": "498",
     "address": "Маршала Захарова улица, дом 14, корпус 4, литера А",
     "districtPart": "Юго-Запад",
@@ -14771,7 +15051,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166906
   },
   {
-    "id": "ZPPP-0489",
+    "id": "ZPPP-0499",
     "planNumber": "499",
     "address": "Маршала Захарова улица, дом 15, литера А",
     "districtPart": "Юго-Запад",
@@ -14807,7 +15087,7 @@ window.SHELTERS_DATA = [
     "lon": 30.18822
   },
   {
-    "id": "ZPPP-0490",
+    "id": "ZPPP-0500",
     "planNumber": "500",
     "address": "Маршала Захарова улица, дом 16, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -14835,7 +15115,7 @@ window.SHELTERS_DATA = [
     "lon": 30.167552
   },
   {
-    "id": "ZPPP-0491",
+    "id": "ZPPP-0501",
     "planNumber": "501",
     "address": "Маршала Захарова улица, дом 16, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14863,7 +15143,7 @@ window.SHELTERS_DATA = [
     "lon": 30.168338
   },
   {
-    "id": "ZPPP-0492",
+    "id": "ZPPP-0502",
     "planNumber": "502",
     "address": "Маршала Захарова улица, дом 16, корпус 3, литера А",
     "districtPart": "Юго-Запад",
@@ -14891,7 +15171,7 @@ window.SHELTERS_DATA = [
     "lon": 30.166817
   },
   {
-    "id": "ZPPP-0493",
+    "id": "ZPPP-0503",
     "planNumber": "503",
     "address": "Маршала Захарова улица, дом 18, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -14919,7 +15199,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172351
   },
   {
-    "id": "ZPPP-0494",
+    "id": "ZPPP-0504",
     "planNumber": "504",
     "address": "Маршала Захарова улица, дом 18, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -14947,7 +15227,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171073
   },
   {
-    "id": "ZPPP-0495",
+    "id": "ZPPP-0505",
     "planNumber": "505",
     "address": "Маршала Захарова улица, дом 22, корпус 1, литера Б",
     "districtPart": "Юго-Запад",
@@ -14975,7 +15255,7 @@ window.SHELTERS_DATA = [
     "lon": 30.181265
   },
   {
-    "id": "ZPPP-0496",
+    "id": "ZPPP-0506",
     "planNumber": "506",
     "address": "Маршала Захарова улица, дом 29, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -15011,7 +15291,7 @@ window.SHELTERS_DATA = [
     "lon": 30.205448
   },
   {
-    "id": "ZPPP-0497",
+    "id": "ZPPP-0507",
     "planNumber": "507",
     "address": "Маршала Захарова улица, дом 46, литера А",
     "districtPart": "Юго-Запад",
@@ -15039,7 +15319,7 @@ window.SHELTERS_DATA = [
     "lon": 30.201276
   },
   {
-    "id": "ZPPP-0498",
+    "id": "ZPPP-0508",
     "planNumber": "508",
     "address": "Маршала Захарова улица, дом 8, строение 1",
     "districtPart": "Юго-Запад",
@@ -15067,7 +15347,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154627
   },
   {
-    "id": "ZPPP-0499",
+    "id": "ZPPP-0509",
     "planNumber": "509",
     "address": "Маршала Захарова улица, дом 9, литера А",
     "districtPart": "Юго-Запад",
@@ -15095,7 +15375,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178655
   },
   {
-    "id": "ZPPP-0500",
+    "id": "ZPPP-0510",
     "planNumber": "510",
     "address": "Маршала Казакова проспект, дом 24, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -15123,7 +15403,7 @@ window.SHELTERS_DATA = [
     "lon": 30.225292
   },
   {
-    "id": "ZPPP-0501",
+    "id": "ZPPP-0511",
     "planNumber": "511",
     "address": "Маршала Казакова проспект, дом 32, литера А",
     "districtPart": "Юго-Запад",
@@ -15151,7 +15431,7 @@ window.SHELTERS_DATA = [
     "lon": 30.217356
   },
   {
-    "id": "ZPPP-0502",
+    "id": "ZPPP-0512",
     "planNumber": "512",
     "address": "Маршала Казакова проспект, дом 40, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15183,7 +15463,7 @@ window.SHELTERS_DATA = [
     "lon": 30.208025
   },
   {
-    "id": "ZPPP-0503",
+    "id": "ZPPP-0513",
     "planNumber": "513",
     "address": "Маршала Казакова улица, дом 44, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15211,7 +15491,7 @@ window.SHELTERS_DATA = [
     "lon": 30.201848
   },
   {
-    "id": "ZPPP-0504",
+    "id": "ZPPP-0514",
     "planNumber": "514",
     "address": "Маршала Казакова улица, дом 21, корпус 3, строение 1",
     "districtPart": "Юго-Запад",
@@ -15243,7 +15523,7 @@ window.SHELTERS_DATA = [
     "lon": 30.221383
   },
   {
-    "id": "ZPPP-0505",
+    "id": "ZPPP-0515",
     "planNumber": "515",
     "address": "Маршала Казакова улица, дом 22, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15271,7 +15551,7 @@ window.SHELTERS_DATA = [
     "lon": 30.226535
   },
   {
-    "id": "ZPPP-0506",
+    "id": "ZPPP-0516",
     "planNumber": "516",
     "address": "Маршала Казакова улица, дом 22, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -15299,7 +15579,7 @@ window.SHELTERS_DATA = [
     "lon": 30.226969
   },
   {
-    "id": "ZPPP-0507",
+    "id": "ZPPP-0517",
     "planNumber": "517",
     "address": "Маршала Казакова улица, дом 24, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15327,7 +15607,7 @@ window.SHELTERS_DATA = [
     "lon": 30.22527
   },
   {
-    "id": "ZPPP-0508",
+    "id": "ZPPP-0518",
     "planNumber": "518",
     "address": "Маршала Казакова улица, дом 26, литера А",
     "districtPart": "Юго-Запад",
@@ -15363,7 +15643,7 @@ window.SHELTERS_DATA = [
     "lon": 30.223561
   },
   {
-    "id": "ZPPP-0509",
+    "id": "ZPPP-0519",
     "planNumber": "519",
     "address": "Маршала Казакова улица, дом 44, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -15391,7 +15671,7 @@ window.SHELTERS_DATA = [
     "lon": 30.199871
   },
   {
-    "id": "ZPPP-0510",
+    "id": "ZPPP-0520",
     "planNumber": "520",
     "address": "Маршала Казакова улица, дом 50, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15419,7 +15699,7 @@ window.SHELTERS_DATA = [
     "lon": 30.196186
   },
   {
-    "id": "ZPPP-0511",
+    "id": "ZPPP-0521",
     "planNumber": "521",
     "address": "Маршала Казакова улица, дом 58, строение 1",
     "districtPart": "Юго-Запад",
@@ -15447,7 +15727,7 @@ window.SHELTERS_DATA = [
     "lon": 30.20764
   },
   {
-    "id": "ZPPP-0512",
+    "id": "ZPPP-0522",
     "planNumber": "522",
     "address": "Маршала Казакова улица, дом 60, корпус 1, строение 1",
     "districtPart": "Юго-Запад",
@@ -15475,7 +15755,7 @@ window.SHELTERS_DATA = [
     "lon": 30.188744
   },
   {
-    "id": "ZPPP-0513",
+    "id": "ZPPP-0523",
     "planNumber": "523",
     "address": "Маршала Казакова улица, дом 68, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15507,7 +15787,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178736
   },
   {
-    "id": "ZPPP-0514",
+    "id": "ZPPP-0524",
     "planNumber": "524",
     "address": "Маршала Казакова улица, дом 70, корпус 1, строение 2",
     "districtPart": "Юго-Запад",
@@ -15535,7 +15815,7 @@ window.SHELTERS_DATA = [
     "lon": 30.175814
   },
   {
-    "id": "ZPPP-0515",
+    "id": "ZPPP-0525",
     "planNumber": "525",
     "address": "Маршала Казакова улица, дом 72, корпус 1, строение 1",
     "districtPart": "Юго-Запад",
@@ -15563,7 +15843,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171817
   },
   {
-    "id": "ZPPP-0516",
+    "id": "ZPPP-0526",
     "planNumber": "526",
     "address": "Маршала Казакова улица, дом 78, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -15591,7 +15871,7 @@ window.SHELTERS_DATA = [
     "lon": 30.16566
   },
   {
-    "id": "ZPPP-0517",
+    "id": "ZPPP-0527",
     "planNumber": "527",
     "address": "Маршала Казакова улица, дом 82, корпус 1, строение 1",
     "districtPart": "Юго-Запад",
@@ -15619,7 +15899,7 @@ window.SHELTERS_DATA = [
     "lon": 30.16147
   },
   {
-    "id": "ZPPP-0518",
+    "id": "ZPPP-0528",
     "planNumber": "528",
     "address": "Маршала Казакова улица, дом 84, корпус 1, строение 1",
     "districtPart": "Юго-Запад",
@@ -15647,7 +15927,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158826
   },
   {
-    "id": "ZPPP-0519",
+    "id": "ZPPP-0529",
     "planNumber": "529",
     "address": "Матисова канала набережная, дом 1, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -15675,7 +15955,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148727
   },
   {
-    "id": "ZPPP-0520",
+    "id": "ZPPP-0530",
     "planNumber": "530",
     "address": "Матисова канала набережная, дом 3, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -15703,7 +15983,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15089
   },
   {
-    "id": "ZPPP-0521",
+    "id": "ZPPP-0531",
     "planNumber": "531",
     "address": "Матисова канала набережная, дом 5, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -15731,7 +16011,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152518
   },
   {
-    "id": "ZPPP-0522",
+    "id": "ZPPP-0532",
     "planNumber": "532",
     "address": "Моркой Пехоты улица, дом 26, корпус 1, строение 1",
     "districtPart": "Красносельский район",
@@ -15759,7 +16039,7 @@ window.SHELTERS_DATA = [
     "lon": 30.221272
   },
   {
-    "id": "ZPPP-0523",
+    "id": "ZPPP-0533",
     "planNumber": "533",
     "address": "Моркой Пехоты улица, дом 26, корпус 2, строение 1",
     "districtPart": "Красносельский район",
@@ -15787,7 +16067,7 @@ window.SHELTERS_DATA = [
     "lon": 30.221169
   },
   {
-    "id": "ZPPP-0524",
+    "id": "ZPPP-0534",
     "planNumber": "534",
     "address": "Набережная Дудергофского канала, дом 4, корпус 1, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -15815,7 +16095,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150989
   },
   {
-    "id": "ZPPP-0525",
+    "id": "ZPPP-0535",
     "planNumber": "535",
     "address": "Народного Ополчения проспект, дом 241, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -15843,7 +16123,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150567
   },
   {
-    "id": "ZPPP-0526",
+    "id": "ZPPP-0536",
     "planNumber": "536",
     "address": "Народного Ополчения проспект, 237, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -15871,7 +16151,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154539
   },
   {
-    "id": "ZPPP-0527",
+    "id": "ZPPP-0537",
     "planNumber": "537",
     "address": "Народного Ополчения проспект, дом 209, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -15907,7 +16187,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179978
   },
   {
-    "id": "ZPPP-0528",
+    "id": "ZPPP-0538",
     "planNumber": "538",
     "address": "Народного Ополчения проспект, дом 209, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -15955,7 +16235,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179943
   },
   {
-    "id": "ZPPP-0529",
+    "id": "ZPPP-0539",
     "planNumber": "539",
     "address": "Народного Ополчения проспект, дом 211, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -15991,7 +16271,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179018
   },
   {
-    "id": "ZPPP-0530",
+    "id": "ZPPP-0540",
     "planNumber": "540",
     "address": "Народного Ополчения проспект, дом 213, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16027,7 +16307,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178074
   },
   {
-    "id": "ZPPP-0531",
+    "id": "ZPPP-0541",
     "planNumber": "541",
     "address": "Народного Ополчения проспект, дом 219, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16055,7 +16335,7 @@ window.SHELTERS_DATA = [
     "lon": 30.171578
   },
   {
-    "id": "ZPPP-0532",
+    "id": "ZPPP-0542",
     "planNumber": "542",
     "address": "Народного Ополчения проспект, дом 221, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16083,7 +16363,7 @@ window.SHELTERS_DATA = [
     "lon": 30.169601
   },
   {
-    "id": "ZPPP-0533",
+    "id": "ZPPP-0543",
     "planNumber": "543",
     "address": "Народного Ополчения проспект, дом 227, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16111,7 +16391,7 @@ window.SHELTERS_DATA = [
     "lon": 30.161254
   },
   {
-    "id": "ZPPP-0534",
+    "id": "ZPPP-0544",
     "planNumber": "544",
     "address": "Народного Ополчения проспект, дом 229, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16143,7 +16423,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160076
   },
   {
-    "id": "ZPPP-0535",
+    "id": "ZPPP-0545",
     "planNumber": "545",
     "address": "Народного Ополчения проспект, дом 233, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16171,7 +16451,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157775
   },
   {
-    "id": "ZPPP-0536",
+    "id": "ZPPP-0546",
     "planNumber": "546",
     "address": "Народного Ополчения проспект, дом 241, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16199,7 +16479,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151684
   },
   {
-    "id": "ZPPP-0537",
+    "id": "ZPPP-0547",
     "planNumber": "547",
     "address": "Народного Ополчения проспект, дом 241, корпус 3, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16227,7 +16507,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151289
   },
   {
-    "id": "ZPPP-0538",
+    "id": "ZPPP-0548",
     "planNumber": "548",
     "address": "Народного Ополчения проспект, дом 241, корпус 4, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16255,7 +16535,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152039
   },
   {
-    "id": "ZPPP-0539",
+    "id": "ZPPP-0549",
     "planNumber": "549",
     "address": "Народного Ополчения проспект, дом 241, корпус 5, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16283,7 +16563,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152748
   },
   {
-    "id": "ZPPP-0540",
+    "id": "ZPPP-0550",
     "planNumber": "550",
     "address": "Народного Ополчения проспект, дом 243, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16311,7 +16591,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149222
   },
   {
-    "id": "ZPPP-0541",
+    "id": "ZPPP-0551",
     "planNumber": "551",
     "address": "Народного Ополчения проспект, дом 247, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16339,7 +16619,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145622
   },
   {
-    "id": "ZPPP-0542",
+    "id": "ZPPP-0552",
     "planNumber": "552",
     "address": "Народного Ополчения проспект, дом 249, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16367,7 +16647,7 @@ window.SHELTERS_DATA = [
     "lon": 30.144014
   },
   {
-    "id": "ZPPP-0543",
+    "id": "ZPPP-0553",
     "planNumber": "553",
     "address": "Новобелицкая улица, дом 6, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -16395,7 +16675,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152642
   },
   {
-    "id": "ZPPP-0544",
+    "id": "ZPPP-0554",
     "planNumber": "554",
     "address": "Новобелицкая улица, дом 6, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -16423,7 +16703,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152297
   },
   {
-    "id": "ZPPP-0545",
+    "id": "ZPPP-0555",
     "planNumber": "555",
     "address": "Отважных улица, дом 2, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -16455,7 +16735,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172788
   },
   {
-    "id": "ZPPP-0546",
+    "id": "ZPPP-0556",
     "planNumber": "556",
     "address": "Отважных улица, дом 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -16483,7 +16763,7 @@ window.SHELTERS_DATA = [
     "lon": 30.170331
   },
   {
-    "id": "ZPPP-0547",
+    "id": "ZPPP-0557",
     "planNumber": "557",
     "address": "Павлинская улица, дом 5, строение 1(до 01.11.2022 Петергофское шоссе, дом 72, корпус 5, строение 1 )",
     "districtPart": "Сергиево / Новосергиево",
@@ -16511,7 +16791,7 @@ window.SHELTERS_DATA = [
     "lon": 30.116354
   },
   {
-    "id": "ZPPP-0548",
+    "id": "ZPPP-0558",
     "planNumber": "558",
     "address": "Партизана Германа улица, дом 12, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16547,7 +16827,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177998
   },
   {
-    "id": "ZPPP-0549",
+    "id": "ZPPP-0559",
     "planNumber": "559",
     "address": "Партизана Германа улица, дом 23, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16575,7 +16855,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17448
   },
   {
-    "id": "ZPPP-0550",
+    "id": "ZPPP-0560",
     "planNumber": "560",
     "address": "Партизана Германа улица, дом 33, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16603,7 +16883,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174546
   },
   {
-    "id": "ZPPP-0551",
+    "id": "ZPPP-0561",
     "planNumber": "561",
     "address": "Партизана Германа улица, дом 10, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16635,7 +16915,7 @@ window.SHELTERS_DATA = [
     "lon": 30.176722
   },
   {
-    "id": "ZPPP-0552",
+    "id": "ZPPP-0562",
     "planNumber": "562",
     "address": "Партизана Германа улица, дом 11, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16663,7 +16943,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174401
   },
   {
-    "id": "ZPPP-0553",
+    "id": "ZPPP-0563",
     "planNumber": "563",
     "address": "Партизана Германа улица, дом 13, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16703,7 +16983,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173697
   },
   {
-    "id": "ZPPP-0554",
+    "id": "ZPPP-0564",
     "planNumber": "564",
     "address": "Партизана Германа улица, дом 14, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16735,7 +17015,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178466
   },
   {
-    "id": "ZPPP-0555",
+    "id": "ZPPP-0565",
     "planNumber": "565",
     "address": "Партизана Германа улица, дом 17, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16763,7 +17043,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174361
   },
   {
-    "id": "ZPPP-0556",
+    "id": "ZPPP-0566",
     "planNumber": "566",
     "address": "Партизана Германа улица, дом 18, корпус 1, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16799,7 +17079,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17683
   },
   {
-    "id": "ZPPP-0557",
+    "id": "ZPPP-0567",
     "planNumber": "567",
     "address": "Партизана Германа улица, дом 19, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16827,7 +17107,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173884
   },
   {
-    "id": "ZPPP-0558",
+    "id": "ZPPP-0568",
     "planNumber": "568",
     "address": "Партизана Германа улица, дом 21, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16855,7 +17135,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172559
   },
   {
-    "id": "ZPPP-0559",
+    "id": "ZPPP-0569",
     "planNumber": "569",
     "address": "Партизана Германа улица, дом 22, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16883,7 +17163,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179552
   },
   {
-    "id": "ZPPP-0560",
+    "id": "ZPPP-0570",
     "planNumber": "570",
     "address": "Партизана Германа улица, дом 24, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16911,7 +17191,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178326
   },
   {
-    "id": "ZPPP-0561",
+    "id": "ZPPP-0571",
     "planNumber": "571",
     "address": "Партизана Германа улица, дом 26, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16943,7 +17223,7 @@ window.SHELTERS_DATA = [
     "lon": 30.176963
   },
   {
-    "id": "ZPPP-0562",
+    "id": "ZPPP-0572",
     "planNumber": "572",
     "address": "Партизана Германа улица, дом 28, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -16975,7 +17255,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17938
   },
   {
-    "id": "ZPPP-0563",
+    "id": "ZPPP-0573",
     "planNumber": "573",
     "address": "Партизана Германа улица, дом 30, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17011,7 +17291,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177232
   },
   {
-    "id": "ZPPP-0564",
+    "id": "ZPPP-0574",
     "planNumber": "574",
     "address": "Партизана Германа улица, дом 30, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17047,7 +17327,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178073
   },
   {
-    "id": "ZPPP-0565",
+    "id": "ZPPP-0575",
     "planNumber": "575",
     "address": "Партизана Германа улица, дом 32, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17083,7 +17363,7 @@ window.SHELTERS_DATA = [
     "lon": 30.17822
   },
   {
-    "id": "ZPPP-0566",
+    "id": "ZPPP-0576",
     "planNumber": "576",
     "address": "Партизана Германа улица, дом 32, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17127,7 +17407,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177062
   },
   {
-    "id": "ZPPP-0567",
+    "id": "ZPPP-0577",
     "planNumber": "577",
     "address": "Партизана Германа улица, дом 36, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17167,7 +17447,7 @@ window.SHELTERS_DATA = [
     "lon": 30.178213
   },
   {
-    "id": "ZPPP-0568",
+    "id": "ZPPP-0578",
     "planNumber": "578",
     "address": "Партизана Германа улица, дом 36, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17207,7 +17487,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177087
   },
   {
-    "id": "ZPPP-0569",
+    "id": "ZPPP-0579",
     "planNumber": "579",
     "address": "Партизана Германа улица, дом 37, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17239,7 +17519,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173869
   },
   {
-    "id": "ZPPP-0570",
+    "id": "ZPPP-0580",
     "planNumber": "580",
     "address": "Партизана Германа улица, дом 38/215, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17275,7 +17555,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177288
   },
   {
-    "id": "ZPPP-0571",
+    "id": "ZPPP-0581",
     "planNumber": "581",
     "address": "Партизана Германа улица, дом 41 корпус 3, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17303,7 +17583,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172058
   },
   {
-    "id": "ZPPP-0572",
+    "id": "ZPPP-0582",
     "planNumber": "582",
     "address": "Партизана Германа улица, дом 41, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17343,7 +17623,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174615
   },
   {
-    "id": "ZPPP-0573",
+    "id": "ZPPP-0583",
     "planNumber": "583",
     "address": "Партизана Германа улица, дом 43, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17371,7 +17651,7 @@ window.SHELTERS_DATA = [
     "lon": 30.174645
   },
   {
-    "id": "ZPPP-0574",
+    "id": "ZPPP-0584",
     "planNumber": "584",
     "address": "Партизана Германа улица, дом 45, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17399,7 +17679,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173231
   },
   {
-    "id": "ZPPP-0575",
+    "id": "ZPPP-0585",
     "planNumber": "585",
     "address": "Партизана Германа улица, дом 6, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17427,7 +17707,7 @@ window.SHELTERS_DATA = [
     "lon": 30.176728
   },
   {
-    "id": "ZPPP-0576",
+    "id": "ZPPP-0586",
     "planNumber": "586",
     "address": "Партизана Германа улица, дом 7, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17455,7 +17735,7 @@ window.SHELTERS_DATA = [
     "lon": 30.173611
   },
   {
-    "id": "ZPPP-0577",
+    "id": "ZPPP-0587",
     "planNumber": "587",
     "address": "Партизана Германа улица, дом 8, корпус 2, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17483,7 +17763,7 @@ window.SHELTERS_DATA = [
     "lon": 30.177904
   },
   {
-    "id": "ZPPP-0578",
+    "id": "ZPPP-0588",
     "planNumber": "588",
     "address": "Партизана Германа улица, дом 9, литера А",
     "districtPart": "Урицк / Сосновая Поляна",
@@ -17519,7 +17799,7 @@ window.SHELTERS_DATA = [
     "lon": 30.172526
   },
   {
-    "id": "ZPPP-0579",
+    "id": "ZPPP-0589",
     "planNumber": "589",
     "address": "Патриотов проспект, дом 35, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -17547,7 +17827,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145501
   },
   {
-    "id": "ZPPP-0580",
+    "id": "ZPPP-0590",
     "planNumber": "590",
     "address": "Патриотов проспект, дом 33, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -17575,7 +17855,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147943
   },
   {
-    "id": "ZPPP-0581",
+    "id": "ZPPP-0591",
     "planNumber": "591",
     "address": "Патриотов проспект, дом34, строение 1",
     "districtPart": "Балтийская жемчужина",
@@ -17603,7 +17883,119 @@ window.SHELTERS_DATA = [
     "lon": 30.145554
   },
   {
-    "id": "ZPPP-0582",
+    "id": "ZPPP-0592",
+    "planNumber": "592",
+    "address": "Петергофское шоссе, 84, корпус 11, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 241,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 84, корп. 11, лит. А",
+        "count": 241
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.847085,
+    "lon": 30.107545
+  },
+  {
+    "id": "ZPPP-0593",
+    "planNumber": "593",
+    "address": "Петергофское шоссе, дом 84, корпус 10, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 288,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 84, корп. 10, лит. А",
+        "count": 288
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.847821,
+    "lon": 30.107157
+  },
+  {
+    "id": "ZPPP-0594",
+    "planNumber": "594",
+    "address": "Петергофское шоссе, дом 90, корпус 1, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 290,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 90, корп. 1, лит. А",
+        "count": 290
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.849853,
+    "lon": 30.10127
+  },
+  {
+    "id": "ZPPP-0595",
+    "planNumber": "595",
+    "address": "Петергофское шоссе, 88, корпус 3, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 100,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 88, корп. 3, лит. А",
+        "count": 100
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.848975,
+    "lon": 30.104419
+  },
+  {
+    "id": "ZPPP-0596",
     "planNumber": "596",
     "address": "Петергофское шоссе, дом 11/21, литера Б",
     "districtPart": "Красносельский район",
@@ -17639,7 +18031,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192221
   },
   {
-    "id": "ZPPP-0583",
+    "id": "ZPPP-0597",
     "planNumber": "597",
     "address": "Петергофское шоссе, дом 13, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -17671,7 +18063,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190122
   },
   {
-    "id": "ZPPP-0584",
+    "id": "ZPPP-0598",
     "planNumber": "598",
     "address": "Петергофское шоссе, дом 15, корпус 2, литера А",
     "districtPart": "Красносельский район",
@@ -17711,7 +18103,7 @@ window.SHELTERS_DATA = [
     "lon": 30.188322
   },
   {
-    "id": "ZPPP-0585",
+    "id": "ZPPP-0599",
     "planNumber": "599",
     "address": "Петергофское шоссе, дом 17, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -17747,7 +18139,7 @@ window.SHELTERS_DATA = [
     "lon": 30.186988
   },
   {
-    "id": "ZPPP-0586",
+    "id": "ZPPP-0600",
     "planNumber": "600",
     "address": "Петергофское шоссе, дом 19/33, литера А",
     "districtPart": "Красносельский район",
@@ -17775,7 +18167,7 @@ window.SHELTERS_DATA = [
     "lon": 30.182928
   },
   {
-    "id": "ZPPP-0587",
+    "id": "ZPPP-0601",
     "planNumber": "601",
     "address": "Петергофское шоссе, дом 21, корпус1, литера А",
     "districtPart": "Красносельский район",
@@ -17807,7 +18199,7 @@ window.SHELTERS_DATA = [
     "lon": 30.180127
   },
   {
-    "id": "ZPPP-0588",
+    "id": "ZPPP-0602",
     "planNumber": "602",
     "address": "Петергофское шоссе, дом 3, корпус 6, литера А",
     "districtPart": "Красносельский район",
@@ -17835,7 +18227,7 @@ window.SHELTERS_DATA = [
     "lon": 30.206892
   },
   {
-    "id": "ZPPP-0589",
+    "id": "ZPPP-0603",
     "planNumber": "603",
     "address": "Петергофское шоссе, дом 43, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -17863,7 +18255,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156816
   },
   {
-    "id": "ZPPP-0590",
+    "id": "ZPPP-0604",
     "planNumber": "604",
     "address": "Петергофское шоссе, дом 43, корпус 2, литера А",
     "districtPart": "Красносельский район",
@@ -17891,7 +18283,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157784
   },
   {
-    "id": "ZPPP-0591",
+    "id": "ZPPP-0605",
     "planNumber": "605",
     "address": "Петергофское шоссе, дом 43, корпус 3, литера А",
     "districtPart": "Красносельский район",
@@ -17919,7 +18311,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157784
   },
   {
-    "id": "ZPPP-0592",
+    "id": "ZPPP-0606",
     "planNumber": "606",
     "address": "Петергофское шоссе, дом 45, литер А, литера А",
     "districtPart": "Красносельский район",
@@ -17947,7 +18339,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152763
   },
   {
-    "id": "ZPPP-0593",
+    "id": "ZPPP-0607",
     "planNumber": "607",
     "address": "Петергофское шоссе, дом 53, литер А, литера А",
     "districtPart": "Красносельский район",
@@ -17975,7 +18367,7 @@ window.SHELTERS_DATA = [
     "lon": 30.140149
   },
   {
-    "id": "ZPPP-0594",
+    "id": "ZPPP-0608",
     "planNumber": "608",
     "address": "Петергофское шоссе, дом 55, корпус 1, литера А",
     "districtPart": "Красносельский район",
@@ -18003,7 +18395,7 @@ window.SHELTERS_DATA = [
     "lon": 30.138045
   },
   {
-    "id": "ZPPP-0595",
+    "id": "ZPPP-0609",
     "planNumber": "609",
     "address": "Петергофское шоссе, дом 57, литера А",
     "districtPart": "Красносельский район",
@@ -18031,7 +18423,7 @@ window.SHELTERS_DATA = [
     "lon": 30.136205
   },
   {
-    "id": "ZPPP-0596",
+    "id": "ZPPP-0610",
     "planNumber": "610",
     "address": "Петергофское шоссе, дом 59, литера А",
     "districtPart": "Красносельский район",
@@ -18059,7 +18451,7 @@ window.SHELTERS_DATA = [
     "lon": 30.134684
   },
   {
-    "id": "ZPPP-0597",
+    "id": "ZPPP-0611",
     "planNumber": "611",
     "address": "Петергофское шоссе, дом 72, корпус 6, строение 1",
     "districtPart": "Красносельский район",
@@ -18091,7 +18483,7 @@ window.SHELTERS_DATA = [
     "lon": 30.115394
   },
   {
-    "id": "ZPPP-0598",
+    "id": "ZPPP-0612",
     "planNumber": "612",
     "address": "Петергофское шоссе, дом 78, корпус 10, литера А",
     "districtPart": "Красносельский район",
@@ -18123,7 +18515,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110624
   },
   {
-    "id": "ZPPP-0599",
+    "id": "ZPPP-0613",
     "planNumber": "613",
     "address": "Петергофское шоссе, дом 78, корпус 14, литера А",
     "districtPart": "Красносельский район",
@@ -18167,7 +18559,35 @@ window.SHELTERS_DATA = [
     "lon": 30.113761
   },
   {
-    "id": "ZPPP-0600",
+    "id": "ZPPP-0614",
+    "planNumber": "614",
+    "address": "Петергофское шоссе, дом 84, корпус 12, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 101,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 84, корп. 12, лит. А",
+        "count": 101
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.847469,
+    "lon": 30.108767
+  },
+  {
+    "id": "ZPPP-0615",
     "planNumber": "615",
     "address": "Петергофское шоссе, дом 84, корпус 14, литера А",
     "districtPart": "Красносельский район",
@@ -18195,7 +18615,7 @@ window.SHELTERS_DATA = [
     "lon": 30.109639
   },
   {
-    "id": "ZPPP-0601",
+    "id": "ZPPP-0616",
     "planNumber": "616",
     "address": "Петергофское шоссе, дом 84, корпус 15, литера А",
     "districtPart": "Красносельский район",
@@ -18223,7 +18643,7 @@ window.SHELTERS_DATA = [
     "lon": 30.109822
   },
   {
-    "id": "ZPPP-0602",
+    "id": "ZPPP-0617",
     "planNumber": "617",
     "address": "Петергофское шоссе, дом 84, корпус 17, литера А",
     "districtPart": "Красносельский район",
@@ -18251,7 +18671,7 @@ window.SHELTERS_DATA = [
     "lon": 30.111507
   },
   {
-    "id": "ZPPP-0603",
+    "id": "ZPPP-0618",
     "planNumber": "618",
     "address": "Петергофское шоссе, дом 84, корпус 18, литера А",
     "districtPart": "Красносельский район",
@@ -18279,7 +18699,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110115
   },
   {
-    "id": "ZPPP-0604",
+    "id": "ZPPP-0619",
     "planNumber": "619",
     "address": "Петергофское шоссе, дом 84, корпус 19, строение 1",
     "districtPart": "Красносельский район",
@@ -18307,7 +18727,7 @@ window.SHELTERS_DATA = [
     "lon": 30.111982
   },
   {
-    "id": "ZPPP-0605",
+    "id": "ZPPP-0620",
     "planNumber": "620",
     "address": "Петергофское шоссе, дом 84, корпус 3, литера А",
     "districtPart": "Красносельский район",
@@ -18335,7 +18755,7 @@ window.SHELTERS_DATA = [
     "lon": 30.10999
   },
   {
-    "id": "ZPPP-0606",
+    "id": "ZPPP-0621",
     "planNumber": "621",
     "address": "Петергофское шоссе, дом 84, корпус 4, литера А",
     "districtPart": "Красносельский район",
@@ -18363,7 +18783,35 @@ window.SHELTERS_DATA = [
     "lon": 30.111243
   },
   {
-    "id": "ZPPP-0607",
+    "id": "ZPPP-0622",
+    "planNumber": "622",
+    "address": "Петергофское шоссе, дом 84, корпус 5, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 93,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 84, корп. 5, лит. А",
+        "count": 93
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.848545,
+    "lon": 30.10928
+  },
+  {
+    "id": "ZPPP-0623",
     "planNumber": "623",
     "address": "Петергофское шоссе, дом 84, корпус 6, литера А",
     "districtPart": "Красносельский район",
@@ -18391,7 +18839,7 @@ window.SHELTERS_DATA = [
     "lon": 30.110279
   },
   {
-    "id": "ZPPP-0608",
+    "id": "ZPPP-0624",
     "planNumber": "624",
     "address": "Петергофское шоссе, дом 84, корпус 7, литера А",
     "districtPart": "Красносельский район",
@@ -18423,7 +18871,107 @@ window.SHELTERS_DATA = [
     "lon": 30.111244
   },
   {
-    "id": "ZPPP-0609",
+    "id": "ZPPP-0625",
+    "planNumber": "625",
+    "address": "Петергофское шоссе, дом 84, корпус 9, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 256,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 84, корп. 9, лит. А",
+        "count": 256
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.84804,
+    "lon": 30.10817
+  },
+  {
+    "id": "ZPPP-0626",
+    "planNumber": "626",
+    "address": "Петергофское шоссе, дом 86, корпус 3, строение 1",
+    "districtPart": "Красносельский район",
+    "group": "2",
+    "objectKind": "Паркинг",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 1364,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 86, корп. 3, строение 1",
+        "count": 1159
+      },
+      {
+        "address": "Петергофское шоссе, д. 86",
+        "count": 97
+      },
+      {
+        "address": "Петергофское шоссе, д. 86, корп. 2",
+        "count": 108
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": false,
+    "hasParking": true,
+    "type": "group2_parking",
+    "typeLabel": "2 группа — Паркинг",
+    "lat": 59.847774,
+    "lon": 30.10542
+  },
+  {
+    "id": "ZPPP-0627",
+    "planNumber": "627",
+    "address": "Петергофское шоссе, дом 88, корпус 1, литера А",
+    "districtPart": "Красносельский район",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "",
+    "capacity": 519,
+    "note": "",
+    "includedStructures": [],
+    "assignedHouses": [
+      {
+        "address": "Петергофское шоссе, д. 88, корп. 1, лит. А",
+        "count": 140
+      },
+      {
+        "address": "Петергофское шоссе, д. 88, корп. 2",
+        "count": 180
+      },
+      {
+        "address": "Петергофское шоссе, д. 90, корп. 3",
+        "count": 199
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": false,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "group3_basement",
+    "typeLabel": "3 группа — Подвал",
+    "lat": 59.849946,
+    "lon": 30.103164
+  },
+  {
+    "id": "ZPPP-0628",
     "planNumber": "628",
     "address": "Пионерстроя улица, дом 10, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18455,7 +19003,7 @@ window.SHELTERS_DATA = [
     "lon": 30.130209
   },
   {
-    "id": "ZPPP-0610",
+    "id": "ZPPP-0629",
     "planNumber": "629",
     "address": "Пионерстроя улица, дом 12, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18487,7 +19035,7 @@ window.SHELTERS_DATA = [
     "lon": 30.134006
   },
   {
-    "id": "ZPPP-0611",
+    "id": "ZPPP-0630",
     "planNumber": "630",
     "address": "Пионерстроя улица, дом 14, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18515,7 +19063,7 @@ window.SHELTERS_DATA = [
     "lon": 30.129784
   },
   {
-    "id": "ZPPP-0612",
+    "id": "ZPPP-0631",
     "planNumber": "631",
     "address": "Пионерстроя улица, дом 14, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18543,7 +19091,7 @@ window.SHELTERS_DATA = [
     "lon": 30.131345
   },
   {
-    "id": "ZPPP-0613",
+    "id": "ZPPP-0632",
     "planNumber": "632",
     "address": "Пионерстроя улица, дом 15, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18571,7 +19119,7 @@ window.SHELTERS_DATA = [
     "lon": 30.125781
   },
   {
-    "id": "ZPPP-0614",
+    "id": "ZPPP-0633",
     "planNumber": "633",
     "address": "Пионерстроя улица, дом 18, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18603,7 +19151,7 @@ window.SHELTERS_DATA = [
     "lon": 30.130078
   },
   {
-    "id": "ZPPP-0615",
+    "id": "ZPPP-0634",
     "planNumber": "634",
     "address": "Пионерстроя улица, дом 18, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18631,7 +19179,7 @@ window.SHELTERS_DATA = [
     "lon": 30.128484
   },
   {
-    "id": "ZPPP-0616",
+    "id": "ZPPP-0635",
     "planNumber": "635",
     "address": "Пионерстроя улица, дом 20/157, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18659,7 +19207,7 @@ window.SHELTERS_DATA = [
     "lon": 30.127318
   },
   {
-    "id": "ZPPP-0617",
+    "id": "ZPPP-0636",
     "planNumber": "636",
     "address": "Пионерстроя улица, дом 21, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18687,7 +19235,7 @@ window.SHELTERS_DATA = [
     "lon": 30.12937
   },
   {
-    "id": "ZPPP-0618",
+    "id": "ZPPP-0637",
     "planNumber": "637",
     "address": "Пионерстроя улица, дом 27, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18715,7 +19263,7 @@ window.SHELTERS_DATA = [
     "lon": 30.126982
   },
   {
-    "id": "ZPPP-0619",
+    "id": "ZPPP-0638",
     "planNumber": "638",
     "address": "Пионерстроя улица, дом 29, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18743,7 +19291,7 @@ window.SHELTERS_DATA = [
     "lon": 30.125833
   },
   {
-    "id": "ZPPP-0620",
+    "id": "ZPPP-0639",
     "planNumber": "639",
     "address": "Пионерстроя улица, дом 7, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18771,7 +19319,7 @@ window.SHELTERS_DATA = [
     "lon": 30.127913
   },
   {
-    "id": "ZPPP-0621",
+    "id": "ZPPP-0640",
     "planNumber": "640",
     "address": "Пионерстроя улица, дом 7, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18799,7 +19347,7 @@ window.SHELTERS_DATA = [
     "lon": 30.127015
   },
   {
-    "id": "ZPPP-0622",
+    "id": "ZPPP-0641",
     "planNumber": "641",
     "address": "Пионерстроя улица, дом 7, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18827,7 +19375,43 @@ window.SHELTERS_DATA = [
     "lon": 30.125536
   },
   {
-    "id": "ZPPP-0623",
+    "id": "ZPPP-0642",
+    "planNumber": "642",
+    "address": "Пограничника Гарькавого улица, дом 15, корпус 2, литера А",
+    "districtPart": "Сосновая Поляна",
+    "group": "3",
+    "objectKind": "Подвал",
+    "inventoryNumber": "",
+    "entrances": "№ 1",
+    "capacity": 129,
+    "note": "",
+    "includedStructures": [
+      {
+        "type": "ПРУ",
+        "inventoryNumber": "5927-78",
+        "room": "пом. б/н 1",
+        "entrances": "№ 1",
+        "capacity": 0
+      }
+    ],
+    "assignedHouses": [
+      {
+        "address": "Пограничника Гарькавого улица, д. 15, корп. 2, лит. А",
+        "count": 129
+      }
+    ],
+    "isDemo": false,
+    "hasShelter": false,
+    "hasPru": true,
+    "hasBasement": true,
+    "hasParking": false,
+    "type": "pru",
+    "typeLabel": "Подвал (3 гр.) + ПРУ",
+    "lat": 59.840411,
+    "lon": 30.145997
+  },
+  {
+    "id": "ZPPP-0643",
     "planNumber": "643",
     "address": "Пограничника Гарькавого улица, дом 17, корпус 2, литера А, пом. 1-Н, б/н1",
     "districtPart": "Сосновая Поляна",
@@ -18856,7 +19440,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145984
   },
   {
-    "id": "ZPPP-0624",
+    "id": "ZPPP-0644",
     "planNumber": "644",
     "address": "Пограничника Гарькавого улица, дом 19, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18896,7 +19480,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146222
   },
   {
-    "id": "ZPPP-0625",
+    "id": "ZPPP-0645",
     "planNumber": "645",
     "address": "Пограничника Гарькавого улица, дом 19, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -18925,7 +19509,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145772
   },
   {
-    "id": "ZPPP-0626",
+    "id": "ZPPP-0646",
     "planNumber": "646",
     "address": "Пограничника Гарькавого улица, дом 21, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -18977,7 +19561,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146239
   },
   {
-    "id": "ZPPP-0627",
+    "id": "ZPPP-0647",
     "planNumber": "647",
     "address": "Пограничника Гарькавого улица, дом 23, корпус 2, литера А, пом. 3-Н",
     "districtPart": "Сосновая Поляна",
@@ -19006,7 +19590,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145912
   },
   {
-    "id": "ZPPP-0628",
+    "id": "ZPPP-0648",
     "planNumber": "648",
     "address": "Пограничника Гарькавого улица, дом 25, корпус 2, литера А, пом. 1-Н, 2-Н",
     "districtPart": "Сосновая Поляна",
@@ -19035,7 +19619,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145861
   },
   {
-    "id": "ZPPP-0629",
+    "id": "ZPPP-0649",
     "planNumber": "649",
     "address": "Пограничника Гарькавого улица, дом 26, корпус 3, литера А, пом. б/н1, б/н2, б/н3, б/н4",
     "districtPart": "Сосновая Поляна",
@@ -19064,7 +19648,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149502
   },
   {
-    "id": "ZPPP-0630",
+    "id": "ZPPP-0650",
     "planNumber": "650",
     "address": "Пограничника Гарькавого улица, дом 26, корпус 4, литера А, пом. б/н1, б/н2, б/н3, б/н4, б/н5, б/н6, б/н7",
     "districtPart": "Сосновая Поляна",
@@ -19093,7 +19677,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150632
   },
   {
-    "id": "ZPPP-0631",
+    "id": "ZPPP-0651",
     "planNumber": "651",
     "address": "Пограничника Гарькавого улица, дом 28, корпус 4, литера А, пом. б/н1, б/н2, б/н3, б/н4, б/н5, б/н6, б/н7",
     "districtPart": "Сосновая Поляна",
@@ -19122,7 +19706,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15058
   },
   {
-    "id": "ZPPP-0632",
+    "id": "ZPPP-0652",
     "planNumber": "652",
     "address": "Пограничника Гарькавого улица, дом 3, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19150,7 +19734,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146073
   },
   {
-    "id": "ZPPP-0633",
+    "id": "ZPPP-0653",
     "planNumber": "653",
     "address": "Пограничника Гарькавого улица, дом 36, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19186,7 +19770,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150045
   },
   {
-    "id": "ZPPP-0634",
+    "id": "ZPPP-0654",
     "planNumber": "654",
     "address": "Пограничника Гарькавого улица, дом 38, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19218,7 +19802,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147741
   },
   {
-    "id": "ZPPP-0635",
+    "id": "ZPPP-0655",
     "planNumber": "655",
     "address": "Пограничника Гарькавого улица, дом 40, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19246,7 +19830,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148045
   },
   {
-    "id": "ZPPP-0636",
+    "id": "ZPPP-0656",
     "planNumber": "656",
     "address": "Пограничника Гарькавого улица, дом 44, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19286,7 +19870,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151435
   },
   {
-    "id": "ZPPP-0637",
+    "id": "ZPPP-0657",
     "planNumber": "657",
     "address": "Пограничника Гарькавого улица, дом 45, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19314,7 +19898,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146055
   },
   {
-    "id": "ZPPP-0638",
+    "id": "ZPPP-0658",
     "planNumber": "658",
     "address": "Пограничника Гарькавого улица, дом 46, корпус 2",
     "districtPart": "Сосновая Поляна",
@@ -19342,7 +19926,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148986
   },
   {
-    "id": "ZPPP-0639",
+    "id": "ZPPP-0659",
     "planNumber": "659",
     "address": "Пограничника Гарькавого улица, дом 48, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19370,7 +19954,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147496
   },
   {
-    "id": "ZPPP-0640",
+    "id": "ZPPP-0660",
     "planNumber": "660",
     "address": "Пограничника Гарькавого улица, дом 48, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19398,7 +19982,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14818
   },
   {
-    "id": "ZPPP-0641",
+    "id": "ZPPP-0661",
     "planNumber": "661",
     "address": "Пограничника Гарькавого улица, дом 7, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19426,7 +20010,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145396
   },
   {
-    "id": "ZPPP-0642",
+    "id": "ZPPP-0662",
     "planNumber": "662",
     "address": "Пограничника Гарькавого улица, дом 6, корпус 1, литера А, пом. 1-Н, б/н 2, б/н 3, б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19455,7 +20039,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147704
   },
   {
-    "id": "ZPPP-0643",
+    "id": "ZPPP-0663",
     "planNumber": "663",
     "address": "Пограничника Гарькавого улица, дом 6, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19484,7 +20068,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148628
   },
   {
-    "id": "ZPPP-0644",
+    "id": "ZPPP-0664",
     "planNumber": "664",
     "address": "Пограничника Гарькавого улица, дом 10, корпус 1, литера А, пом. 1-Н, 2-Н, 3-Н",
     "districtPart": "Сосновая Поляна",
@@ -19513,7 +20097,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147319
   },
   {
-    "id": "ZPPP-0645",
+    "id": "ZPPP-0665",
     "planNumber": "665",
     "address": "Пограничника Гарькавого улица, дом 8, корпус 1, литера А, пом. 1-Н, б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19542,7 +20126,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147343
   },
   {
-    "id": "ZPPP-0646",
+    "id": "ZPPP-0666",
     "planNumber": "666",
     "address": "Пограничника Гарькавого улица, дом 8, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19571,7 +20155,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147962
   },
   {
-    "id": "ZPPP-0647",
+    "id": "ZPPP-0667",
     "planNumber": "667",
     "address": "Пограничника Гарькавого улица, дом 8, корпус 3, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19600,7 +20184,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148614
   },
   {
-    "id": "ZPPP-0648",
+    "id": "ZPPP-0668",
     "planNumber": "668",
     "address": "Пограничника Гарькавого улица, дом 10, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19629,7 +20213,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148598
   },
   {
-    "id": "ZPPP-0649",
+    "id": "ZPPP-0669",
     "planNumber": "669",
     "address": "Пограничника Гарькавого улица, дом 12, корпус 1, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19658,7 +20242,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147686
   },
   {
-    "id": "ZPPP-0650",
+    "id": "ZPPP-0670",
     "planNumber": "670",
     "address": "Пограничника Гарькавого улица, дом 12, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19687,7 +20271,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148417
   },
   {
-    "id": "ZPPP-0651",
+    "id": "ZPPP-0671",
     "planNumber": "671",
     "address": "Пограничника Гарькавого улица, дом 16, корпус 2, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19716,7 +20300,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147945
   },
   {
-    "id": "ZPPP-0652",
+    "id": "ZPPP-0672",
     "planNumber": "672",
     "address": "Пограничника Гарькавого улица, дом 20, корпус 3, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -19745,7 +20329,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148901
   },
   {
-    "id": "ZPPP-0653",
+    "id": "ZPPP-0673",
     "planNumber": "673",
     "address": "Пограничника Гарькавого улица, дом 20, корпус 4, литера А, пом. б/н 1",
     "districtPart": "Сосновая Поляна",
@@ -19774,7 +20358,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149839
   },
   {
-    "id": "ZPPP-0654",
+    "id": "ZPPP-0674",
     "planNumber": "674",
     "address": "Пограничника Гарькавого улица, дом 14, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19810,7 +20394,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15075
   },
   {
-    "id": "ZPPP-0655",
+    "id": "ZPPP-0675",
     "planNumber": "675",
     "address": "Пограничника Гарькавого улица, дом 33, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19842,7 +20426,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14615
   },
   {
-    "id": "ZPPP-0656",
+    "id": "ZPPP-0676",
     "planNumber": "676",
     "address": "Пограничника Гарькавого улица, дом 34, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19894,7 +20478,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147806
   },
   {
-    "id": "ZPPP-0657",
+    "id": "ZPPP-0677",
     "planNumber": "677",
     "address": "Пограничника Гарькавого улица, дом 34, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19942,7 +20526,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149805
   },
   {
-    "id": "ZPPP-0658",
+    "id": "ZPPP-0678",
     "planNumber": "678",
     "address": "Пограничника Гарькавого улица, дом 34, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -19978,7 +20562,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149492
   },
   {
-    "id": "ZPPP-0659",
+    "id": "ZPPP-0679",
     "planNumber": "679",
     "address": "Пограничника Гарькавого улица, дом 34, корпус 5, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20014,7 +20598,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150235
   },
   {
-    "id": "ZPPP-0660",
+    "id": "ZPPP-0680",
     "planNumber": "680",
     "address": "Пограничника Гарькавого улица, дом 35, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20042,7 +20626,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145771
   },
   {
-    "id": "ZPPP-0661",
+    "id": "ZPPP-0681",
     "planNumber": "681",
     "address": "Пограничника Гарькавого улица, дом 35, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20070,7 +20654,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145086
   },
   {
-    "id": "ZPPP-0662",
+    "id": "ZPPP-0682",
     "planNumber": "682",
     "address": "Пограничника Гарькавого улица, дом 36, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20098,7 +20682,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149294
   },
   {
-    "id": "ZPPP-0663",
+    "id": "ZPPP-0683",
     "planNumber": "683",
     "address": "Пограничника Гарькавого улица, дом 36, корпус 3, литера А, пом. 1 н.ч.",
     "districtPart": "Сосновая Поляна",
@@ -20127,7 +20711,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150045
   },
   {
-    "id": "ZPPP-0664",
+    "id": "ZPPP-0684",
     "planNumber": "684",
     "address": "Пограничника Гарькавого улица, дом 36, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20163,7 +20747,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150355
   },
   {
-    "id": "ZPPP-0665",
+    "id": "ZPPP-0685",
     "planNumber": "685",
     "address": "Пограничника Гарькавого улица, дом 37, корпус 1, литер А",
     "districtPart": "Сосновая Поляна",
@@ -20191,7 +20775,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146096
   },
   {
-    "id": "ZPPP-0666",
+    "id": "ZPPP-0686",
     "planNumber": "686",
     "address": "Пограничника Гарькавого улица, дом 38, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20227,7 +20811,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149699
   },
   {
-    "id": "ZPPP-0667",
+    "id": "ZPPP-0687",
     "planNumber": "687",
     "address": "Пограничника Гарькавого улица, дом 38, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20255,7 +20839,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150724
   },
   {
-    "id": "ZPPP-0668",
+    "id": "ZPPP-0688",
     "planNumber": "688",
     "address": "Пограничника Гарькавого улица, дом 38, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20283,7 +20867,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151474
   },
   {
-    "id": "ZPPP-0669",
+    "id": "ZPPP-0689",
     "planNumber": "689",
     "address": "Пограничника Гарькавого улица, дом 39, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20311,7 +20895,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145615
   },
   {
-    "id": "ZPPP-0670",
+    "id": "ZPPP-0690",
     "planNumber": "690",
     "address": "Пограничника Гарькавого улица, дом 40, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20339,7 +20923,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149426
   },
   {
-    "id": "ZPPP-0671",
+    "id": "ZPPP-0691",
     "planNumber": "691",
     "address": "Пограничника Гарькавого улица, дом 40, корпус 5, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20367,7 +20951,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147782
   },
   {
-    "id": "ZPPP-0672",
+    "id": "ZPPP-0692",
     "planNumber": "692",
     "address": "Пограничника Гарькавого улица, дом 40, корпус 6, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20395,7 +20979,7 @@ window.SHELTERS_DATA = [
     "lon": 30.148943
   },
   {
-    "id": "ZPPP-0673",
+    "id": "ZPPP-0693",
     "planNumber": "693",
     "address": "Пограничника Гарькавого улица, дом 42, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20423,7 +21007,7 @@ window.SHELTERS_DATA = [
     "lon": 30.149378
   },
   {
-    "id": "ZPPP-0674",
+    "id": "ZPPP-0694",
     "planNumber": "694",
     "address": "Пограничника Гарькавого улица, дом 42, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20459,7 +21043,7 @@ window.SHELTERS_DATA = [
     "lon": 30.151179
   },
   {
-    "id": "ZPPP-0675",
+    "id": "ZPPP-0695",
     "planNumber": "695",
     "address": "Пограничника Гарькавого улица, дом 43, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20487,7 +21071,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145726
   },
   {
-    "id": "ZPPP-0676",
+    "id": "ZPPP-0696",
     "planNumber": "696",
     "address": "Пограничника Гарькавого улица, дом 44, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20515,7 +21099,7 @@ window.SHELTERS_DATA = [
     "lon": 30.147664
   },
   {
-    "id": "ZPPP-0677",
+    "id": "ZPPP-0697",
     "planNumber": "697",
     "address": "Пограничника Гарькавого улица, дом 44, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20543,7 +21127,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150714
   },
   {
-    "id": "ZPPP-0678",
+    "id": "ZPPP-0698",
     "planNumber": "698",
     "address": "Пограничника Гарькавого улица, дом 46, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20571,7 +21155,7 @@ window.SHELTERS_DATA = [
     "lon": 30.150144
   },
   {
-    "id": "ZPPP-0679",
+    "id": "ZPPP-0699",
     "planNumber": "699",
     "address": "Пограничника Гарькавого улица, дом 47, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20603,7 +21187,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145262
   },
   {
-    "id": "ZPPP-0680",
+    "id": "ZPPP-0700",
     "planNumber": "700",
     "address": "Пограничника Гарькавого улица, дом 49, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20631,7 +21215,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14489
   },
   {
-    "id": "ZPPP-0681",
+    "id": "ZPPP-0701",
     "planNumber": "701",
     "address": "Пограничника Гарькавого улица, дом 5, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20667,7 +21251,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146652
   },
   {
-    "id": "ZPPP-0682",
+    "id": "ZPPP-0702",
     "planNumber": "702",
     "address": "Пограничника Гарькавого улица, дом 5, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20703,7 +21287,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145984
   },
   {
-    "id": "ZPPP-0683",
+    "id": "ZPPP-0703",
     "planNumber": "703",
     "address": "Пограничника Гарькавого улица, дом 5, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20746,7 +21330,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145948
   },
   {
-    "id": "ZPPP-0684",
+    "id": "ZPPP-0704",
     "planNumber": "704",
     "address": "Пограничника Гарькавого улица, дом 51, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20774,7 +21358,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145201
   },
   {
-    "id": "ZPPP-0685",
+    "id": "ZPPP-0705",
     "planNumber": "705",
     "address": "Пограничника Гарькавого улица, дом 53, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20802,7 +21386,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145987
   },
   {
-    "id": "ZPPP-0686",
+    "id": "ZPPP-0706",
     "planNumber": "706",
     "address": "Пограничника Гарькавого улица, дом 7, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20845,7 +21429,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146618
   },
   {
-    "id": "ZPPP-0687",
+    "id": "ZPPP-0707",
     "planNumber": "707",
     "address": "Пограничника Гарькавого улица, дом 7, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20888,7 +21472,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145944
   },
   {
-    "id": "ZPPP-0688",
+    "id": "ZPPP-0708",
     "planNumber": "708",
     "address": "Пограничника Гарькавого улица, дом 9, литера А",
     "districtPart": "Сосновая Поляна",
@@ -20916,7 +21500,7 @@ window.SHELTERS_DATA = [
     "lon": 30.146202
   },
   {
-    "id": "ZPPP-0689",
+    "id": "ZPPP-0709",
     "planNumber": "709",
     "address": "Рихарда Зорге улица, дом 10, литера А",
     "districtPart": "Юго-Запад",
@@ -20944,7 +21528,7 @@ window.SHELTERS_DATA = [
     "lon": 30.188368
   },
   {
-    "id": "ZPPP-0690",
+    "id": "ZPPP-0710",
     "planNumber": "710",
     "address": "Рихарда Зорге улица, дом 12, литера А",
     "districtPart": "Юго-Запад",
@@ -20972,7 +21556,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190485
   },
   {
-    "id": "ZPPP-0691",
+    "id": "ZPPP-0711",
     "planNumber": "711",
     "address": "Рихарда Зорге улица, дом 14, литера А",
     "districtPart": "Юго-Запад",
@@ -21000,7 +21584,7 @@ window.SHELTERS_DATA = [
     "lon": 30.192041
   },
   {
-    "id": "ZPPP-0692",
+    "id": "ZPPP-0712",
     "planNumber": "712",
     "address": "Рихарда Зорге улица, дом 15, литера А",
     "districtPart": "Юго-Запад",
@@ -21028,7 +21612,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190796
   },
   {
-    "id": "ZPPP-0693",
+    "id": "ZPPP-0713",
     "planNumber": "713",
     "address": "Рихарда Зорге улица, дом 16, литера А",
     "districtPart": "Юго-Запад",
@@ -21056,7 +21640,7 @@ window.SHELTERS_DATA = [
     "lon": 30.190903
   },
   {
-    "id": "ZPPP-0694",
+    "id": "ZPPP-0714",
     "planNumber": "714",
     "address": "Рихарда Зорге улица, дом 4, корпус 1, литера А",
     "districtPart": "Юго-Запад",
@@ -21084,7 +21668,7 @@ window.SHELTERS_DATA = [
     "lon": 30.179877
   },
   {
-    "id": "ZPPP-0695",
+    "id": "ZPPP-0715",
     "planNumber": "715",
     "address": "Рихарда Зорге улица, дом 4, корпус 2, литера А",
     "districtPart": "Юго-Запад",
@@ -21112,7 +21696,7 @@ window.SHELTERS_DATA = [
     "lon": 30.182106
   },
   {
-    "id": "ZPPP-0696",
+    "id": "ZPPP-0716",
     "planNumber": "716",
     "address": "Рихарда Зорге улица, дом 7, литера А",
     "districtPart": "Юго-Запад",
@@ -21144,7 +21728,7 @@ window.SHELTERS_DATA = [
     "lon": 30.181918
   },
   {
-    "id": "ZPPP-0697",
+    "id": "ZPPP-0717",
     "planNumber": "724",
     "address": "город Красное Село, Рябчикова улица, дом 11, корпус 2, литера Б",
     "districtPart": "Красное Село",
@@ -21172,7 +21756,7 @@ window.SHELTERS_DATA = [
     "lon": 30.069511
   },
   {
-    "id": "ZPPP-0698",
+    "id": "ZPPP-0718",
     "planNumber": "725",
     "address": "город Красное Село, Рябчикова улица, дом 11, литера Д",
     "districtPart": "Красное Село",
@@ -21200,7 +21784,7 @@ window.SHELTERS_DATA = [
     "lon": 30.070784
   },
   {
-    "id": "ZPPP-0699",
+    "id": "ZPPP-0719",
     "planNumber": "719",
     "address": "Стрельнинское шоссе, дом 2, литера А",
     "districtPart": "Сергиево / Новосергиево",
@@ -21260,7 +21844,7 @@ window.SHELTERS_DATA = [
     "lon": 30.083616
   },
   {
-    "id": "ZPPP-0700",
+    "id": "ZPPP-0720",
     "planNumber": "720",
     "address": "Тамбасова улица, дом 25, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21288,7 +21872,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154177
   },
   {
-    "id": "ZPPP-0701",
+    "id": "ZPPP-0721",
     "planNumber": "721",
     "address": "Тамбасова улица, дом 25, корпус 6, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21316,7 +21900,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152879
   },
   {
-    "id": "ZPPP-0702",
+    "id": "ZPPP-0722",
     "planNumber": "722",
     "address": "Тамбасова улица, дом 1, корпус 1, строение 1",
     "districtPart": "Сосновая Поляна",
@@ -21344,7 +21928,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156977
   },
   {
-    "id": "ZPPP-0703",
+    "id": "ZPPP-0723",
     "planNumber": "723",
     "address": "Тамбасова улица, дом 10, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21372,7 +21956,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160418
   },
   {
-    "id": "ZPPP-0704",
+    "id": "ZPPP-0724",
     "planNumber": "724",
     "address": "Тамбасова улица, дом 13, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21400,7 +21984,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154751
   },
   {
-    "id": "ZPPP-0705",
+    "id": "ZPPP-0725",
     "planNumber": "725",
     "address": "Тамбасова улица, дом 13, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21428,7 +22012,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153745
   },
   {
-    "id": "ZPPP-0706",
+    "id": "ZPPP-0726",
     "planNumber": "726",
     "address": "Тамбасова улица, дом 19, корпус 6, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21456,7 +22040,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152258
   },
   {
-    "id": "ZPPP-0707",
+    "id": "ZPPP-0727",
     "planNumber": "727",
     "address": "Тамбасова улица, дом 2, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21484,7 +22068,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158918
   },
   {
-    "id": "ZPPP-0708",
+    "id": "ZPPP-0728",
     "planNumber": "728",
     "address": "Тамбасова улица, дом 2, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21512,7 +22096,7 @@ window.SHELTERS_DATA = [
     "lon": 30.160123
   },
   {
-    "id": "ZPPP-0709",
+    "id": "ZPPP-0729",
     "planNumber": "729",
     "address": "Тамбасова улица, дом 2, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21540,7 +22124,7 @@ window.SHELTERS_DATA = [
     "lon": 30.159948
   },
   {
-    "id": "ZPPP-0710",
+    "id": "ZPPP-0730",
     "planNumber": "730",
     "address": "Тамбасова улица, дом 21, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21568,7 +22152,7 @@ window.SHELTERS_DATA = [
     "lon": 30.153715
   },
   {
-    "id": "ZPPP-0711",
+    "id": "ZPPP-0731",
     "planNumber": "731",
     "address": "Тамбасова улица, дом 23, корпус 5, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21604,7 +22188,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152905
   },
   {
-    "id": "ZPPP-0712",
+    "id": "ZPPP-0732",
     "planNumber": "732",
     "address": "Тамбасова улица, дом 23, корпус 6, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21640,7 +22224,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152499
   },
   {
-    "id": "ZPPP-0713",
+    "id": "ZPPP-0733",
     "planNumber": "733",
     "address": "Тамбасова улица, дом 24, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21668,7 +22252,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156853
   },
   {
-    "id": "ZPPP-0714",
+    "id": "ZPPP-0734",
     "planNumber": "734",
     "address": "Тамбасова улица, дом 24, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21696,7 +22280,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15785
   },
   {
-    "id": "ZPPP-0715",
+    "id": "ZPPP-0735",
     "planNumber": "735",
     "address": "Тамбасова улица, дом 25, корпус 3, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21724,7 +22308,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154394
   },
   {
-    "id": "ZPPP-0716",
+    "id": "ZPPP-0736",
     "planNumber": "736",
     "address": "Тамбасова улица, дом 25, корпус 7, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21752,7 +22336,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152171
   },
   {
-    "id": "ZPPP-0717",
+    "id": "ZPPP-0737",
     "planNumber": "737",
     "address": "Тамбасова улица, дом 26, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21780,7 +22364,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157781
   },
   {
-    "id": "ZPPP-0718",
+    "id": "ZPPP-0738",
     "planNumber": "738",
     "address": "Тамбасова улица, дом 27, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21808,7 +22392,7 @@ window.SHELTERS_DATA = [
     "lon": 30.155694
   },
   {
-    "id": "ZPPP-0719",
+    "id": "ZPPP-0739",
     "planNumber": "739",
     "address": "Тамбасова улица, дом 27, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21836,7 +22420,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15275
   },
   {
-    "id": "ZPPP-0720",
+    "id": "ZPPP-0740",
     "planNumber": "740",
     "address": "Тамбасова улица, дом 28, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21864,7 +22448,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156713
   },
   {
-    "id": "ZPPP-0721",
+    "id": "ZPPP-0741",
     "planNumber": "741",
     "address": "Тамбасова улица, дом 29, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21892,7 +22476,7 @@ window.SHELTERS_DATA = [
     "lon": 30.152698
   },
   {
-    "id": "ZPPP-0722",
+    "id": "ZPPP-0742",
     "planNumber": "742",
     "address": "Тамбасова улица, дом 30, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21920,7 +22504,7 @@ window.SHELTERS_DATA = [
     "lon": 30.157905
   },
   {
-    "id": "ZPPP-0723",
+    "id": "ZPPP-0743",
     "planNumber": "743",
     "address": "Тамбасова улица, дом 30, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21948,7 +22532,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158913
   },
   {
-    "id": "ZPPP-0724",
+    "id": "ZPPP-0744",
     "planNumber": "744",
     "address": "Тамбасова улица, дом 31, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -21976,7 +22560,7 @@ window.SHELTERS_DATA = [
     "lon": 30.154714
   },
   {
-    "id": "ZPPP-0725",
+    "id": "ZPPP-0745",
     "planNumber": "745",
     "address": "Тамбасова улица, дом 34, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22004,7 +22588,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15785
   },
   {
-    "id": "ZPPP-0726",
+    "id": "ZPPP-0746",
     "planNumber": "746",
     "address": "Тамбасова улица, дом 36, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22032,7 +22616,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156562
   },
   {
-    "id": "ZPPP-0727",
+    "id": "ZPPP-0747",
     "planNumber": "747",
     "address": "Тамбасова улица, дом 38/235, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22060,7 +22644,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156232
   },
   {
-    "id": "ZPPP-0728",
+    "id": "ZPPP-0748",
     "planNumber": "748",
     "address": "Тамбасова улица, дом 4, корпус 2, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22088,7 +22672,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162294
   },
   {
-    "id": "ZPPP-0729",
+    "id": "ZPPP-0749",
     "planNumber": "749",
     "address": "Тамбасова улица, дом 4, корпус 2, литера Б",
     "districtPart": "Сосновая Поляна",
@@ -22116,7 +22700,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162294
   },
   {
-    "id": "ZPPP-0730",
+    "id": "ZPPP-0750",
     "planNumber": "750",
     "address": "Тамбасова улица, дом 4, корпус 2, литера В",
     "districtPart": "Сосновая Поляна",
@@ -22144,7 +22728,7 @@ window.SHELTERS_DATA = [
     "lon": 30.162294
   },
   {
-    "id": "ZPPP-0731",
+    "id": "ZPPP-0751",
     "planNumber": "751",
     "address": "Тамбасова улица, дом 6, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22172,7 +22756,7 @@ window.SHELTERS_DATA = [
     "lon": 30.158575
   },
   {
-    "id": "ZPPP-0732",
+    "id": "ZPPP-0752",
     "planNumber": "752",
     "address": "Тамбасова улица, дом 7, строение 1",
     "districtPart": "Сосновая Поляна",
@@ -22200,7 +22784,7 @@ window.SHELTERS_DATA = [
     "lon": 30.156679
   },
   {
-    "id": "ZPPP-0733",
+    "id": "ZPPP-0753",
     "planNumber": "753",
     "address": "Тамбасова улица, дом 8, корпус 1, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22228,7 +22812,7 @@ window.SHELTERS_DATA = [
     "lon": 30.15829
   },
   {
-    "id": "ZPPP-0734",
+    "id": "ZPPP-0754",
     "planNumber": "754",
     "address": "Тамбасова улица, дом 8, корпус 2, литер А",
     "districtPart": "Сосновая Поляна",
@@ -22256,7 +22840,7 @@ window.SHELTERS_DATA = [
     "lon": 30.159989
   },
   {
-    "id": "ZPPP-0735",
+    "id": "ZPPP-0755",
     "planNumber": "755",
     "address": "Тамбасова улица, дом 8, корпус 4, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22284,7 +22868,7 @@ window.SHELTERS_DATA = [
     "lon": 30.161417
   },
   {
-    "id": "ZPPP-0736",
+    "id": "ZPPP-0756",
     "planNumber": "756",
     "address": "Чекистов улица, дом 20, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22312,7 +22896,7 @@ window.SHELTERS_DATA = [
     "lon": 30.1718
   },
   {
-    "id": "ZPPP-0737",
+    "id": "ZPPP-0757",
     "planNumber": "757",
     "address": "Чекистов улица, дом 22, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22340,7 +22924,7 @@ window.SHELTERS_DATA = [
     "lon": 30.170306
   },
   {
-    "id": "ZPPP-0738",
+    "id": "ZPPP-0758",
     "planNumber": "758",
     "address": "Чекистов улица, дом 26, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22368,7 +22952,7 @@ window.SHELTERS_DATA = [
     "lon": 30.164244
   },
   {
-    "id": "ZPPP-0739",
+    "id": "ZPPP-0759",
     "planNumber": "759",
     "address": "Чекистов улица, дом 38, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22396,7 +22980,7 @@ window.SHELTERS_DATA = [
     "lon": 30.14912
   },
   {
-    "id": "ZPPP-0740",
+    "id": "ZPPP-0760",
     "planNumber": "760",
     "address": "Чекистов улица, дом 42, литера А",
     "districtPart": "Сосновая Поляна",
@@ -22424,7 +23008,7 @@ window.SHELTERS_DATA = [
     "lon": 30.145225
   },
   {
-    "id": "ZPPP-0741",
+    "id": "ZPPP-0761",
     "planNumber": "761",
     "address": "Чекистов улица, дом 44, литера А",
     "districtPart": "Сосновая Поляна",

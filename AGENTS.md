@@ -45,6 +45,7 @@
 | `data/shelters.json`, `data/shelters.js` | Актуальная база укрытий Красносельского района из `ПланУкрытия` (6 категорий, закреплённые дома, без УК) |
 | `data/addresses.json`, `data/addresses.js` | Полный локальный справочник зданий Красносельского района для мгновенного автодополнения |
 | `data/shelters_template.csv` | Эталонный шаблон CSV (UTF-8 BOM, разделитель `;`) для российского Excel |
+| `data/manual_coords.csv` | Постоянный справочник ручных координат для новостроек/переименований, отсутствующих в OSM (приоритет №1 при импорте) |
 | `data/veteranov_131.csv` | Исходный CSV с 1 тестовой точкой `пр. Ветеранов, д. 131` |
 | `scripts/import_plan_xlsx.py` | Импортёр Excel-книги `ПланУкрытия` (`.xlsx`) с тайловым Overpass-геокодированием и кэшированным Nominatim fallback |
 | `scripts/prepare_shelters.py` | Скрипт подготовки и геокодирования простых CSV/XLSX -> `data/shelters.json` + `.js` |

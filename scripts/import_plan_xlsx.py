@@ -29,6 +29,7 @@ COMBINED_VIEWBOX = "29.95,59.90,30.29,59.62"
 OVERPASS_URL = "https://maps.mail.ru/osm/tools/overpass/api/interpreter"
 OVERPASS_TILES = [
     ("Юго-Запад / Балтийская жемчужина", (59.835, 30.11, 59.885, 30.26)),
+    ("Солнечный город / Английская миля (СЗ)", (59.840, 30.05, 59.875, 30.115)),
     ("Сосновая Поляна / Урицк / Сергиево", (59.80, 30.05, 59.845, 30.25)),
     ("Горелово / Торики", (59.755, 30.08, 59.805, 30.22)),
     ("Красное Село / Дудергоф", (59.68, 30.03, 59.76, 30.16)),
@@ -428,59 +429,78 @@ def parse_shelter_addr_parts(raw_addr: str) -> tuple[set[str], str, str, str, st
     return street_tokens, house, corp, stroenie, locality
 
 
+def fetch_osm_tile(name: str, bbox: tuple[float, float, float, float]) -> list[dict[str, Any]]:
+    s_lat, w_lon, n_lat, e_lon = bbox
+    query = (
+        f'[out:json][timeout:25];'
+        f'(way["addr:street"]["addr:housenumber"]({s_lat},{w_lon},{n_lat},{e_lon});'
+        f'node["addr:street"]["addr:housenumber"]({s_lat},{w_lon},{n_lat},{e_lon}););'
+        f'out center tags;'
+    )
+    req = urllib.request.Request(
+        OVERPASS_URL,
+        data=("data=" + urllib.parse.quote(query)).encode("utf-8"),
+        headers={"User-Agent": "KrasnoselskyZpppMap/1.0"},
+    )
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=35) as resp:
+                payload = json.loads(resp.read().decode("utf-8"))
+            elems = payload.get("elements", [])
+            out: list[dict[str, Any]] = []
+            for el in elems:
+                tags = el.get("tags", {})
+                street = tags.get("addr:street") or tags.get("addr:place") or ""
+                hn = tags.get("addr:housenumber") or ""
+                lat = el.get("lat") or el.get("center", {}).get("lat")
+                lon = el.get("lon") or el.get("center", {}).get("lon")
+                if street and hn and lat and lon:
+                    out.append({
+                        "street": street,
+                        "housenumber": hn,
+                        "city": tags.get("addr:city") or "",
+                        "suburb": tags.get("addr:suburb") or "",
+                        "lat": round(float(lat), 6),
+                        "lon": round(float(lon), 6),
+                    })
+            print(f"Overpass tile '{name}': +{len(out)} buildings")
+            return out
+        except Exception as exc:
+            print(f"Overpass tile '{name}' attempt {attempt+1} failed: {exc}")
+            time.sleep(2)
+    return []
+
+
 def fetch_osm_buildings(cache_path: Path) -> list[dict[str, Any]]:
     if cache_path.exists():
         data = json.loads(cache_path.read_text(encoding="utf-8"))
         if len(data) > 2000:
+            nw_count = sum(1 for b in data if b["lat"] >= 59.845 and b["lon"] <= 30.11)
+            if nw_count >= 50:
+                return data
+            # Incrementally fetch only the NW tile if missing from existing cache
+            nw_buildings = fetch_osm_tile(*OVERPASS_TILES[1])
+            if nw_buildings:
+                seen_keys = {(b["street"], b["housenumber"], b["lat"], b["lon"]) for b in data}
+                added = 0
+                for b in nw_buildings:
+                    k = (b["street"], b["housenumber"], b["lat"], b["lon"])
+                    if k not in seen_keys:
+                        seen_keys.add(k)
+                        data.append(b)
+                        added += 1
+                print(f"Merged {added} new NW buildings into {cache_path.name}")
+                cache_path.write_text(json.dumps(data, ensure_ascii=False), encoding="utf-8")
             return data
 
     buildings: list[dict[str, Any]] = []
-    seen_osm_ids: set[str] = set()
-
-    for name, (s_lat, w_lon, n_lat, e_lon) in OVERPASS_TILES:
-        query = (
-            f'[out:json][timeout:30];'
-            f'(way["addr:street"]["addr:housenumber"]({s_lat},{w_lon},{n_lat},{e_lon});'
-            f'way["addr:housenumber"]["addr:place"]({s_lat},{w_lon},{n_lat},{e_lon});'
-            f'relation["addr:street"]["addr:housenumber"]({s_lat},{w_lon},{n_lat},{e_lon});'
-            f'node["addr:street"]["addr:housenumber"]({s_lat},{w_lon},{n_lat},{e_lon});'
-            f'node["addr:housenumber"]["addr:place"]({s_lat},{w_lon},{n_lat},{e_lon}););'
-            f'out center tags;'
-        )
-        req = urllib.request.Request(
-            OVERPASS_URL,
-            data=("data=" + urllib.parse.quote(query)).encode("utf-8"),
-            headers={"User-Agent": "KrasnoselskyZpppMap/1.0"},
-        )
-        for attempt in range(3):
-            try:
-                with urllib.request.urlopen(req, timeout=35) as resp:
-                    payload = json.loads(resp.read().decode("utf-8"))
-                elems = payload.get("elements", [])
-                for el in elems:
-                    oid = f"{el.get('type')}/{el.get('id')}"
-                    if oid in seen_osm_ids:
-                        continue
-                    seen_osm_ids.add(oid)
-                    tags = el.get("tags", {})
-                    street = tags.get("addr:street") or tags.get("addr:place") or ""
-                    hn = tags.get("addr:housenumber") or ""
-                    lat = el.get("lat") or el.get("center", {}).get("lat")
-                    lon = el.get("lon") or el.get("center", {}).get("lon")
-                    if street and hn and lat and lon:
-                        buildings.append({
-                            "street": street,
-                            "housenumber": hn,
-                            "city": tags.get("addr:city") or "",
-                            "suburb": tags.get("addr:suburb") or "",
-                            "lat": round(float(lat), 6),
-                            "lon": round(float(lon), 6),
-                        })
-                print(f"Overpass tile '{name}': +{len(elems)} elements (total unique={len(buildings)})")
-                break
-            except Exception as exc:
-                print(f"Overpass tile '{name}' attempt {attempt+1} failed: {exc}")
-                time.sleep(2)
+    seen_keys: set[tuple[Any, ...]] = set()
+    for name, bbox in OVERPASS_TILES:
+        for b in fetch_osm_tile(name, bbox):
+            k = (b["street"], b["housenumber"], b["lat"], b["lon"])
+            if k not in seen_keys:
+                seen_keys.add(k)
+                buildings.append(b)
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(buildings, ensure_ascii=False), encoding="utf-8")
@@ -691,6 +711,40 @@ def build_addresses_catalog(buildings: list[dict[str, Any]]) -> list[dict[str, A
     return catalog
 
 
+def load_manual_coords(csv_path: Path) -> dict[str, tuple[float, float]]:
+    overrides: dict[str, tuple[float, float]] = {}
+    if not csv_path.exists():
+        return overrides
+    raw = csv_path.read_bytes()
+    text = None
+    for enc in ("utf-8-sig", "utf-8", "cp1251"):
+        try:
+            text = raw.decode(enc)
+            break
+        except UnicodeDecodeError:
+            continue
+    if text is None:
+        return overrides
+    lines = text.splitlines()
+    if not lines:
+        return overrides
+    delim = ";" if lines[0].count(";") >= lines[0].count(",") else ","
+    reader = csv.DictReader(lines, delimiter=delim)
+    for row in reader:
+        addr = clean_display_address(row.get("address") or row.get("адрес") or "")
+        lat_s = (row.get("lat") or row.get("широта") or "").strip().replace(",", ".")
+        lon_s = (row.get("lon") or row.get("долгота") or "").strip().replace(",", ".")
+        if not addr or not lat_s or not lon_s:
+            continue
+        try:
+            lat, lon = round(float(lat_s), 6), round(float(lon_s), 6)
+        except ValueError:
+            continue
+        if in_krasnoselsky(lat, lon):
+            overrides[addr.lower()] = (lat, lon)
+    return overrides
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Импорт плана укрытий Красносельского района из XLSX")
     parser.add_argument("--input", "-i", required=True, help="Путь к .xlsx файлу")
@@ -706,11 +760,16 @@ def main() -> int:
     scripts_dir = Path(__file__).resolve().parent
     osm_cache_path = scripts_dir / "osm_krasnoselsky_buildings.json"
     nom_cache_path = scripts_dir / "geocode_cache.json"
+    manual_coords_path = out_dir / "manual_coords.csv"
     report_path = scripts_dir.parent / "geocoding_report.csv"
 
     print("1. Чтение Excel...")
     raw_records = parse_excel_shelters(xlsx_path)
     print(f"   Извлечено основных объектов: {len(raw_records)}")
+
+    manual_coords = load_manual_coords(manual_coords_path)
+    if manual_coords:
+        print(f"   Загружено ручных координат (manual_coords.csv): {len(manual_coords)}")
 
     print("2. Загрузка справочника зданий Красносельского района из OSM (Overpass)...")
     buildings = fetch_osm_buildings(osm_cache_path)
@@ -726,25 +785,31 @@ def main() -> int:
 
     mapped: list[dict[str, Any]] = []
     issues: list[dict[str, Any]] = []
+    manual_hits = 0
     osm_hits = 0
     nom_hits = 0
 
     for rec in raw_records:
-        lat, lon = match_in_osm_index(rec["rawAddress"], osm_index)
-        if lat is not None and lon is not None and in_krasnoselsky(lat, lon):
-            osm_hits += 1
+        m_key = rec["address"].lower()
+        if m_key in manual_coords:
+            lat, lon = manual_coords[m_key]
+            manual_hits += 1
         else:
-            lat, lon = geocode_nominatim(rec["rawAddress"], nom_cache, nom_cache_path)
+            lat, lon = match_in_osm_index(rec["rawAddress"], osm_index)
             if lat is not None and lon is not None and in_krasnoselsky(lat, lon):
-                nom_hits += 1
+                osm_hits += 1
             else:
-                issues.append({
-                    "planNumber": rec["planNumber"],
-                    "address": rec["address"],
-                    "rawAddress": rec["rawAddress"],
-                    "reason": "Не найден в OSM и Nominatim",
-                })
-                continue
+                lat, lon = geocode_nominatim(rec["rawAddress"], nom_cache, nom_cache_path)
+                if lat is not None and lon is not None and in_krasnoselsky(lat, lon):
+                    nom_hits += 1
+                else:
+                    issues.append({
+                        "planNumber": rec["planNumber"],
+                        "address": rec["address"],
+                        "rawAddress": rec["rawAddress"],
+                        "reason": "Не найден в OSM и Nominatim",
+                    })
+                    continue
 
         rec["lat"] = lat
         rec["lon"] = lon
@@ -773,7 +838,7 @@ def main() -> int:
 
     print(f"3. Итоги импорта:")
     print(f"   Всего в таблице:   {len(raw_records)}")
-    print(f"   Нанесено на карту: {len(mapped)} (OSM Overpass: {osm_hits}, Nominatim: {nom_hits})")
+    print(f"   Нанесено на карту: {len(mapped)} (manual_coords: {manual_hits}, OSM Overpass: {osm_hits}, Nominatim: {nom_hits})")
     print(f"   Не распознано:     {len(issues)} (подробности в {report_path})")
     print(f"   Адресов в поиске:  {len(addresses)}")
     return 0
