@@ -7,7 +7,21 @@
   const NOMINATIM_VIEWBOX = '29.95,59.90,30.29,59.62';
   const WALKING_SPEED_M_PER_MIN = 75; // ~4.5 km/h
   const HOME_STORAGE_KEY = 'krasnoselsky_zppp_home_v1';
+  const KIT_STORAGE_KEY = 'krasnoselsky_zppp_kit_v1';
   const PUBLIC_BASE_URL = 'https://klemanso85.github.io/krasnoselsky-zppp-map/';
+
+  const KIT_ITEMS = [
+    'Паспорт и документы (оригиналы + копии в герметичном пакете)',
+    'Питьевая вода (1,5–2 л на человека в расчёте на 1–3 суток)',
+    'Аптечка: бинт, антисептик, обезболивающее, личные лекарства',
+    'Фонарик с запасными батарейками или ручной динамо-фонарь',
+    'Заряженный пауэрбанк и кабель питания для телефона',
+    'Наличные деньги мелкими купюрами на случай отключения терминалов',
+    'Свисток (чтобы подать сигнал при завале без крика)',
+    'Запас еды длительного хранения (батончики, галеты, консервы)',
+    'Тёплая компактная одежда, дождевик или термоодеяло',
+    'Бумажная карточка с телефонами родных, группой крови и адресом',
+  ];
 
   const ZONES = {
     all: { center: [59.805, 30.14], zoom: 12 },
@@ -85,6 +99,8 @@
   const btnGeolocate = document.getElementById('btn-geolocate');
   const btnMyHome = document.getElementById('btn-my-home');
   const btnShare = document.getElementById('btn-share');
+  const btnMemo = document.getElementById('btn-memo');
+  const btnSos = document.getElementById('btn-sos');
   const btnInfo = document.getElementById('btn-info');
   const btnInfoText = document.getElementById('btn-info-text');
   const btnAuthor = document.getElementById('btn-author');
@@ -108,7 +124,15 @@
   const infoDialog = document.getElementById('info-dialog');
   const authorDialog = document.getElementById('author-dialog');
   const printDialog = document.getElementById('print-dialog');
+  const memoDialog = document.getElementById('memo-dialog');
+  const sosDialog = document.getElementById('sos-dialog');
+  const sosDialogBody = document.getElementById('sos-dialog-body');
   const printSheetEl = document.getElementById('print-sheet');
+  const memoTabs = Array.from(document.querySelectorAll('.memo-tab[data-memo-tab]'));
+  const memoPanels = Array.from(document.querySelectorAll('.memo-panel'));
+  const kitChecklistEl = document.getElementById('kit-checklist');
+  const kitProgressEl = document.getElementById('kit-progress');
+  const btnKitReset = document.getElementById('btn-kit-reset');
   const csvFileInput = document.getElementById('csv-file-input');
   const csvStatusEl = document.getElementById('csv-status');
   const btnResetDemo = document.getElementById('btn-reset-demo');
@@ -1458,7 +1482,7 @@
     });
   });
 
-  // Geolocation
+  // Geolocation (with GPS/EW interference guard)
   btnGeolocate.addEventListener('click', () => {
     if (!('geolocation' in navigator)) {
       showToast('Геолокация не поддерживается вашим браузером. Введите адрес или нажмите на карту.');
@@ -1472,8 +1496,20 @@
         btnGeolocate.disabled = false;
         btnGeolocate.textContent = 'Моё местоположение';
         const { latitude, longitude, accuracy } = pos.coords;
+
+        if (!isInDistrict(latitude, longitude)) {
+          showToast('GPS определил точку вне Красносельского района (возможны помехи). Введите адрес вручную или выберите «Мой дом».');
+          if (!sosDialog.open) sosDialog.showModal();
+          renderSosGpsWarning(
+            'Координаты GPS оказались далеко за пределами Красносельского района — так часто бывает при работе помех связи / РЭБ.'
+          );
+          return;
+        }
+
         let warning = '';
-        if (accuracy > 150) {
+        if (accuracy > 1500) {
+          warning = `Очень низкая точность GPS (~${Math.round(accuracy)} м) из-за возможных помех. Проверьте точку или введите адрес вручную.`;
+        } else if (accuracy > 150) {
           warning = `Точность GPS низкая (~${Math.round(accuracy)} м). Если точка неточна, введите адрес вручную или нажмите на карту.`;
         }
         setOrigin(latitude, longitude, 'Моё местоположение', { warning });
@@ -1554,12 +1590,13 @@
   btnToggleSheet.addEventListener('click', () => toggleMobileSheet());
 
   // Dialog setup (Invoker fallback + Safari closedby="any" fallback + returnValue reset)
-  const allDialogs = [infoDialog, authorDialog, printDialog];
+  const allDialogs = [infoDialog, authorDialog, printDialog, memoDialog, sosDialog];
   if (!('commandForElement' in HTMLButtonElement.prototype)) {
     [btnInfo, btnInfoText].forEach((btn) => {
       btn.addEventListener('click', () => infoDialog.showModal());
     });
     btnAuthor.addEventListener('click', () => authorDialog.showModal());
+    btnMemo.addEventListener('click', () => memoDialog.showModal());
   }
   btnOpenCsvInline.addEventListener('click', () => infoDialog.showModal());
 
@@ -1767,9 +1804,330 @@
     }
   }
 
+  // Emergency Memo tabs + "Тревожный чемоданчик" checklist
+  function switchMemoTab(tabKey) {
+    memoTabs.forEach((tab) => {
+      const active = tab.dataset.memoTab === tabKey;
+      tab.setAttribute('aria-selected', String(active));
+      tab.tabIndex = active ? 0 : -1;
+    });
+    memoPanels.forEach((panel) => {
+      panel.hidden = panel.id !== `memo-panel-${tabKey}`;
+    });
+  }
+
+  memoTabs.forEach((tab, idx) => {
+    tab.addEventListener('click', () => switchMemoTab(tab.dataset.memoTab));
+    tab.addEventListener('keydown', (e) => {
+      let nextIdx = idx;
+      if (e.key === 'ArrowRight') nextIdx = (idx + 1) % memoTabs.length;
+      else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + memoTabs.length) % memoTabs.length;
+      else if (e.key === 'Home') nextIdx = 0;
+      else if (e.key === 'End') nextIdx = memoTabs.length - 1;
+      else return;
+      e.preventDefault();
+      switchMemoTab(memoTabs[nextIdx].dataset.memoTab);
+      memoTabs[nextIdx].focus();
+    });
+  });
+
+  function loadKitState() {
+    try {
+      const raw = localStorage.getItem(KIT_STORAGE_KEY);
+      const parsed = raw ? JSON.parse(raw) : [];
+      return Array.isArray(parsed) ? new Set(parsed) : new Set();
+    } catch (_) {
+      return new Set();
+    }
+  }
+
+  function saveKitState(checkedSet) {
+    try {
+      localStorage.setItem(KIT_STORAGE_KEY, JSON.stringify(Array.from(checkedSet)));
+    } catch (_) {
+      // Ignore storage quota errors
+    }
+  }
+
+  function renderKitChecklist() {
+    if (!kitChecklistEl || !kitProgressEl) return;
+    const checkedSet = loadKitState();
+    kitChecklistEl.textContent = '';
+
+    KIT_ITEMS.forEach((text, index) => {
+      const isChecked = checkedSet.has(index);
+      const li = document.createElement('li');
+      li.className = `kit-item${isChecked ? ' is-checked' : ''}`;
+
+      const label = document.createElement('label');
+      const cb = document.createElement('input');
+      cb.type = 'checkbox';
+      cb.checked = isChecked;
+      cb.addEventListener('change', () => {
+        const next = loadKitState();
+        if (cb.checked) next.add(index);
+        else next.delete(index);
+        saveKitState(next);
+        renderKitChecklist();
+      });
+
+      const span = document.createElement('span');
+      span.textContent = text;
+      label.appendChild(cb);
+      label.appendChild(span);
+      li.appendChild(label);
+      kitChecklistEl.appendChild(li);
+    });
+
+    const doneCount = KIT_ITEMS.filter((_, idx) => checkedSet.has(idx)).length;
+    kitProgressEl.textContent = `Собрано ${doneCount} из ${KIT_ITEMS.length}`;
+  }
+
+  if (btnKitReset) {
+    btnKitReset.addEventListener('click', () => {
+      saveKitState(new Set());
+      renderKitChecklist();
+    });
+  }
+
+  // 1-tap Anti-Panic SOS Nearest Shelter Mode
+  function findNearestShelterForCoords(lat, lon) {
+    if (!activeShelters.length) return null;
+    let best = null;
+    let bestDist = Infinity;
+    for (const shelter of activeShelters) {
+      const d = haversineMeters(lat, lon, shelter.lat, shelter.lon);
+      if (d < bestDist) {
+        bestDist = d;
+        best = { shelter, straightMeters: d };
+      }
+    }
+    return best;
+  }
+
+  function buildSosFallbackRow(wrap) {
+    const row = document.createElement('div');
+    row.className = 'sos-gps-actions';
+
+    const home = loadSavedHome();
+    if (home) {
+      const btnHome = document.createElement('button');
+      btnHome.type = 'button';
+      btnHome.className = 'btn-primary';
+      btnHome.textContent = `Мой дом: ${home.label}`;
+      btnHome.addEventListener('click', () => {
+        const nearest = findNearestShelterForCoords(home.lat, home.lon);
+        if (nearest) {
+          renderSosResult({ lat: home.lat, lon: home.lon, label: home.label }, nearest, null);
+        }
+      });
+      row.appendChild(btnHome);
+    }
+
+    if (currentOrigin) {
+      const btnCur = document.createElement('button');
+      btnCur.type = 'button';
+      btnCur.className = 'btn-secondary';
+      btnCur.textContent = `Выбранный адрес: ${currentOrigin.label}`;
+      btnCur.addEventListener('click', () => {
+        const nearest = findNearestShelterForCoords(currentOrigin.lat, currentOrigin.lon);
+        if (nearest) {
+          renderSosResult(currentOrigin, nearest, null);
+        }
+      });
+      row.appendChild(btnCur);
+    }
+
+    const btnManual = document.createElement('button');
+    btnManual.type = 'button';
+    btnManual.className = 'btn-secondary';
+    btnManual.textContent = 'Ввести адрес вручную';
+    btnManual.addEventListener('click', () => {
+      sosDialog.close();
+      addressInput.focus();
+    });
+    row.appendChild(btnManual);
+
+    wrap.appendChild(row);
+  }
+
+  function renderSosLoading() {
+    sosDialogBody.textContent = '';
+    const box = document.createElement('div');
+    box.className = 'sos-box';
+
+    const p = document.createElement('p');
+    p.className = 'sos-status';
+    p.textContent = 'Определяем ваше местоположение по GPS... Если сигнал задерживается, выберите вариант ниже:';
+    box.appendChild(p);
+
+    buildSosFallbackRow(box);
+    sosDialogBody.appendChild(box);
+  }
+
+  function renderSosGpsWarning(reasonText) {
+    sosDialogBody.textContent = '';
+    const warn = document.createElement('div');
+    warn.className = 'sos-gps-warn';
+
+    const pTitle = document.createElement('strong');
+    pTitle.textContent = 'GPS сейчас работает с помехами или недоступен';
+    warn.appendChild(pTitle);
+
+    const pReason = document.createElement('p');
+    pReason.style.margin = '0';
+    pReason.textContent = `${reasonText} Выберите сохранённый дом, текущую точку на карте или введите ближайшую улицу/дом вручную:`;
+    warn.appendChild(pReason);
+
+    buildSosFallbackRow(warn);
+    sosDialogBody.appendChild(warn);
+  }
+
+  function renderSosResult(origin, nearestEntry, accuracy) {
+    const { shelter, straightMeters } = nearestEntry;
+    const meta = getTypeMeta(shelter.type);
+
+    sosDialogBody.textContent = '';
+    const box = document.createElement('div');
+    box.className = 'sos-box';
+
+    const status = document.createElement('p');
+    status.className = 'sos-status';
+    status.textContent = `Откуда: ${origin.label}${accuracy ? ` (точность GPS ~${Math.round(accuracy)} м)` : ''}`;
+    box.appendChild(status);
+
+    const addr = document.createElement('h2');
+    addr.className = 'sos-address';
+    addr.textContent = shelter.address;
+    box.appendChild(addr);
+
+    const metrics = document.createElement('div');
+    metrics.className = 'sos-metrics';
+    const badge = document.createElement('span');
+    badge.className = `type-badge ${meta.badgeClass}`;
+    badge.textContent = shelter.typeLabel || meta.label;
+    metrics.appendChild(badge);
+    metrics.appendChild(document.createTextNode(`${formatDistance(straightMeters)} • ${formatWalkMinutes(straightMeters)}`));
+    box.appendChild(metrics);
+
+    const advice = document.createElement('div');
+    const isClose = straightMeters <= 250;
+    advice.className = `sos-advice ${isClose ? 'is-ok' : 'is-warn'}`;
+    advice.textContent = isClose
+      ? 'Объект рядом (~1–3 минуты пешком). Спокойно и быстро проследуйте к укрытию.'
+      : 'Если уже звучит сирена или слышны хлопки — не бегите далеко по открытой улице! Сначала укройтесь в здании по правилу двух стен (коридор/ванная без окон) и перейдите позже.';
+    box.appendChild(advice);
+
+    const details = document.createElement('div');
+    details.className = 'sos-details';
+    if (shelter.entrances) {
+      const rowE = document.createElement('div');
+      rowE.textContent = `Входы / парадные: ${shelter.entrances}`;
+      details.appendChild(rowE);
+    }
+    if (shelter.capacity) {
+      const rowC = document.createElement('div');
+      rowC.textContent = `Вместимость: ${shelter.capacity} чел.`;
+      details.appendChild(rowC);
+    }
+    if (shelter.note) {
+      const rowN = document.createElement('div');
+      rowN.textContent = `Примечание: ${shelter.note}`;
+      details.appendChild(rowN);
+    }
+    if (details.childElementCount > 0) box.appendChild(details);
+
+    const actions = document.createElement('div');
+    actions.className = 'sos-actions';
+
+    const yandex = document.createElement('a');
+    yandex.className = 'btn-yandex';
+    yandex.href = buildYandexUrl(shelter, origin);
+    yandex.target = '_blank';
+    yandex.rel = 'noopener noreferrer';
+    yandex.textContent = 'Идти по маршруту в Яндекс.Картах';
+    actions.appendChild(yandex);
+
+    const secRow = document.createElement('div');
+    secRow.className = 'sos-secondary-row';
+
+    const gis = document.createElement('a');
+    gis.className = 'btn-2gis';
+    gis.href = build2GisUrl(shelter, origin);
+    gis.target = '_blank';
+    gis.rel = 'noopener noreferrer';
+    gis.textContent = 'Открыть в 2ГИС';
+    secRow.appendChild(gis);
+
+    const btnMap = document.createElement('button');
+    btnMap.type = 'button';
+    btnMap.className = 'btn-secondary';
+    btnMap.textContent = 'Показать маршрут на карте';
+    btnMap.addEventListener('click', () => {
+      sosDialog.close();
+      setOrigin(origin.lat, origin.lon, origin.label, { preferredShelterId: shelter.id });
+    });
+    secRow.appendChild(btnMap);
+
+    actions.appendChild(secRow);
+    box.appendChild(actions);
+    sosDialogBody.appendChild(box);
+  }
+
+  function openSosMode() {
+    if (!sosDialog.open) sosDialog.showModal();
+
+    if (!('geolocation' in navigator)) {
+      renderSosGpsWarning('Браузер не поддерживает автоматическую геолокацию.');
+      return;
+    }
+
+    renderSosLoading();
+    navigator.geolocation.getCurrentPosition(
+      (pos) => {
+        if (!sosDialog.open) return;
+        const { latitude, longitude, accuracy } = pos.coords;
+
+        if (!isInDistrict(latitude, longitude)) {
+          renderSosGpsWarning(
+            'Координаты GPS определены вне Красносельского района (возможны помехи связи / РЭБ).'
+          );
+          return;
+        }
+        if (accuracy > 1500) {
+          renderSosGpsWarning(
+            `Погрешность GPS слишком высокая (~${Math.round(accuracy)} м) — точка может отличаться на километры.`
+          );
+          return;
+        }
+
+        const nearest = findNearestShelterForCoords(latitude, longitude);
+        if (!nearest) {
+          renderSosGpsWarning('База укрытий ещё загружается. Попробуйте через пару секунд.');
+          return;
+        }
+        renderSosResult(
+          { lat: latitude, lon: longitude, label: 'Моё местоположение (GPS)' },
+          nearest,
+          accuracy
+        );
+      },
+      () => {
+        if (!sosDialog.open) return;
+        renderSosGpsWarning('Не удалось получить координаты GPS (возможно, отключена геолокация или действуют помехи).');
+      },
+      { enableHighAccuracy: true, timeout: 8000, maximumAge: 15000 }
+    );
+  }
+
+  if (btnSos) {
+    btnSos.addEventListener('click', openSosMode);
+  }
+
   async function init() {
     registerOfflineServiceWorker();
     updateHomeButtonsUI();
+    renderKitChecklist();
 
     const [shelters, addresses] = await Promise.all([
       loadJsonWithFallback('data/shelters.json', window.SHELTERS_DATA),

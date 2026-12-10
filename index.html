@@ -41,6 +41,21 @@
         </div>
 
         <div class="controls-body">
+          <div class="emergency-strip" role="region" aria-label="Экстренные действия">
+            <button
+              type="button"
+              id="btn-memo"
+              class="btn-memo-alert"
+              command="show-modal"
+              commandfor="memo-dialog"
+            >
+              <span aria-hidden="true">⚠</span> Памятка: что делать при ЧС
+            </button>
+            <button type="button" id="btn-sos" class="btn-sos-now">
+              <span aria-hidden="true">🚨</span> Ближайшее сейчас
+            </button>
+          </div>
+
           <div id="offline-banner" class="offline-banner" hidden>
             <strong>Офлайн-режим:</strong> поиск адресов и список укрытий работают без интернета.
           </div>
@@ -292,6 +307,183 @@
 
       <div class="dialog-footer no-print">
         <button type="button" id="btn-print-exec" class="btn-primary">Распечатать / Сохранить PDF</button>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-secondary">Закрыть</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Памятка МЧС: действия при тревоге и ЧС -->
+  <dialog id="memo-dialog" closedby="any" aria-labelledby="memo-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="memo-dialog-title">Памятка МЧС: действия при тревоге и ЧС</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+
+      <div class="dialog-body">
+        <div class="memo-tabs" role="tablist" aria-label="Разделы памятки">
+          <button
+            type="button"
+            class="memo-tab"
+            id="memo-tab-siren"
+            role="tab"
+            aria-selected="true"
+            aria-controls="memo-panel-siren"
+            data-memo-tab="siren"
+          >Сирена</button>
+          <button
+            type="button"
+            class="memo-tab"
+            id="memo-tab-air"
+            role="tab"
+            aria-selected="false"
+            aria-controls="memo-panel-air"
+            tabindex="-1"
+            data-memo-tab="air"
+          >БПЛА / Угроза</button>
+          <button
+            type="button"
+            class="memo-tab"
+            id="memo-tab-chem"
+            role="tab"
+            aria-selected="false"
+            aria-controls="memo-panel-chem"
+            tabindex="-1"
+            data-memo-tab="chem"
+          >Хим. ЧС / Пожар</button>
+          <button
+            type="button"
+            class="memo-tab"
+            id="memo-tab-kit"
+            role="tab"
+            aria-selected="false"
+            aria-controls="memo-panel-kit"
+            tabindex="-1"
+            data-memo-tab="kit"
+          >Чемоданчик</button>
+        </div>
+
+        <section
+          id="memo-panel-siren"
+          class="memo-panel"
+          role="tabpanel"
+          aria-labelledby="memo-tab-siren"
+        >
+          <div class="memo-callout">
+            <strong>Сигнал «ВНИМАНИЕ ВСЕМ!»</strong> (непрерывный вой сирен, гудки предприятий) означает: прямо сейчас нужно узнать точную информацию и причину тревоги.
+          </div>
+          <ul class="memo-list">
+            <li><strong>Включите источник оповещения:</strong> общероссийское ТВ («Россия-1», «Первый канал», «НТВ», «Петербург»), радио («Радио России», «Радио Петербург») и официальные каналы МЧС / Администрации Санкт-Петербурга.</li>
+            <li><strong>Не поддавайтесь панике:</strong> прослушайте речевое сообщение — оно укажет, угроза ли это с воздуха, техногенная авария или учебная проверка.</li>
+            <li><strong>Оповестите близких и пожилых соседей:</strong> особенно тех, кто живёт один и может не слышать сигнал.</li>
+            <li><strong>Сохраняйте связь:</strong> избегайте лишних звонков, пользуйтесь текстовыми сообщениями, держите пауэрбанк под рукой.</li>
+          </ul>
+        </section>
+
+        <section
+          id="memo-panel-air"
+          class="memo-panel"
+          role="tabpanel"
+          aria-labelledby="memo-tab-air"
+          hidden
+        >
+          <div class="memo-grid">
+            <article class="memo-card">
+              <h2>Если вы дома</h2>
+              <ul class="memo-list">
+                <li><strong>Отойдите от окон</strong> (основная опасность — осколки стекла от ударной волны).</li>
+                <li>Перекройте газ, воду, отключите лишние электроприборы.</li>
+                <li>Если до ближайшего укрытия больше <strong>1–2 минут</strong> — <strong>не выбегайте на улицу</strong> во время атаки!</li>
+                <li>Укройтесь по <strong>правилу «двух стен»</strong> (коридор, ванная, кладовая без окон за двумя капитальными стенами от фасада).</li>
+              </ul>
+            </article>
+
+            <article class="memo-card">
+              <h2>Если вы на улице</h2>
+              <ul class="memo-list">
+                <li>Сразу зайдите в ближайшее <strong>заглублённое укрытие</strong>: подвал, паркинг, подземный переход.</li>
+                <li><strong>Не стойте под стенами МКД:</strong> сверху могут падать стёкла, кирпич и облицовка.</li>
+                <li>Если укрытия рядом нет и слышны хлопки — <strong>лягте на землю</strong> в любое углубление (кювет, бордюр) и закройте голову руками.</li>
+              </ul>
+            </article>
+
+            <article class="memo-card">
+              <h2>Если вы в транспорте</h2>
+              <ul class="memo-list">
+                <li>Остановите машину у обочины — <strong>не под мостами, эстакадами и ЛЭП</strong>.</li>
+                <li>Немедленно покиньте салон и перебегите в ближайший подвал, переход или углубление земли.</li>
+                <li>Не снимайте работу ПВО и обломки, не подходите к упавшим фрагментам БПЛА.</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section
+          id="memo-panel-chem"
+          class="memo-panel"
+          role="tabpanel"
+          aria-labelledby="memo-tab-chem"
+          hidden
+        >
+          <div class="memo-callout is-danger">
+            <strong>Важно! При аварии с тяжёлыми газами (хлор и др.) В ПОДВАЛ СПУСКАТЬСЯ НЕЛЬЗЯ!</strong>
+            Тяжёлый газ стелется по земле и скапливается в низинах, подвалах и паркингах.
+          </div>
+          <ul class="memo-list">
+            <li><strong>Выброс хлора (резкий запах «белизны»):</strong> поднимитесь на верхние этажи здания, закройте и заклейте/завесьте влажной тканью щели окон и дверей, выключите вентиляцию.</li>
+            <li><strong>Выброс аммиака (лёгкий газ, поднимается вверх):</strong> спуститесь на нижние этажи или в заглублённое помещение, дышите через повязку, смоченную водой или слабым раствором лимонной кислоты.</li>
+            <li><strong>При пожаре и задымлении:</strong> пригнитесь к полу, прикройте нос и рот влажной тканью, спускайтесь только по лестнице — <strong>пользоваться лифтом запрещено</strong>.</li>
+          </ul>
+        </section>
+
+        <section
+          id="memo-panel-kit"
+          class="memo-panel"
+          role="tabpanel"
+          aria-labelledby="memo-tab-kit"
+          hidden
+        >
+          <div class="kit-header">
+            <span id="kit-progress" class="kit-progress">Собрано 0 из 10</span>
+            <button type="button" id="btn-kit-reset" class="btn-mini">Сбросить</button>
+          </div>
+          <p class="muted-note">Отметки сохраняются в вашем телефоне/браузере и доступны без интернета.</p>
+          <ul id="kit-checklist" class="kit-list"></ul>
+        </section>
+
+        <div class="emergency-phones" aria-label="Экстренные телефоны">
+          <span class="phones-label">Экстренные службы:</span>
+          <a class="phone-pill phone-112" href="tel:112">112 • Единый</a>
+          <a class="phone-pill" href="tel:101">101 • МЧС</a>
+          <a class="phone-pill" href="tel:102">102 • Полиция</a>
+          <a class="phone-pill" href="tel:103">103 • Скорая</a>
+          <a class="phone-pill" href="tel:104">104 • Газ</a>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-primary">Закрыть</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Режим быстрого поиска ближайшего укрытия (1 клик) -->
+  <dialog id="sos-dialog" closedby="any" aria-labelledby="sos-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="sos-dialog-title">Ближайшее укрытие сейчас</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+      <div id="sos-dialog-body" class="dialog-body"></div>
+      <div class="dialog-footer">
         <form method="dialog">
           <button type="submit" value="close" class="btn-secondary">Закрыть</button>
         </form>
