@@ -38,18 +38,19 @@
 | Путь | Назначение |
 |---|---|
 | `index.html` | Разметка приложения, форма поиска адреса, панель топ-5 ближайших, нативный `<dialog id="info-dialog">` |
-| `styles.css` | Стили (десктоп-сайтбар 400px + адаптивный мобильный режим), правила скролла для `dialog:modal` |
-| `app.js` | Логика карты, фильтров, локального + Nominatim поиска, каскада пешеходной маршрутизации, URL-состояния и браузерного импорта CSV |
+| `styles.css` | Стили (десктоп-сайтбар 420px + адаптивный мобильный режим), 6 цветов категорий, правила скролла для `dialog:modal` |
+| `app.js` | Логика карты, 6-цветной кластеризации, подробной карточки укрытия, поиска адресов, каскада маршрутизации, URL-состояния и импорта CSV |
 | `vendor/leaflet/` | Локальные файлы `leaflet.js`, `leaflet.css`, `images/*` |
 | `vendor/markercluster/` | Локальные файлы `leaflet.markercluster.js`, `MarkerCluster.css`, `MarkerCluster.Default.css` |
-| `data/shelters.json`, `data/shelters.js` | Актуальный список ЗППП (сейчас: 1 проверенная точка `пр. Ветеранов, д. 131`, `isDemo: false`) |
-| `data/addresses.json`, `data/addresses.js` | Локальный справочник адресов Красносельского района для мгновенного автодополнения |
+| `data/shelters.json`, `data/shelters.js` | Актуальная база укрытий Красносельского района из `ПланУкрытия` (6 категорий, закреплённые дома, без УК) |
+| `data/addresses.json`, `data/addresses.js` | Полный локальный справочник зданий Красносельского района для мгновенного автодополнения |
 | `data/shelters_template.csv` | Эталонный шаблон CSV (UTF-8 BOM, разделитель `;`) для российского Excel |
 | `data/veteranov_131.csv` | Исходный CSV с 1 тестовой точкой `пр. Ветеранов, д. 131` |
-| `scripts/prepare_shelters.py` | Скрипт подготовки и геокодирования CSV/XLSX -> `data/shelters.json` + `.js` |
-| `scripts/validate_data.py` | Валидатор целостности данных, схем, границ района, синхронности `.json`/`.js` и `vendor/` |
+| `scripts/import_plan_xlsx.py` | Импортёр Excel-книги `ПланУкрытия` (`.xlsx`) с тайловым Overpass-геокодированием и кэшированным Nominatim fallback |
+| `scripts/prepare_shelters.py` | Скрипт подготовки и геокодирования простых CSV/XLSX -> `data/shelters.json` + `.js` |
+| `scripts/validate_data.py` | Валидатор целостности данных, 6-категорийных схем, отсутствия полей УК, границ района, синхронности `.json`/`.js` и `vendor/` |
 | `.nojekyll` | Отключает Jekyll на GitHub Pages |
-| `.gitignore` | Исключает `scripts/__pycache__/`, `scripts/geocode_cache.json`, `geocoding_report.csv` |
+| `.gitignore` | Исключает `scripts/__pycache__/`, `scripts/geocode_cache.json`, `scripts/osm_krasnoselsky_buildings.json`, `geocoding_report.csv`, `*.xlsx` |
 
 ---
 
@@ -69,10 +70,13 @@
    - На внешних `fetch()`-запросах (Nominatim, OSRM) передавать `referrerPolicy: 'no-referrer'`, в `<head>` сохранять `<meta name="referrer" content="strict-origin-when-cross-origin" />`.
 5. **Окружение Windows PowerShell 5.1:**
    - Для цепочек команд используйте `;` и проверку `$LASTEXITCODE` (операторы `&&` и `||` не поддерживаются в PowerShell 5.1).
-6. **Безопасность данных:**
-   - Не коммитьте закрытые/служебные перечни ЗППП без подтверждения пользователя. Не удаляйте из `.gitignore` кэш геокодирования и отчёты (`geocode_cache.json`, `geocoding_report.csv`).
+6. **Безопасность и приватность данных:**
+   - **НЕ включайте** в `data/shelters.json` и не выводите в UI управляющую организацию (столбец `H` из Excel) и внутреннюю переписку (столбец `E` и комментарии ячеек). `scripts/validate_data.py` проверяет отсутствие запрещённых полей.
+   - Не удаляйте из `.gitignore` кэши геокодирования, сырые `.xlsx` и отчёты (`geocode_cache.json`, `osm_krasnoselsky_buildings.json`, `geocoding_report.csv`, `*.xlsx`).
 7. **Атрибуция карты Leaflet:**
    - В `app.js` обязательно сохранять `map.attributionControl.setPrefix(false);` (отключает стандартный префикс Leaflet с SVG-флагом в правом нижнем углу), при этом сохранять обязательную атрибуцию OpenStreetMap (`© OpenStreetMap`).
+8. **Проверка перед каждым коммитом (ОБЯЗАТЕЛЬНО):**
+   - Включает `scripts/import_plan_xlsx.py` в `py_compile`.
 
 ---
 

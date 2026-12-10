@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <title>Карта ЗППП — Красносельский район Санкт-Петербурга</title>
+  <title>Карта ЗППП и ЗС ГО — Красносельский район Санкт-Петербурга</title>
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css" />
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css" />
@@ -17,7 +17,7 @@
         <div class="header-top">
           <div>
             <p class="eyebrow">Санкт-Петербург • OpenStreetMap</p>
-            <h1 class="app-title">Карта ЗППП: Красносельский район</h1>
+            <h1 class="app-title">Карта укрытий: Красносельский район</h1>
           </div>
           <button
             type="button"
@@ -40,7 +40,7 @@
 
         <form id="address-form" class="search-form" novalidate>
           <label for="address-input" class="search-label">
-            Введите ваш адрес (улица, дом) или нажмите на карту
+            Введите ваш адрес (улица, дом) или нажмите на укрытие / карту
           </label>
           <div class="search-row">
             <div class="search-input-wrap">
@@ -48,7 +48,7 @@
                 id="address-input"
                 type="search"
                 autocomplete="off"
-                placeholder="Например: Ленинский пр., 79"
+                placeholder="Например: пр. Ветеранов, д. 142"
                 aria-autocomplete="list"
                 aria-controls="suggestions"
                 aria-expanded="false"
@@ -78,12 +78,14 @@
         </div>
 
         <div class="filters-bar">
-          <div class="filter-chips" role="group" aria-label="Фильтр по типу ЗППП">
+          <div class="filter-chips" role="group" aria-label="Фильтр по типу и группе укрытия">
             <button type="button" class="chip is-active" data-type="all">Все</button>
-            <button type="button" class="chip" data-type="basement">Подвалы МКД</button>
-            <button type="button" class="chip" data-type="parking">Паркинги</button>
-            <button type="button" class="chip" data-type="shelter">Укрытия</button>
-            <button type="button" class="chip" data-type="other">Иное</button>
+            <button type="button" class="chip" data-type="shelter"><i class="chip-dot dot-shelter"></i> Убежища</button>
+            <button type="button" class="chip" data-type="pru"><i class="chip-dot dot-pru"></i> ПРУ</button>
+            <button type="button" class="chip" data-type="group2_parking"><i class="chip-dot dot-g2p"></i> 2 гр. Паркинг</button>
+            <button type="button" class="chip" data-type="group2_basement"><i class="chip-dot dot-g2b"></i> 2 гр. Подвал</button>
+            <button type="button" class="chip" data-type="group3_parking"><i class="chip-dot dot-g3p"></i> 3 гр. Паркинг</button>
+            <button type="button" class="chip" data-type="group3_basement"><i class="chip-dot dot-g3b"></i> 3 гр. Подвал</button>
           </div>
           <p id="points-counter" class="points-counter">Загрузка точек...</p>
         </div>
@@ -91,18 +93,20 @@
 
       <div class="mobile-sheet-bar">
         <button type="button" id="btn-toggle-sheet" class="sheet-toggle-btn" aria-expanded="true">
-          <span id="sheet-toggle-label">Свернуть список ближайших</span>
+          <span id="sheet-toggle-label">Свернуть панель информации</span>
         </button>
       </div>
 
       <section id="results-section" class="results-section" aria-live="polite">
         <div id="empty-state" class="empty-state">
-          <p class="empty-title">Выберите точку отправления</p>
+          <p class="empty-title">Нажмите на укрытие или введите адрес</p>
           <p class="empty-text">
-            Введите адрес выше, нажмите <strong>«Моё местоположение»</strong> или кликните в любое место на карте —
-            система автоматически найдёт <strong>5 ближайших ЗППП</strong> и построит пешеходный маршрут.
+            Кликните на любую отметку на карте, чтобы увидеть полные сведения об укрытии (тип, группу,
+            инвентарный номер, входы, вместимость и закреплённые дома), либо введите свой адрес для поиска ближайших укрытий и маршрута.
           </p>
         </div>
+
+        <article id="selected-shelter-card" class="selected-shelter-card" hidden></article>
 
         <div id="origin-card" class="origin-card" hidden>
           <div class="origin-meta">
@@ -113,17 +117,19 @@
           <div id="route-summary" class="route-summary" hidden></div>
         </div>
 
-        <ol id="nearest-list" class="nearest-list" aria-label="Топ-5 ближайших ЗППП"></ol>
+        <ol id="nearest-list" class="nearest-list" aria-label="Топ-5 ближайших укрытий"></ol>
       </section>
     </aside>
 
     <main class="map-wrap">
-      <div id="map" class="map-canvas" role="region" aria-label="Интерактивная карта ЗППП Красносельского района"></div>
-      <div class="map-legend" aria-label="Обозначения">
-        <span class="legend-item"><i class="dot dot-basement"></i> Подвал МКД</span>
-        <span class="legend-item"><i class="dot dot-parking"></i> Паркинг</span>
-        <span class="legend-item"><i class="dot dot-shelter"></i> Спецукрытие</span>
-        <span class="legend-item"><i class="dot dot-other"></i> Иное</span>
+      <div id="map" class="map-canvas" role="region" aria-label="Интерактивная карта укрытий Красносельского района"></div>
+      <div class="map-legend" aria-label="Обозначения типов и групп">
+        <span class="legend-item"><i class="dot dot-shelter"></i> Убежище</span>
+        <span class="legend-item"><i class="dot dot-pru"></i> ПРУ</span>
+        <span class="legend-item"><i class="dot dot-g2p"></i> 2 гр. Паркинг</span>
+        <span class="legend-item"><i class="dot dot-g2b"></i> 2 гр. Подвал</span>
+        <span class="legend-item"><i class="dot dot-g3p"></i> 3 гр. Паркинг</span>
+        <span class="legend-item"><i class="dot dot-g3b"></i> 3 гр. Подвал</span>
       </div>
     </main>
   </div>
@@ -133,7 +139,7 @@
   <dialog id="info-dialog" closedby="any" aria-labelledby="info-dialog-title">
     <div class="dialog-inner">
       <div class="dialog-header">
-        <h1 id="info-dialog-title">О карте ЗППП и загрузке данных</h1>
+        <h1 id="info-dialog-title">О карте укрытий (ЗС ГО и ЗППП)</h1>
         <form method="dialog">
           <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
         </form>
@@ -141,42 +147,35 @@
 
       <div class="dialog-body">
         <section class="dialog-block">
-          <h2>Как работает карта</h2>
+          <h2>Как устроена карта</h2>
           <ul>
-            <li>Подложка — бесплатная карта <strong>OpenStreetMap</strong> без ограничений на количество просмотров.</li>
-            <li>При выборе адреса или клике на карту выбираются <strong>5 ближайших ЗППП</strong>, и автоматически строится пешеходный маршрут по тротуарам и дворам.</li>
-            <li>В карточке каждого укрытия есть кнопка <strong>«Маршрут в Яндекс.Картах»</strong> и ссылка на <strong>2ГИС</strong> — они открывают официальный навигатор с уже заданными точками А и Б.</li>
+            <li>Цвета меток соответствуют <strong>типу ЗС ГО и группе ЗППП</strong>: Убежища, ПРУ, 2-я и 3-я группы (паркинги и подвалы).</li>
+            <li>При нажатии на любую метку открывается полная карточка укрытия: номер по плану, тип и группа, инвентарный номер, номера парадных/входов, встроенные сооружения «в том числе», численность укрываемых, примечание и список закреплённых домов.</li>
+            <li>При вводе адреса или клике по карте автоматически выделяется закреплённое по плану укрытие (если ваш дом есть в плане) и 5 ближайших вариантов с пешеходным маршрутом и переходом в <strong>Яндекс.Карты</strong> / <strong>2ГИС</strong>.</li>
           </ul>
         </section>
 
         <section class="dialog-block">
           <h2>Быстрая проверка своего CSV-файла в браузере</h2>
           <p class="muted-note">
-            Вы можете прямо сейчас подгрузить свой файл <code>.csv</code> (до 1 000+ точек с колонками
-            <code>адрес;широта;долгота</code> или <code>address;lat;lon</code>), чтобы увидеть их на карте.
-            Данные обрабатываются только в вашем браузере и никуда не отправляются.
+            Вы можете подгрузить свой файл <code>.csv</code> (с колонками <code>адрес;широта;долгота</code>),
+            чтобы проверить точки на карте локально в браузере.
           </p>
           <div class="csv-controls">
             <label for="csv-file-input" class="file-label">
               <span>Выбрать CSV-файл</span>
               <input id="csv-file-input" type="file" accept=".csv,text/csv" />
             </label>
-            <button type="button" id="btn-reset-demo" class="btn-secondary" hidden>Вернуть демо-данные</button>
+            <button type="button" id="btn-reset-demo" class="btn-secondary" hidden>Вернуть данные плана</button>
           </div>
           <p id="csv-status" class="csv-status" role="status"></p>
         </section>
 
         <section class="dialog-block">
-          <h2>Как выложить карту и делиться ссылкой</h2>
-          <p class="muted-note">
-            Эта папка — готовый статический сайт без сервера и баз данных. Вы можете бесплатно опубликовать её за 2 минуты
-            через <strong>Netlify Drop</strong>, <strong>GitHub Pages</strong> или <strong>Cloudflare Pages</strong>
-            и получить постоянную публичную ссылку (например, для районного чата или QR-кода).
-          </p>
+          <h2>Поделиться ссылкой</h2>
           <p class="muted-note">
             Кнопка <strong>«Поделиться ссылкой»</strong> копирует адрес вида
-            <code>?lat=59.8576&amp;lon=30.1953&amp;shelter=ZPPP-0014</code> — при открытии такой ссылки у другого человека
-            сразу откроется выбранный адрес и маршрут к укрытию.
+            <code>?lat=...&amp;lon=...&amp;shelter=...</code> — при открытии ссылки сразу откроется нужная точка и укрытие.
           </p>
         </section>
       </div>

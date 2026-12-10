@@ -1,5 +1,7 @@
 scripts/__pycache__/
 scripts/geocode_cache.json
+scripts/osm_krasnoselsky_buildings.json
 geocoding_report.csv
 *.pyc
+*.xlsx
 .DS_Store

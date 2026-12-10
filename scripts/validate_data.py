@@ -8,11 +8,17 @@ import sys
 from pathlib import Path
 from typing import Any
 
-LAT_MIN = 59.67
-LAT_MAX = 59.90
-LON_MIN = 30.00
-LON_MAX = 30.29
-ALLOWED_TYPES = {"basement", "parking", "shelter", "other"}
+MAIN_BBOX = (59.67, 59.90, 30.00, 30.29)
+KHVOYNY_BBOX = (59.62, 59.68, 29.95, 30.10)
+ALLOWED_TYPES = {
+    "shelter",
+    "pru",
+    "group2_parking",
+    "group2_basement",
+    "group3_parking",
+    "group3_basement",
+}
+FORBIDDEN_KEYS = {"uk", "managingOrg", "managing_org", "управляющая", "statusNote"}
 
 REQUIRED_FILES = [
     ".nojekyll",
@@ -47,10 +53,13 @@ def validate_coords(lat: Any, lon: Any, label: str, errors: list[str]) -> None:
     if not isinstance(lat, (int, float)) or not isinstance(lon, (int, float)):
         errors.append(f"{label}: lat/lon должны быть числами (получено {lat!r}, {lon!r})")
         return
-    if not (LAT_MIN <= float(lat) <= LAT_MAX) or not (LON_MIN <= float(lon) <= LON_MAX):
+    f_lat = float(lat)
+    f_lon = float(lon)
+    in_main = MAIN_BBOX[0] <= f_lat <= MAIN_BBOX[1] and MAIN_BBOX[2] <= f_lon <= MAIN_BBOX[3]
+    in_khvoyny = KHVOYNY_BBOX[0] <= f_lat <= KHVOYNY_BBOX[1] and KHVOYNY_BBOX[2] <= f_lon <= KHVOYNY_BBOX[3]
+    if not (in_main or in_khvoyny):
         errors.append(
-            f"{label}: координаты ({lat}, {lon}) вне границ Красносельского района "
-            f"[{LAT_MIN}..{LAT_MAX}, {LON_MIN}..{LON_MAX}]"
+            f"{label}: координаты ({lat}, {lon}) вне границ Красносельского района и Хвойного"
         )
 
 
@@ -67,7 +76,6 @@ def main() -> int:
             print(f"[ERROR] {err}", file=sys.stderr)
         return 1
 
-    # Validate shelters.json & sync with shelters.js
     try:
         shelters = json.loads((root / "data/shelters.json").read_text(encoding="utf-8"))
     except Exception as exc:
@@ -84,6 +92,9 @@ def main() -> int:
         if not isinstance(item, dict):
             errors.append(f"{tag}: элемент должен быть объектом")
             continue
+        for fk in FORBIDDEN_KEYS:
+            if fk in item:
+                errors.append(f"{tag}: обнаружено запрещённое поле '{fk}'")
         for req_key in ("id", "address", "districtPart", "type", "typeLabel", "lat", "lon", "isDemo"):
             if req_key not in item:
                 errors.append(f"{tag}: отсутствует поле '{req_key}'")
@@ -110,7 +121,6 @@ def main() -> int:
     except Exception as exc:
         errors.append(f"data/shelters.js: ошибка разбора ({exc})")
 
-    # Validate addresses.json & sync with addresses.js
     try:
         addresses = json.loads((root / "data/addresses.json").read_text(encoding="utf-8"))
     except Exception as exc:
@@ -138,8 +148,10 @@ def main() -> int:
         errors.append(f"data/addresses.js: ошибка разбора ({exc})")
 
     if errors:
-        for err in errors:
+        for err in errors[:30]:
             print(f"[ERROR] {err}", file=sys.stderr)
+        if len(errors) > 30:
+            print(f"... и ещё {len(errors) - 30} ошибок.", file=sys.stderr)
         return 1
 
     print(
