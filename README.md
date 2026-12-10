@@ -2,6 +2,10 @@
 
 Бесплатная интерактивная веб-карта заглублённых помещений подземного пространства (ЗППП) Красносельского района на базе **OpenStreetMap** (`Leaflet` + `MarkerCluster`) без лимитов на просмотры и без платных API-ключей.
 
+- **Публичная карта (GitHub Pages):** https://klemanso85.github.io/krasnoselsky-zppp-map/
+- **Репозиторий:** https://github.com/klemanso85/krasnoselsky-zppp-map
+- **Документация для разработчиков и ИИ-агентов:** [`AGENTS.md`](AGENTS.md) • [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) • [`docs/ROADMAP.md`](docs/ROADMAP.md)
+
 ## Возможности
 - **До 1 000+ точек без тормозов:** автоматическая кластеризация меток и фильтрация по типу (подвалы МКД, подземные паркинги, спецукрытия, иное).
 - **Быстрый поиск адреса:** встроенный справочник адресов района + дозапрос через OpenStreetMap Nominatim, клик по карте и кнопка «Моё местоположение».
@@ -24,7 +28,7 @@ python -m http.server 8080
 
 ## 2. Как загрузить свои реальные точки ЗППП (до 1 000 шт.)
 
-В проекте сейчас загружены **демонстрационные точки** по разным частям Красносельского района (Юго-Запад, Балтийская жемчужина, Сосновая Поляна, Урицк, Горелово, Красное Село, Сергиево, Дудергоф).
+Сейчас на карте загружена проверенная точка **`пр. Ветеранов, д. 131`** (`data/veteranov_131.csv`). Вы можете в любой момент заменить её на свой перечень.
 
 ### Способ А — быстро проверить свой CSV прямо в браузере
 1. Нажмите на карте кнопку **«О карте / CSV»**.
@@ -54,23 +58,21 @@ python scripts/prepare_shelters.py --input путь\к\вашему_файлу.c
 
 ---
 
-## 3. Как получить ссылку и бесплатно опубликовать карту в интернете
+## 3. Проверка и обновление опубликованного сайта на GitHub Pages
 
-Эта папка не требует сервера или базы данных — это обычный статический сайт. Выберите любой из трёх бесплатных способов:
+Сайт уже подключён к **GitHub Pages** (ветка `main`, корень `/`). Чтобы обновить данные или код на публичной ссылке:
 
-### Вариант 1: Netlify Drop (самый быстрый, без Git)
-1. Зарегистрируйтесь на [app.netlify.com](https://app.netlify.com) (бесплатный тариф Starter).
-2. Перетащите всю папку `krasnoselsky-zppp-map` в окно браузера на вкладке **Sites → Deploy manually**.
-3. Через 10 секунд вы получите постоянную HTTPS-ссылку вида `https://krasnoselsky-zppp.netlify.app`, которую можно отправлять жителям в Telegram, ВК или зашить в QR-код.
+```powershell
+# 1. Проверить данные, синтаксис Python и JS
+python -m py_compile scripts\prepare_shelters.py scripts\validate_data.py; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+python scripts\validate_data.py; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+node --check app.js; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
 
-### Вариант 2: GitHub Pages (бесплатно и надёжно)
-1. Создайте публичный репозиторий на GitHub и загрузите в него содержимое папки `krasnoselsky-zppp-map`.
-2. В настройках репозитория откройте **Settings → Pages → Build and deployment → Branch: main / root**.
-3. Сайт станет доступен по ссылке вида `https://<ваш-логин>.github.io/<имя-репозитория>/`.
-
-### Вариант 3: Cloudflare Pages
-1. Подключите репозиторий (или загрузите папку через Direct Upload) в **Cloudflare Dashboard → Workers & Pages → Create → Pages**.
-2. Получите быструю HTTPS-ссылку без лимитов на трафик.
+# 2. Отправить обновления на GitHub (сайт обновится за ~30–60 сек)
+git add -A
+git commit -m "Update map data"
+git push origin main
+```
 
 ---
 

@@ -1,0 +1,103 @@
+# AGENTS.md — Инструкция для ИИ-агентов и разработчиков
+
+Этот файл является единым источником правды для любого ИИ-агента (Antigravity, Claude Code, Codex, Cursor, GitHub Copilot) или разработчика, который продолжает работу над проектом.
+
+---
+
+## 1. О проекте
+
+- **Название:** Карта ЗППП — Красносельский район Санкт-Петербурга
+- **Предметная область:** **ЗППП** — заглублённые помещения подземного пространства (подвалы МКД, подземные паркинги, специализированные укрытия/ЗСГО и иные подземные помещения).
+- **Задача:** Бесплатная интерактивная веб-карта, позволяющая жителям ввести адрес (или кликнуть по карте / использовать геолокацию), мгновенно найти **5 ближайших ЗППП**, увидеть пешеходный маршрут и открыть готовый маршрут в Яндекс.Картах или 2ГИС.
+- **Публичный сайт (GitHub Pages):** `https://klemanso85.github.io/krasnoselsky-zppp-map/`
+- **Репозиторий (ветка `main`, корень `/`):** `https://github.com/klemanso85/krasnoselsky-zppp-map`
+
+Дополнительная документация:
+- Архитектура и схемы данных: [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md)
+- План развития и журнал решений: [`docs/ROADMAP.md`](docs/ROADMAP.md)
+
+---
+
+## 2. Стек и ключевые инварианты (НЕ НАРУШАТЬ)
+
+1. **Zero-backend статика:** Весь фронтенд — чистые `index.html`, `styles.css`, `app.js` без сборщика (Vite/Webpack не нужен) и без бэкенда. Деплой идёт напрямую из ветки `main` на GitHub Pages (`.nojekyll` обязателен).
+2. **Только бесплатные карты и роутинг:**
+   - Карта: OpenStreetMap + локально вендоренные `Leaflet 1.9.4` и `Leaflet.markercluster 1.5.3` в `vendor/`.
+   - **НЕ заменяйте** локальные файлы из `vendor/` на внешние CDN-ссылки (особенно без версионирования и SRI) — приложение должно работать автономно и без сторонних сбоев.
+   - Никаких платных API-ключей Яндекс/Google/2ГИС. Переход в Яндекс.Карты и 2ГИС реализован через бесплатные deep-link URL (`yandex.ru/maps/?rtext=...&rtt=pd` и `2gis.ru/spb/directions/points/...`).
+3. **Двойной формат данных (`.json` + `.js`):**
+   - `data/shelters.json` дублируется в `data/shelters.js` (`window.SHELTERS_DATA = ...;`).
+   - `data/addresses.json` дублируется в `data/addresses.js` (`window.ADDRESSES_DATA = ...;`).
+   - Это необходимо, чтобы карта открывалась как по HTTPS, так и локально через `file://` (где `fetch()` к локальным JSON блокируется политикой CORS браузеров). При любом обновлении данных всегда обновляйте **оба** файла.
+4. **Масштаб данных:** Приложение рассчитано на 1 000+ точек ЗППП в одном районе (кластеризация `MarkerCluster` + расчёт расстояний по Хаверсину в памяти браузера).
+
+---
+
+## 3. Карта файлов репозитория
+
+| Путь | Назначение |
+|---|---|
+| `index.html` | Разметка приложения, форма поиска адреса, панель топ-5 ближайших, нативный `<dialog id="info-dialog">` |
+| `styles.css` | Стили (десктоп-сайтбар 400px + адаптивный мобильный режим), правила скролла для `dialog:modal` |
+| `app.js` | Логика карты, фильтров, локального + Nominatim поиска, каскада пешеходной маршрутизации, URL-состояния и браузерного импорта CSV |
+| `vendor/leaflet/` | Локальные файлы `leaflet.js`, `leaflet.css`, `images/*` |
+| `vendor/markercluster/` | Локальные файлы `leaflet.markercluster.js`, `MarkerCluster.css`, `MarkerCluster.Default.css` |
+| `data/shelters.json`, `data/shelters.js` | Актуальный список ЗППП (сейчас: 1 проверенная точка `пр. Ветеранов, д. 131`, `isDemo: false`) |
+| `data/addresses.json`, `data/addresses.js` | Локальный справочник адресов Красносельского района для мгновенного автодополнения |
+| `data/shelters_template.csv` | Эталонный шаблон CSV (UTF-8 BOM, разделитель `;`) для российского Excel |
+| `data/veteranov_131.csv` | Исходный CSV с 1 тестовой точкой `пр. Ветеранов, д. 131` |
+| `scripts/prepare_shelters.py` | Скрипт подготовки и геокодирования CSV/XLSX -> `data/shelters.json` + `.js` |
+| `scripts/validate_data.py` | Валидатор целостности данных, схем, границ района, синхронности `.json`/`.js` и `vendor/` |
+| `.nojekyll` | Отключает Jekyll на GitHub Pages |
+| `.gitignore` | Исключает `scripts/__pycache__/`, `scripts/geocode_cache.json`, `geocoding_report.csv` |
+
+---
+
+## 4. Строгие инженерные правила и известные грабли
+
+1. **Безопасность DOM (XSS):**
+   - **НИКОГДА** не вставляйте строки из `shelters.json`, `addresses.json`, URL-параметров или загруженного пользователем CSV в `innerHTML`.
+   - Все попапы, подсказки и карточки в `app.js` строятся исключительно через `document.createElement(...)` и `.textContent`.
+2. **Особенность геокодирования СПб в Nominatim (КРИТИЧНО):**
+   - **НЕ добавляйте** `"Красносельский район"` в строку запроса Nominatim (`q=...`). В OSM здания Санкт-Петербурга привязаны к муниципальным округам (`округ Сосновая поляна`, `округ Урицк` и т. д.), поэтому наличие слов `Красносельский район` в запросе даёт пустой результат `[]`.
+   - Ограничение по району задавайте через `viewbox=30.00,59.90,30.29,59.67&bounded=1`, а к адресу дописывайте только `", Санкт-Петербург"` (или `", Санкт-Петербург, Россия"`).
+3. **CSV из российского Excel:**
+   - Excel в РФ сохраняет CSV с разделителем `;` и часто в кодировке `cp1251` или `utf-8-sig`. И `prepare_shelters.py`, и браузерный загрузчик в `app.js` обязаны поддерживать обе кодировки и оба разделителя (`;` и `,`).
+4. **Веб-платформа и доступность (`modern-web-guidance`):**
+   - `<dialog id="info-dialog" closedby="any">` — не добавлять `role="dialog"` / `aria-modal`, сбрасывать `dialog.returnValue = ''` при `close`, сохранять `overscroll-behavior: contain` на `dialog:modal` и `dialog::backdrop`, сохранять Safari fallback по `pointerdown`/`pointerup`.
+   - Ввод в `#address-input` должен оставаться IME-безопасным (`if (event.isComposing || event.keyCode === 229) return;` при `Enter`).
+   - На внешних `fetch()`-запросах (Nominatim, OSRM) передавать `referrerPolicy: 'no-referrer'`, в `<head>` сохранять `<meta name="referrer" content="strict-origin-when-cross-origin" />`.
+5. **Окружение Windows PowerShell 5.1:**
+   - Для цепочек команд используйте `;` и проверку `$LASTEXITCODE` (операторы `&&` и `||` не поддерживаются в PowerShell 5.1).
+6. **Безопасность данных:**
+   - Не коммитьте закрытые/служебные перечни ЗППП без подтверждения пользователя. Не удаляйте из `.gitignore` кэш геокодирования и отчёты (`geocode_cache.json`, `geocoding_report.csv`).
+
+---
+
+## 5. Стандартные команды
+
+### Локальный запуск
+```powershell
+python -m http.server 8080 --bind 127.0.0.1
+```
+
+### Импорт новой таблицы ЗППП (до 1 000+ точек)
+```powershell
+python scripts\prepare_shelters.py --input путь\к\файлу.csv
+```
+*(Если координаты уже заполнены в таблице — добавьте `--skip-geocode`.)*
+
+### Проверка перед каждым коммитом (ОБЯЗАТЕЛЬНО)
+```powershell
+python -m py_compile scripts\prepare_shelters.py scripts\validate_data.py; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+python scripts\validate_data.py; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+node --check app.js; if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+```
+
+### Публикация изменений на GitHub Pages
+```powershell
+git add -A
+git commit -m "Описание изменений"
+git push origin main
+```
+После `git push` сайт на `https://klemanso85.github.io/krasnoselsky-zppp-map/` обновляется автоматически в течение ~30–60 секунд.
