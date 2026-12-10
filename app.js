@@ -6,18 +6,54 @@
   const KHVOYNY_BBOX = { latMin: 59.62, latMax: 59.68, lonMin: 29.95, lonMax: 30.10 };
   const NOMINATIM_VIEWBOX = '29.95,59.90,30.29,59.62';
   const WALKING_SPEED_M_PER_MIN = 75; // ~4.5 km/h
+  const HOME_STORAGE_KEY = 'krasnoselsky_zppp_home_v1';
+  const PUBLIC_BASE_URL = 'https://klemanso85.github.io/krasnoselsky-zppp-map/';
+
+  const ZONES = {
+    all: { center: [59.805, 30.14], zoom: 12 },
+    southwest: { center: [59.855, 30.19], zoom: 14 },
+    pearl: { center: [59.851, 30.145], zoom: 15 },
+    sosnovaya: { center: [59.835, 30.155], zoom: 14 },
+    gorelovo: { center: [59.788, 30.14], zoom: 14 },
+    krasnoe: { center: [59.733, 30.086], zoom: 14 },
+    khvoyny: { center: [59.67, 30.072], zoom: 15 },
+  };
 
   const TYPE_META = {
-    shelter: { label: 'Убежище (ЗС ГО)', color: '#dc2626', badgeClass: 'type-shelter' },
-    pru: { label: 'ПРУ (ЗС ГО)', color: '#ea580c', badgeClass: 'type-pru' },
-    group2_parking: { label: '2 группа — Паркинг', color: '#7c3aed', badgeClass: 'type-g2p' },
-    group2_basement: { label: '2 группа — Подвал', color: '#0d9488', badgeClass: 'type-g2b' },
-    group3_parking: { label: '3 группа — Паркинг', color: '#0284c7', badgeClass: 'type-g3p' },
-    group3_basement: { label: '3 группа — Подвал', color: '#2563eb', badgeClass: 'type-g3b' },
-    // Backward-compatible fallback types for simple custom CSV
-    basement: { label: 'Подвал МКД', color: '#2563eb', badgeClass: 'type-g3b' },
-    parking: { label: 'Подземный паркинг', color: '#7c3aed', badgeClass: 'type-g2p' },
-    other: { label: 'Иное ЗППП', color: '#0d9488', badgeClass: 'type-g2b' },
+    shelter: { label: 'Убежище (ЗС ГО)', color: '#dc2626', badgeClass: 'type-shelter', glyph: 'shelter' },
+    pru: { label: 'ПРУ (ЗС ГО)', color: '#ea580c', badgeClass: 'type-pru', glyph: 'pru' },
+    group2_parking: { label: '2 группа — Паркинг', color: '#7c3aed', badgeClass: 'type-g2p', glyph: 'parking' },
+    group2_basement: { label: '2 группа — Подвал', color: '#0d9488', badgeClass: 'type-g2b', glyph: 'basement' },
+    group3_parking: { label: '3 группа — Паркинг', color: '#0284c7', badgeClass: 'type-g3p', glyph: 'parking' },
+    group3_basement: { label: '3 группа — Подвал', color: '#2563eb', badgeClass: 'type-g3b', glyph: 'basement' },
+    basement: { label: 'Подвал МКД', color: '#2563eb', badgeClass: 'type-g3b', glyph: 'basement' },
+    parking: { label: 'Подземный паркинг', color: '#7c3aed', badgeClass: 'type-g2p', glyph: 'parking' },
+    other: { label: 'Иное ЗППП', color: '#0d9488', badgeClass: 'type-g2b', glyph: 'basement' },
+  };
+
+  // Static trusted SVG path strings (no dynamic/user data)
+  const GLYPH_SVG = {
+    shelter:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/>' +
+      '<path d="M8.5 13.5a3.5 3.5 0 0 1 7 0v2.5h-7v-2.5z" fill="currentColor" stroke="none"/>' +
+      '</svg>',
+    pru:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3z"/>' +
+      '<circle cx="12" cy="11.5" r="2.2" fill="currentColor" stroke="none"/>' +
+      '<path d="M12 7.2v1.6M8.4 13.7l1.4-.8M15.6 13.7l-1.4-.8"/>' +
+      '</svg>',
+    parking:
+      '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">' +
+      '<path d="M8 5h5.2a4.6 4.6 0 0 1 0 9.2H10.8V19H8V5zm2.8 2.6v4h2.3a2 2 0 1 0 0-4h-2.3z"/>' +
+      '</svg>',
+    basement:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M3 10.5L12 4l9 6.5"/>' +
+      '<path d="M6.5 11v7.5h11V11"/>' +
+      '<path d="M12 10.5v5.5m0 0l-2.2-2.2M12 16l2.2-2.2"/>' +
+      '</svg>',
   };
 
   // State
@@ -25,7 +61,8 @@
   let activeShelters = [];
   let localAddresses = [];
   let activeFilter = 'all';
-  let currentOrigin = null; // { lat, lon, label, warning? }
+  let currentOrigin = null;
+  let currentRouteResult = null;
   let selectedShelterId = null;
   let assignedShelterIds = new Set();
   let currentNearest = [];
@@ -37,20 +74,29 @@
   let activeSuggestionIndex = -1;
   let currentSuggestions = [];
   let toastTimer = null;
+  let isEditorMode = new URLSearchParams(window.location.search).get('editor') === '1';
 
   // DOM references
   const sidebarEl = document.getElementById('sidebar');
+  const offlineBannerEl = document.getElementById('offline-banner');
+  const editorBarEl = document.getElementById('editor-bar');
   const demoBannerEl = document.getElementById('demo-banner');
   const addressForm = document.getElementById('address-form');
   const addressInput = document.getElementById('address-input');
   const suggestionsList = document.getElementById('suggestions');
   const btnGeolocate = document.getElementById('btn-geolocate');
+  const btnMyHome = document.getElementById('btn-my-home');
   const btnShare = document.getElementById('btn-share');
   const btnInfo = document.getElementById('btn-info');
   const btnInfoText = document.getElementById('btn-info-text');
+  const btnAuthor = document.getElementById('btn-author');
   const btnOpenCsvInline = document.getElementById('btn-open-csv-inline');
+  const btnSaveHome = document.getElementById('btn-save-home');
+  const btnPrintOrigin = document.getElementById('btn-print-origin');
+  const btnPrintExec = document.getElementById('btn-print-exec');
   const pointsCounterEl = document.getElementById('points-counter');
   const filterChips = Array.from(document.querySelectorAll('.chip[data-type]'));
+  const zonePills = Array.from(document.querySelectorAll('.zone-pill[data-zone]'));
   const btnToggleSheet = document.getElementById('btn-toggle-sheet');
   const sheetToggleLabel = document.getElementById('sheet-toggle-label');
   const emptyStateEl = document.getElementById('empty-state');
@@ -62,6 +108,10 @@
   const nearestListEl = document.getElementById('nearest-list');
   const toastEl = document.getElementById('toast');
   const infoDialog = document.getElementById('info-dialog');
+  const authorDialog = document.getElementById('author-dialog');
+  const printDialog = document.getElementById('print-dialog');
+  const printSheetEl = document.getElementById('print-sheet');
+  const editorDialog = document.getElementById('editor-dialog');
   const csvFileInput = document.getElementById('csv-file-input');
   const csvStatusEl = document.getElementById('csv-status');
   const btnResetDemo = document.getElementById('btn-reset-demo');
@@ -81,15 +131,40 @@
 
   const clusterGroup = L.markerClusterGroup({
     chunkedLoading: true,
-    maxClusterRadius: 44,
+    maxClusterRadius: 46,
     disableClusteringAtZoom: 17,
     spiderfyOnMaxZoom: true,
     showCoverageOnHover: false,
+    iconCreateFunction: (cluster) => {
+      const count = cluster.getChildCount();
+      let sizeClass = 'zppp-cluster-sm';
+      let dim = 34;
+      if (count >= 100) {
+        sizeClass = 'zppp-cluster-lg';
+        dim = 44;
+      } else if (count >= 20) {
+        sizeClass = 'zppp-cluster-md';
+        dim = 38;
+      }
+      return L.divIcon({
+        html: `<span>${count}</span>`,
+        className: `zppp-cluster ${sizeClass}`,
+        iconSize: [dim, dim],
+      });
+    },
   });
   map.addLayer(clusterGroup);
 
   const originLayer = L.layerGroup().addTo(map);
   const routeLayer = L.layerGroup().addTo(map);
+
+  // Offline status indicator
+  function syncOnlineBanner() {
+    offlineBannerEl.hidden = navigator.onLine !== false;
+  }
+  window.addEventListener('online', syncOnlineBanner);
+  window.addEventListener('offline', syncOnlineBanner);
+  syncOnlineBanner();
 
   // Helpers
   function normalizeText(str) {
@@ -170,6 +245,22 @@
     }, 3200);
   }
 
+  function buildShareUrl(originOverride = currentOrigin, shelterIdOverride = selectedShelterId) {
+    const base = window.location.protocol.startsWith('http')
+      ? window.location.href.split('?')[0]
+      : PUBLIC_BASE_URL;
+    const url = new URL(base);
+    if (originOverride) {
+      url.searchParams.set('lat', originOverride.lat.toFixed(6));
+      url.searchParams.set('lon', originOverride.lon.toFixed(6));
+      if (originOverride.label) url.searchParams.set('label', originOverride.label);
+    }
+    if (shelterIdOverride) {
+      url.searchParams.set('shelter', shelterIdOverride);
+    }
+    return url.toString();
+  }
+
   function syncUrlState() {
     try {
       const url = new URL(window.location.href);
@@ -214,6 +305,219 @@
   function getFilteredShelters() {
     return activeShelters.filter((s) => matchesFilter(s, activeFilter));
   }
+
+  function updateFilterChipCounts() {
+    const keys = ['all', 'shelter', 'pru', 'group2_parking', 'group2_basement', 'group3_parking', 'group3_basement'];
+    for (const k of keys) {
+      const el = document.querySelector(`.chip-count[data-count-for="${k}"]`);
+      if (el) {
+        el.textContent = String(activeShelters.filter((s) => matchesFilter(s, k)).length);
+      }
+    }
+  }
+
+  // "Мой дом" (localStorage persistence)
+  function loadSavedHome() {
+    try {
+      const raw = localStorage.getItem(HOME_STORAGE_KEY);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (parsed && Number.isFinite(parsed.lat) && Number.isFinite(parsed.lon)) {
+        return parsed;
+      }
+    } catch (_) {
+      // Ignore storage errors
+    }
+    return null;
+  }
+
+  function updateHomeButtonsUI() {
+    const home = loadSavedHome();
+    if (home) {
+      btnMyHome.classList.add('is-saved');
+      btnMyHome.textContent = 'Мой дом ★';
+      btnMyHome.title = `Открыть сохранённый адрес: ${home.label}`;
+    } else {
+      btnMyHome.classList.remove('is-saved');
+      btnMyHome.textContent = 'Мой дом';
+      btnMyHome.title = 'Сначала найдите дом, чтобы запомнить его';
+    }
+
+    if (currentOrigin) {
+      const isSameHome =
+        home &&
+        Math.abs(home.lat - currentOrigin.lat) < 0.0001 &&
+        Math.abs(home.lon - currentOrigin.lon) < 0.0001;
+      btnSaveHome.textContent = isSameHome ? 'Удалить из «Мой дом»' : 'Запомнить «Мой дом»';
+    }
+  }
+
+  btnMyHome.addEventListener('click', () => {
+    const home = loadSavedHome();
+    if (!home) {
+      showToast('Сначала выберите ваш дом на карте или через поиск, затем нажмите «Запомнить „Мой дом“».');
+      addressInput.focus();
+      return;
+    }
+    addressInput.value = home.label;
+    setOrigin(home.lat, home.lon, home.label);
+  });
+
+  btnSaveHome.addEventListener('click', () => {
+    if (!currentOrigin) return;
+    const existing = loadSavedHome();
+    const isSame =
+      existing &&
+      Math.abs(existing.lat - currentOrigin.lat) < 0.0001 &&
+      Math.abs(existing.lon - currentOrigin.lon) < 0.0001;
+    try {
+      if (isSame) {
+        localStorage.removeItem(HOME_STORAGE_KEY);
+        showToast('Адрес удалён из «Мой дом».');
+      } else {
+        localStorage.setItem(
+          HOME_STORAGE_KEY,
+          JSON.stringify({
+            lat: currentOrigin.lat,
+            lon: currentOrigin.lon,
+            label: currentOrigin.label,
+          })
+        );
+        showToast('Адрес сохранён в «Мой дом»!');
+      }
+    } catch (_) {
+      showToast('Не удалось сохранить в локальное хранилище браузера.');
+    }
+    updateHomeButtonsUI();
+  });
+
+  // Printable QR Notice Modal
+  function createQrSvgElement(urlText) {
+    if (typeof window.qrcode !== 'function') {
+      const p = document.createElement('p');
+      p.textContent = urlText;
+      return p;
+    }
+    const qr = window.qrcode(0, 'M');
+    qr.addData(urlText);
+    qr.make();
+    const count = qr.getModuleCount();
+    const svgNS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(svgNS, 'svg');
+    svg.setAttribute('viewBox', `0 0 ${count} ${count}`);
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', 'QR-код ссылки на карту укрытия');
+
+    const bg = document.createElementNS(svgNS, 'rect');
+    bg.setAttribute('width', String(count));
+    bg.setAttribute('height', String(count));
+    bg.setAttribute('fill', '#ffffff');
+    svg.appendChild(bg);
+
+    for (let r = 0; r < count; r += 1) {
+      for (let c = 0; c < count; c += 1) {
+        if (qr.isDark(r, c)) {
+          const rect = document.createElementNS(svgNS, 'rect');
+          rect.setAttribute('x', String(c));
+          rect.setAttribute('y', String(r));
+          rect.setAttribute('width', '1');
+          rect.setAttribute('height', '1');
+          rect.setAttribute('fill', '#0f172a');
+          svg.appendChild(rect);
+        }
+      }
+    }
+    return svg;
+  }
+
+  function addPrintLine(container, label, value) {
+    if (!value && value !== 0) return;
+    const p = document.createElement('p');
+    const strong = document.createElement('strong');
+    strong.textContent = `${label}: `;
+    p.appendChild(strong);
+    p.appendChild(document.createTextNode(String(value)));
+    container.appendChild(p);
+  }
+
+  function openPrintModal(shelter) {
+    const targetShelter =
+      shelter ||
+      activeShelters.find((s) => s.id === selectedShelterId) ||
+      (currentNearest[0] ? currentNearest[0].shelter : null);
+
+    if (!targetShelter) {
+      showToast('Выберите укрытие или адрес, чтобы сформировать памятку.');
+      return;
+    }
+
+    const shareLink = buildShareUrl(currentOrigin, targetShelter.id);
+    printSheetEl.textContent = '';
+
+    const head = document.createElement('div');
+    head.className = 'print-head';
+    const kicker = document.createElement('p');
+    kicker.className = 'print-kicker';
+    kicker.textContent = 'Памятка жителям Красносельского района Санкт-Петербурга';
+    head.appendChild(kicker);
+
+    const title = document.createElement('h2');
+    title.className = 'print-title';
+    title.textContent = currentOrigin
+      ? `Укрытие для адреса: ${currentOrigin.label}`
+      : `Укрытие: ${targetShelter.address}`;
+    head.appendChild(title);
+    printSheetEl.appendChild(head);
+
+    const body = document.createElement('div');
+    body.className = 'print-body';
+
+    const info = document.createElement('div');
+    info.className = 'print-info';
+    addPrintLine(info, 'Адрес укрытия', targetShelter.address);
+    addPrintLine(info, 'Тип / группа', targetShelter.typeLabel);
+    if (targetShelter.planNumber) addPrintLine(info, '№ по плану', targetShelter.planNumber);
+    if (targetShelter.inventoryNumber) addPrintLine(info, 'Инвентарный № ЗС ГО', targetShelter.inventoryNumber);
+    if (targetShelter.entrances) addPrintLine(info, 'Парадные / входы', targetShelter.entrances);
+    if (targetShelter.capacity) addPrintLine(info, 'Вместимость', `${targetShelter.capacity} чел.`);
+    if (Array.isArray(targetShelter.includedStructures) && targetShelter.includedStructures.length > 0) {
+      addPrintLine(
+        info,
+        'Встроенные сооружения',
+        targetShelter.includedStructures
+          .map((i) => `${i.type}${i.inventoryNumber ? ` № ${i.inventoryNumber}` : ''}${i.entrances ? ` (входы: ${i.entrances})` : ''}`)
+          .join('; ')
+      );
+    }
+    if (currentOrigin) {
+      const straight = haversineMeters(currentOrigin.lat, currentOrigin.lon, targetShelter.lat, targetShelter.lon);
+      const dist = currentRouteResult ? currentRouteResult.distance : straight;
+      addPrintLine(info, 'Расстояние пешком', `${formatDistance(dist)} (${formatWalkMinutes(dist)})`);
+    }
+    if (targetShelter.note) addPrintLine(info, 'Примечание', targetShelter.note);
+    body.appendChild(info);
+
+    const qrBox = document.createElement('div');
+    qrBox.className = 'print-qr-box';
+    qrBox.appendChild(createQrSvgElement(shareLink));
+    const cap = document.createElement('p');
+    cap.className = 'print-qr-caption';
+    cap.textContent = 'Наведите камеру, чтобы открыть маршрут';
+    qrBox.appendChild(cap);
+    body.appendChild(qrBox);
+
+    printSheetEl.appendChild(body);
+
+    const foot = document.createElement('p');
+    foot.className = 'print-foot';
+    foot.textContent = `Карта: ${shareLink}`;
+    printSheetEl.appendChild(foot);
+
+    printDialog.showModal();
+  }
+
+  btnPrintOrigin.addEventListener('click', () => openPrintModal(null));
+  btnPrintExec.addEventListener('click', () => window.print());
 
   // Selected shelter rich detail card (sidebar)
   function addDetailRow(gridEl, label, value) {
@@ -292,7 +596,6 @@
     }
     selectedShelterCardEl.appendChild(badges);
 
-    // Structured parameters table (NO managing company)
     const grid = document.createElement('div');
     grid.className = 'detail-grid';
     addDetailRow(grid, 'Тип / группа:', shelter.group ? `${shelter.group}${shelter.objectKind && shelter.objectKind !== shelter.group ? ` (${shelter.objectKind})` : ''}` : shelter.objectKind || meta.label);
@@ -304,7 +607,6 @@
       selectedShelterCardEl.appendChild(grid);
     }
 
-    // Embedded ПРУ / Убежище ("в том числе")
     if (Array.isArray(shelter.includedStructures) && shelter.includedStructures.length > 0) {
       const incBox = document.createElement('div');
       incBox.className = 'included-box';
@@ -330,7 +632,6 @@
       selectedShelterCardEl.appendChild(incBox);
     }
 
-    // Assigned houses ("Укрывается в ЗС ГО, ЗППП")
     if (Array.isArray(shelter.assignedHouses) && shelter.assignedHouses.length > 0) {
       const details = document.createElement('details');
       details.className = 'assigned-details';
@@ -363,7 +664,7 @@
       const btnRoute = document.createElement('button');
       btnRoute.type = 'button';
       btnRoute.className = 'btn-route-local';
-      btnRoute.textContent = 'Построить маршрут сюда';
+      btnRoute.textContent = 'Построить маршрут';
       btnRoute.addEventListener('click', () => {
         drawPedestrianRoute(currentOrigin, shelter, true);
       });
@@ -375,7 +676,7 @@
     yandexLink.href = buildYandexUrl(shelter, currentOrigin);
     yandexLink.target = '_blank';
     yandexLink.rel = 'noopener noreferrer';
-    yandexLink.textContent = currentOrigin ? 'Маршрут в Яндекс.Картах' : 'Открыть в Яндекс.Картах';
+    yandexLink.textContent = currentOrigin ? 'Яндекс.Карты' : 'На Яндекс.Картах';
     actions.appendChild(yandexLink);
 
     const gisLink = document.createElement('a');
@@ -386,19 +687,34 @@
     gisLink.textContent = '2ГИС';
     actions.appendChild(gisLink);
 
+    const btnPrint = document.createElement('button');
+    btnPrint.type = 'button';
+    btnPrint.className = 'btn-route-local';
+    btnPrint.textContent = 'Памятка / QR';
+    btnPrint.addEventListener('click', () => openPrintModal(shelter));
+    actions.appendChild(btnPrint);
+
+    if (isEditorMode && window.ZPPP_EDITOR_API) {
+      const btnEdit = document.createElement('button');
+      btnEdit.type = 'button';
+      btnEdit.className = 'btn-route-local';
+      btnEdit.textContent = 'Редактировать';
+      btnEdit.addEventListener('click', () => window.ZPPP_EDITOR_API.openEditModal(shelter.id));
+      actions.appendChild(btnEdit);
+    }
+
     selectedShelterCardEl.appendChild(actions);
   }
 
-  // Marker rendering (safe DOM nodes, no innerHTML with untrusted data)
+  // Custom SVG Marker rendering (safe DOM nodes)
   function createShelterIcon(type, isSelected) {
     const meta = getTypeMeta(type);
-    const size = isSelected ? 24 : 16;
-    const el = document.createElement('div');
-    el.className = isSelected ? 'zppp-pin is-selected' : 'zppp-pin';
-    el.style.backgroundColor = meta.color;
+    const size = isSelected ? 34 : 26;
+    const glyphSvg = GLYPH_SVG[meta.glyph] || GLYPH_SVG.basement;
+    const html = `<div class="${isSelected ? 'zppp-svg-pin is-selected' : 'zppp-svg-pin'}" style="background-color:${meta.color}">${glyphSvg}</div>`;
     return L.divIcon({
       className: '',
-      html: el.outerHTML,
+      html,
       iconSize: [size, size],
       iconAnchor: [size / 2, size / 2],
       popupAnchor: [0, -size / 2],
@@ -477,6 +793,15 @@
     gisLink.textContent = '2ГИС';
     linksDiv.appendChild(gisLink);
 
+    if (isEditorMode && window.ZPPP_EDITOR_API) {
+      const editBtn = document.createElement('button');
+      editBtn.type = 'button';
+      editBtn.className = 'btn-route-local';
+      editBtn.textContent = 'Редактировать';
+      editBtn.addEventListener('click', () => window.ZPPP_EDITOR_API.openEditModal(shelter.id));
+      linksDiv.appendChild(editBtn);
+    }
+
     wrap.appendChild(linksDiv);
     return wrap;
   }
@@ -493,6 +818,7 @@
       const marker = L.marker([shelter.lat, shelter.lon], {
         icon: createShelterIcon(shelter.type, isSelected),
         title: shelter.address,
+        draggable: isEditorMode,
       });
 
       marker.bindPopup(() => createPopupNode(shelter), { maxWidth: 320 });
@@ -510,11 +836,21 @@
         }
       });
 
+      if (isEditorMode) {
+        marker.on('dragend', () => {
+          if (window.ZPPP_EDITOR_API) {
+            const pos = marker.getLatLng();
+            window.ZPPP_EDITOR_API.onMarkerDragged(shelter.id, pos.lat, pos.lng);
+          }
+        });
+      }
+
       markerById.set(shelter.id, marker);
       markers.push(marker);
     }
 
     clusterGroup.addLayers(markers);
+    updateFilterChipCounts();
 
     const totalCount = activeShelters.length;
     const shownCount = filtered.length;
@@ -586,6 +922,7 @@
     emptyStateEl.hidden = true;
     originCardEl.hidden = false;
     originLabelEl.textContent = label || `${lat.toFixed(5)}, ${lon.toFixed(5)}`;
+    updateHomeButtonsUI();
 
     if (warning) {
       originWarningEl.textContent = warning;
@@ -608,6 +945,7 @@
     if (candidates.length === 0) {
       currentNearest = [];
       selectedShelterId = null;
+      currentRouteResult = null;
       routeLayer.clearLayers();
       renderSelectedShelterDetail(null);
       routeSummaryEl.hidden = false;
@@ -850,10 +1188,11 @@
         ],
         distance: straight * 1.25,
         isFallback: true,
-        sourceLabel: 'ориентировочно по прямой (сервер маршрутов временно недоступен — откройте Яндекс.Карты)',
+        sourceLabel: 'ориентировочно по прямой (офлайн / сервер маршрутов недоступен)',
       };
     }
 
+    currentRouteResult = result;
     sourceLabel = result.sourceLabel;
 
     L.polyline(result.coords, {
@@ -1133,10 +1472,24 @@
     submitAddressForm();
   });
 
-  // Map click -> set origin
+  // Map click -> editor add mode OR set origin
   map.on('click', (e) => {
     const { lat, lng } = e.latlng;
+    if (isEditorMode && window.ZPPP_EDITOR_API && window.ZPPP_EDITOR_API.handleMapClick(lat, lng)) {
+      return;
+    }
     setOrigin(lat, lng, `Точка на карте (${lat.toFixed(5)}, ${lng.toFixed(5)})`);
+  });
+
+  // Neighborhood quick jump pills
+  zonePills.forEach((pill) => {
+    pill.addEventListener('click', () => {
+      const zKey = pill.dataset.zone || 'all';
+      const z = ZONES[zKey];
+      if (!z) return;
+      zonePills.forEach((p) => p.classList.toggle('is-active', p === pill));
+      map.flyTo(z.center, z.zoom, { duration: 0.7 });
+    });
   });
 
   // Geolocation
@@ -1227,23 +1580,27 @@
     sidebarEl.classList.toggle('is-collapsed', collapsed);
     btnToggleSheet.setAttribute('aria-expanded', String(!collapsed));
     sheetToggleLabel.textContent = collapsed
-      ? 'Показать панель информации'
-      : 'Свернуть панель информации';
+      ? 'Развернуть панель'
+      : 'Свернуть список';
     setTimeout(() => map.invalidateSize(), 60);
   }
 
   btnToggleSheet.addEventListener('click', () => toggleMobileSheet());
 
   // Dialog setup (Invoker fallback + Safari closedby="any" fallback + returnValue reset)
+  const allDialogs = [infoDialog, authorDialog, printDialog, editorDialog];
   if (!('commandForElement' in HTMLButtonElement.prototype)) {
     [btnInfo, btnInfoText].forEach((btn) => {
       btn.addEventListener('click', () => infoDialog.showModal());
     });
+    btnAuthor.addEventListener('click', () => authorDialog.showModal());
   }
   btnOpenCsvInline.addEventListener('click', () => infoDialog.showModal());
 
-  infoDialog.addEventListener('close', () => {
-    infoDialog.returnValue = '';
+  allDialogs.forEach((dlg) => {
+    dlg.addEventListener('close', () => {
+      dlg.returnValue = '';
+    });
   });
 
   if (!('closedBy' in HTMLDialogElement.prototype)) {
@@ -1251,15 +1608,17 @@
       const r = dialog.getBoundingClientRect();
       return e.clientX < r.left || e.clientX > r.right || e.clientY < r.top || e.clientY > r.bottom;
     };
-    let pressedOutside = false;
-    infoDialog.addEventListener('pointerdown', (e) => {
-      pressedOutside = outside(e, infoDialog);
-    });
-    infoDialog.addEventListener('pointerup', (e) => {
-      if (pressedOutside && outside(e, infoDialog)) {
-        infoDialog.close();
-      }
-    });
+    for (const dlg of allDialogs) {
+      let pressedOutside = false;
+      dlg.addEventListener('pointerdown', (e) => {
+        pressedOutside = outside(e, dlg);
+      });
+      dlg.addEventListener('pointerup', (e) => {
+        if (pressedOutside && outside(e, dlg)) {
+          dlg.close();
+        }
+      });
+    }
   }
 
   // Browser CSV preview loader
@@ -1352,8 +1711,7 @@
       const colId = findCol(['id', 'номер', 'код', '№']);
 
       if (colAddr === -1 || colLat === -1 || colLon === -1) {
-        csvStatusEl.textContent =
-          'Нужны колонки адреса и координат (например: адрес;широта;долгота).';
+        csvStatusEl.textContent = 'Нужны колонки адреса и координат (например: адрес;широта;долгота).';
         return;
       }
 
@@ -1435,7 +1793,18 @@
     return Array.isArray(fallbackGlobal) ? fallbackGlobal : [];
   }
 
+  function registerOfflineServiceWorker() {
+    if ('serviceWorker' in navigator && window.location.protocol.startsWith('http')) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {
+        // Ignore registration error on unsupported environments
+      });
+    }
+  }
+
   async function init() {
+    registerOfflineServiceWorker();
+    updateHomeButtonsUI();
+
     const [shelters, addresses] = await Promise.all([
       loadJsonWithFallback('data/shelters.json', window.SHELTERS_DATA),
       loadJsonWithFallback('data/addresses.json', window.ADDRESSES_DATA),
@@ -1446,6 +1815,37 @@
     localAddresses = addresses;
 
     renderShelterMarkers();
+
+    if (isEditorMode) {
+      window.ZPPP_MAP_BRIDGE = {
+        TYPE_META,
+        editorBarEl,
+        editorDialog,
+        getShelters: () => activeShelters,
+        setShelters: (next) => {
+          activeShelters = next;
+          routeCache.clear();
+          renderShelterMarkers();
+          if (selectedShelterId) {
+            const found = activeShelters.find((s) => s.id === selectedShelterId);
+            renderSelectedShelterDetail(found || null);
+          }
+          if (currentOrigin) recomputeNearest(selectedShelterId);
+        },
+        selectShelter: (id) => {
+          const found = activeShelters.find((s) => s.id === id);
+          if (found) {
+            selectedShelterId = id;
+            updateMarkerSelectionVisuals();
+            renderSelectedShelterDetail(found);
+          }
+        },
+        showToast,
+      };
+      const script = document.createElement('script');
+      script.src = 'editor.js';
+      document.body.appendChild(script);
+    }
 
     // Restore state from URL parameters if present
     const params = new URLSearchParams(window.location.search);

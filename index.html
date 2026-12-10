@@ -4,7 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="theme-color" content="#0f172a" />
   <title>Карта ЗППП и ЗС ГО — Красносельский район Санкт-Петербурга</title>
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/icon-192.png" />
   <link rel="stylesheet" href="vendor/leaflet/leaflet.css" />
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.css" />
   <link rel="stylesheet" href="vendor/markercluster/MarkerCluster.Default.css" />
@@ -14,10 +18,14 @@
   <div class="app-shell">
     <aside id="sidebar" class="sidebar" aria-label="Поиск укрытия и ближайшие ЗППП">
       <header class="sidebar-header">
-        <div class="header-top">
-          <div>
-            <p class="eyebrow">Санкт-Петербург • OpenStreetMap</p>
-            <h1 class="app-title">Карта укрытий: Красносельский район</h1>
+        <div class="brand-bar">
+          <div class="brand-left">
+            <!-- Слот для логотипов организации: добавьте <img> внутрь #org-logo-slot и уберите hidden -->
+            <div id="org-logo-slot" class="org-logo-slot" hidden></div>
+            <div class="brand-titles">
+              <p class="eyebrow">Санкт-Петербург • OpenStreetMap</p>
+              <h1 class="app-title">Карта укрытий: Красносельский район</h1>
+            </div>
           </div>
           <button
             type="button"
@@ -32,68 +40,103 @@
           </button>
         </div>
 
-        <div id="demo-banner" class="demo-banner" hidden>
-          <strong>Демо-режим:</strong> показаны тестовые точки района. Загрузите свой реестр через
-          <button type="button" class="link-inline-btn" id="btn-open-csv-inline">кнопку «О карте / CSV»</button>
-          или скрипт подготовки данных.
-        </div>
+        <div class="controls-body">
+          <div id="offline-banner" class="offline-banner" hidden>
+            <strong>Офлайн-режим:</strong> поиск адресов и список укрытий работают без интернета.
+          </div>
 
-        <form id="address-form" class="search-form" novalidate>
-          <label for="address-input" class="search-label">
-            Введите ваш адрес (улица, дом) или нажмите на укрытие / карту
-          </label>
-          <div class="search-row">
-            <div class="search-input-wrap">
-              <input
-                id="address-input"
-                type="search"
-                autocomplete="off"
-                placeholder="Например: пр. Ветеранов, д. 142"
-                aria-autocomplete="list"
-                aria-controls="suggestions"
-                aria-expanded="false"
-              />
-              <ul id="suggestions" class="suggestions-list" role="listbox" aria-label="Подсказки адресов" hidden></ul>
+          <div id="editor-bar" class="editor-bar" hidden></div>
+
+          <div id="demo-banner" class="demo-banner" hidden>
+            <strong>Демо-режим:</strong> показаны тестовые точки. Загрузите свой реестр через
+            <button type="button" class="link-inline-btn" id="btn-open-csv-inline">кнопку «О карте / CSV»</button>.
+          </div>
+
+          <form id="address-form" class="search-form" novalidate>
+            <label for="address-input" class="search-label">
+              Введите ваш адрес (улица, дом) или нажмите на укрытие / карту
+            </label>
+            <div class="search-row">
+              <div class="search-input-wrap">
+                <input
+                  id="address-input"
+                  type="search"
+                  autocomplete="off"
+                  placeholder="Например: пр. Ветеранов, д. 140"
+                  aria-autocomplete="list"
+                  aria-controls="suggestions"
+                  aria-expanded="false"
+                />
+                <ul id="suggestions" class="suggestions-list" role="listbox" aria-label="Подсказки адресов" hidden></ul>
+              </div>
+              <button type="submit" class="btn-primary">Найти</button>
             </div>
-            <button type="submit" class="btn-primary">Найти</button>
-          </div>
-        </form>
+          </form>
 
-        <div class="quick-actions">
-          <button type="button" id="btn-geolocate" class="btn-secondary">
-            Моё местоположение
-          </button>
-          <button type="button" id="btn-share" class="btn-secondary">
-            Поделиться ссылкой
-          </button>
-          <button
-            type="button"
-            id="btn-info-text"
-            class="btn-secondary"
-            command="show-modal"
-            commandfor="info-dialog"
-          >
-            О карте / CSV
-          </button>
-        </div>
-
-        <div class="filters-bar">
-          <div class="filter-chips" role="group" aria-label="Фильтр по типу и группе укрытия">
-            <button type="button" class="chip is-active" data-type="all">Все</button>
-            <button type="button" class="chip" data-type="shelter"><i class="chip-dot dot-shelter"></i> Убежища</button>
-            <button type="button" class="chip" data-type="pru"><i class="chip-dot dot-pru"></i> ПРУ</button>
-            <button type="button" class="chip" data-type="group2_parking"><i class="chip-dot dot-g2p"></i> 2 гр. Паркинг</button>
-            <button type="button" class="chip" data-type="group2_basement"><i class="chip-dot dot-g2b"></i> 2 гр. Подвал</button>
-            <button type="button" class="chip" data-type="group3_parking"><i class="chip-dot dot-g3p"></i> 3 гр. Паркинг</button>
-            <button type="button" class="chip" data-type="group3_basement"><i class="chip-dot dot-g3b"></i> 3 гр. Подвал</button>
+          <div class="quick-actions">
+            <button type="button" id="btn-geolocate" class="btn-secondary">
+              Моё местоположение
+            </button>
+            <button type="button" id="btn-my-home" class="btn-secondary" title="Сохранить или открыть свой домашний адрес">
+              Мой дом
+            </button>
+            <button type="button" id="btn-share" class="btn-secondary">
+              Поделиться
+            </button>
+            <button
+              type="button"
+              id="btn-info-text"
+              class="btn-secondary"
+              command="show-modal"
+              commandfor="info-dialog"
+            >
+              О карте / CSV
+            </button>
           </div>
-          <p id="points-counter" class="points-counter">Загрузка точек...</p>
+
+          <div class="zones-bar" role="group" aria-label="Быстрый переход по частям района">
+            <button type="button" class="zone-pill is-active" data-zone="all">Весь район</button>
+            <button type="button" class="zone-pill" data-zone="southwest">Юго-Запад</button>
+            <button type="button" class="zone-pill" data-zone="pearl">Балт. жемчужина</button>
+            <button type="button" class="zone-pill" data-zone="sosnovaya">Сосновая Поляна</button>
+            <button type="button" class="zone-pill" data-zone="gorelovo">Горелово</button>
+            <button type="button" class="zone-pill" data-zone="krasnoe">Красное Село</button>
+            <button type="button" class="zone-pill" data-zone="khvoyny">Хвойный</button>
+          </div>
+
+          <div class="filters-bar">
+            <div class="filter-chips" role="group" aria-label="Фильтр по типу и группе укрытия">
+              <button type="button" class="chip is-active" data-type="all">
+                <span>Все</span><span class="chip-count" data-count-for="all">0</span>
+              </button>
+              <button type="button" class="chip" data-type="shelter">
+                <i class="chip-dot dot-shelter"></i><span>Убежища</span><span class="chip-count" data-count-for="shelter">0</span>
+              </button>
+              <button type="button" class="chip" data-type="pru">
+                <i class="chip-dot dot-pru"></i><span>ПРУ</span><span class="chip-count" data-count-for="pru">0</span>
+              </button>
+              <button type="button" class="chip" data-type="group2_parking">
+                <i class="chip-dot dot-g2p"></i><span>2 гр. Паркинг</span><span class="chip-count" data-count-for="group2_parking">0</span>
+              </button>
+              <button type="button" class="chip" data-type="group2_basement">
+                <i class="chip-dot dot-g2b"></i><span>2 гр. Подвал</span><span class="chip-count" data-count-for="group2_basement">0</span>
+              </button>
+              <button type="button" class="chip" data-type="group3_parking">
+                <i class="chip-dot dot-g3p"></i><span>3 гр. Паркинг</span><span class="chip-count" data-count-for="group3_parking">0</span>
+              </button>
+              <button type="button" class="chip" data-type="group3_basement">
+                <i class="chip-dot dot-g3b"></i><span>3 гр. Подвал</span><span class="chip-count" data-count-for="group3_basement">0</span>
+              </button>
+            </div>
+            <p id="points-counter" class="points-counter">Загрузка точек...</p>
+          </div>
         </div>
       </header>
 
       <div class="mobile-sheet-bar">
         <button type="button" id="btn-toggle-sheet" class="sheet-toggle-btn" aria-expanded="true">
-          <span id="sheet-toggle-label">Свернуть панель информации</span>
+          <span class="sheet-handle" aria-hidden="true"></span>
+          <span id="sheet-toggle-label">Свернуть список</span>
         </button>
       </div>
 
@@ -101,8 +144,7 @@
         <div id="empty-state" class="empty-state">
           <p class="empty-title">Нажмите на укрытие или введите адрес</p>
           <p class="empty-text">
-            Кликните на любую отметку на карте, чтобы увидеть полные сведения об укрытии (тип, группу,
-            инвентарный номер, входы, вместимость и закреплённые дома), либо введите свой адрес для поиска ближайших укрытий и маршрута.
+            Кликните на любую иконку укрытия, чтобы увидеть его тип, группу, инвентарный номер, входы, вместимость и закреплённые дома — или введите ваш адрес для поиска <strong>5 ближайших</strong> и пешеходного маршрута.
           </p>
         </div>
 
@@ -112,6 +154,10 @@
           <div class="origin-meta">
             <span class="origin-badge">Откуда</span>
             <strong id="origin-label" class="origin-label"></strong>
+          </div>
+          <div class="origin-actions">
+            <button type="button" id="btn-save-home" class="btn-mini">Запомнить «Мой дом»</button>
+            <button type="button" id="btn-print-origin" class="btn-mini">Памятка / QR</button>
           </div>
           <p id="origin-warning" class="origin-warning" hidden></p>
           <div id="route-summary" class="route-summary" hidden></div>
@@ -123,6 +169,7 @@
 
     <main class="map-wrap">
       <div id="map" class="map-canvas" role="region" aria-label="Интерактивная карта укрытий Красносельского района"></div>
+
       <div class="map-legend" aria-label="Обозначения типов и групп">
         <span class="legend-item"><i class="dot dot-shelter"></i> Убежище</span>
         <span class="legend-item"><i class="dot dot-pru"></i> ПРУ</span>
@@ -131,11 +178,24 @@
         <span class="legend-item"><i class="dot dot-g3p"></i> 3 гр. Паркинг</span>
         <span class="legend-item"><i class="dot dot-g3b"></i> 3 гр. Подвал</span>
       </div>
+
+      <div class="author-credit">
+        <span>Разработка:</span>
+        <button
+          type="button"
+          id="btn-author"
+          class="author-link"
+          command="show-modal"
+          commandfor="author-dialog"
+          title="Информация об авторе проекта"
+        ><strong>Александр Малышев</strong></button>
+      </div>
     </main>
   </div>
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
+  <!-- Справка и загрузка CSV -->
   <dialog id="info-dialog" closedby="any" aria-labelledby="info-dialog-title">
     <div class="dialog-inner">
       <div class="dialog-header">
@@ -147,20 +207,25 @@
 
       <div class="dialog-body">
         <section class="dialog-block">
-          <h2>Как устроена карта</h2>
+          <h2>Как пользоваться картой</h2>
           <ul>
-            <li>Цвета меток соответствуют <strong>типу ЗС ГО и группе ЗППП</strong>: Убежища, ПРУ, 2-я и 3-я группы (паркинги и подвалы).</li>
-            <li>При нажатии на любую метку открывается полная карточка укрытия: номер по плану, тип и группа, инвентарный номер, номера парадных/входов, встроенные сооружения «в том числе», численность укрываемых, примечание и список закреплённых домов.</li>
-            <li>При вводе адреса или клике по карте автоматически выделяется закреплённое по плану укрытие (если ваш дом есть в плане) и 5 ближайших вариантов с пешеходным маршрутом и переходом в <strong>Яндекс.Карты</strong> / <strong>2ГИС</strong>.</li>
+            <li>Иконки на карте разделены по <strong>типу ЗС ГО и группе ЗППП</strong>: Убежища (щит), ПРУ (щит со знаком защиты), Паркинги («P»), Подвалы МКД (дом с укрытием).</li>
+            <li>Клик по укрытию открывает полную карточку: номер по плану, инвентарный номер, входы, встроенные сооружения, вместимость и закреплённые дома.</li>
+            <li>Кнопка <strong>«Мой дом»</strong> запоминает ваш адрес в браузере, а <strong>«Памятка / QR»</strong> формирует лист для печати на подъезд.</li>
+            <li>Приложение работает <strong>офлайн</strong> как PWA: список укрытий и поиск адресов сохраняются в кэше телефона.</li>
           </ul>
         </section>
 
         <section class="dialog-block">
-          <h2>Быстрая проверка своего CSV-файла в браузере</h2>
+          <h2>Для сотрудников: редактирование базы</h2>
           <p class="muted-note">
-            Вы можете подгрузить свой файл <code>.csv</code> (с колонками <code>адрес;широта;долгота</code>),
-            чтобы проверить точки на карте локально в браузере.
+            Поддерживаются два способа обновления карты: через <strong>Google Таблицу</strong> (автосборка в GitHub Actions)
+            и через встроенный визуальный <a href="?editor=1" class="inline-link">режим редактора на карте (<code>?editor=1</code>)</a>.
           </p>
+        </section>
+
+        <section class="dialog-block">
+          <h2>Быстрая проверка своего CSV-файла в браузере</h2>
           <div class="csv-controls">
             <label for="csv-file-input" class="file-label">
               <span>Выбрать CSV-файл</span>
@@ -170,26 +235,93 @@
           </div>
           <p id="csv-status" class="csv-status" role="status"></p>
         </section>
-
-        <section class="dialog-block">
-          <h2>Поделиться ссылкой</h2>
-          <p class="muted-note">
-            Кнопка <strong>«Поделиться ссылкой»</strong> копирует адрес вида
-            <code>?lat=...&amp;lon=...&amp;shelter=...</code> — при открытии ссылки сразу откроется нужная точка и укрытие.
-          </p>
-        </section>
       </div>
 
       <div class="dialog-footer">
         <form method="dialog">
-          <button type="submit" value="close" class="btn-primary">Понятно, закрыть</button>
+          <button type="submit" value="close" class="btn-primary">Закрыть</button>
         </form>
       </div>
     </div>
   </dialog>
 
+  <!-- Карточка автора (Александр Малышев) -->
+  <dialog id="author-dialog" closedby="any" aria-labelledby="author-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="author-dialog-title">Об авторе проекта</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+
+      <div class="dialog-body">
+        <!-- Редактируемый блок об авторе: можете дополнить должность, отдел и контакты -->
+        <div class="author-profile">
+          <div class="author-avatar" aria-hidden="true">АМ</div>
+          <div>
+            <h2 class="author-name">Александр Малышев</h2>
+            <p class="author-role">Автор и разработчик интерактивной карты укрытий (ЗС ГО и ЗППП) Красносельского района Санкт-Петербурга</p>
+          </div>
+        </div>
+        <div class="dialog-block">
+          <p class="muted-note">
+            Проект создан для быстрого информирования жителей Красносельского района о ближайших защитных сооружениях гражданской обороны и заглублённых помещениях подземного пространства с построением пешеходного маршрута на базе открытых картографических данных OpenStreetMap.
+          </p>
+          <ul class="author-facts">
+            <li><strong>Охват базы:</strong> 761 укрытие и 15 680+ адресов района</li>
+            <li><strong>Возможности:</strong> поиск ближайших 5 укрытий, пешие маршруты, переходы в Яндекс.Карты и 2ГИС, печатные QR-памятки и офлайн-режим</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="dialog-footer">
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-primary">Закрыть</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Памятка для печати / QR -->
+  <dialog id="print-dialog" closedby="any" aria-labelledby="print-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header no-print">
+        <h1 id="print-dialog-title">Памятка для подъезда с QR-кодом</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+
+      <div class="dialog-body">
+        <div id="print-sheet" class="print-sheet"></div>
+      </div>
+
+      <div class="dialog-footer no-print">
+        <button type="button" id="btn-print-exec" class="btn-primary">Распечатать / Сохранить PDF</button>
+        <form method="dialog">
+          <button type="submit" value="close" class="btn-secondary">Закрыть</button>
+        </form>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- Редактор объектов (активируется при ?editor=1) -->
+  <dialog id="editor-dialog" closedby="any" aria-labelledby="editor-dialog-title">
+    <div class="dialog-inner">
+      <div class="dialog-header">
+        <h1 id="editor-dialog-title">Редактирование укрытия</h1>
+        <form method="dialog">
+          <button type="submit" value="close" class="dialog-close-btn" aria-label="Закрыть окно">✕</button>
+        </form>
+      </div>
+      <div class="dialog-body" id="editor-dialog-body"></div>
+    </div>
+  </dialog>
+
   <script src="vendor/leaflet/leaflet.js"></script>
   <script src="vendor/markercluster/leaflet.markercluster.js"></script>
+  <script src="vendor/qrcode/qrcode.js"></script>
   <script src="data/shelters.js"></script>
   <script src="data/addresses.js"></script>
   <script src="app.js"></script>

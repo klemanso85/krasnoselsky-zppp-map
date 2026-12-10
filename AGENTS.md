@@ -37,19 +37,22 @@
 
 | Путь | Назначение |
 |---|---|
-| `index.html` | Разметка приложения, форма поиска адреса, панель топ-5 ближайших, нативный `<dialog id="info-dialog">` |
-| `styles.css` | Стили (десктоп-сайтбар 420px + адаптивный мобильный режим), 6 цветов категорий, правила скролла для `dialog:modal` |
-| `app.js` | Логика карты, 6-цветной кластеризации, подробной карточки укрытия, поиска адресов, каскада маршрутизации, URL-состояния и импорта CSV |
-| `vendor/leaflet/` | Локальные файлы `leaflet.js`, `leaflet.css`, `images/*` |
-| `vendor/markercluster/` | Локальные файлы `leaflet.markercluster.js`, `MarkerCluster.css`, `MarkerCluster.Default.css` |
+| `index.html` | Разметка приложения, форма поиска, фильтры со счётчиками, нативные диалоги (`info`, `author`, `print`, `editor`) |
+| `styles.css` | Стили (тёмно-синяя шапка со слотом `#org-logo-slot`, SVG-маркеры, кластеры, мобильная шторка, `@media print` для QR-памятки) |
+| `app.js` | Логика карты, SVG-иконок, «Мой дом», QR-печати, поиска адресов, маршрутизации, офлайн-SW и моста для `?editor=1` |
+| `editor.js` | Визуальный редактор карты (загружается при `?editor=1`), перетаскивание пинов и публикация в GitHub API |
+| `sw.js`, `manifest.webmanifest`, `assets/` | PWA-манифест, Service Worker для офлайн-работы, иконки `favicon.svg` / `icon-192.png` / `icon-512.png` |
+| `vendor/leaflet/`, `vendor/markercluster/`, `vendor/qrcode/` | Локальные библиотеки `Leaflet`, `MarkerCluster`, `qrcode-generator` |
 | `data/shelters.json`, `data/shelters.js` | Актуальная база укрытий Красносельского района из `ПланУкрытия` (6 категорий, закреплённые дома, без УК) |
 | `data/addresses.json`, `data/addresses.js` | Полный локальный справочник зданий Красносельского района для мгновенного автодополнения |
 | `data/shelters_template.csv` | Эталонный шаблон CSV (UTF-8 BOM, разделитель `;`) для российского Excel |
 | `data/manual_coords.csv` | Постоянный справочник ручных координат для новостроек/переименований, отсутствующих в OSM (приоритет №1 при импорте) |
 | `data/veteranov_131.csv` | Исходный CSV с 1 тестовой точкой `пр. Ветеранов, д. 131` |
 | `scripts/import_plan_xlsx.py` | Импортёр Excel-книги `ПланУкрытия` (`.xlsx`) с тайловым Overpass-геокодированием и кэшированным Nominatim fallback |
+| `scripts/sync_google_sheet.py` | Синхронизация с Google Таблицей (используется вручную или в `.github/workflows/sync-google-sheet.yml`) |
 | `scripts/prepare_shelters.py` | Скрипт подготовки и геокодирования простых CSV/XLSX -> `data/shelters.json` + `.js` |
 | `scripts/validate_data.py` | Валидатор целостности данных, 6-категорийных схем, отсутствия полей УК, границ района, синхронности `.json`/`.js` и `vendor/` |
+| `docs/EDITING_GUIDE.md` | Пошаговая инструкция для сотрудников по обновлению адресов через Google Таблицы и `?editor=1` |
 | `.nojekyll` | Отключает Jekyll на GitHub Pages |
 | `.gitignore` | Исключает `scripts/__pycache__/`, `scripts/geocode_cache.json`, `scripts/osm_krasnoselsky_buildings.json`, `geocoding_report.csv`, `*.xlsx` |
 

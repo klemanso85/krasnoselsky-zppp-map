@@ -1,0 +1,30 @@
+{
+  "name": "Карта укрытий — Красносельский район Санкт-Петербурга",
+  "short_name": "Карта ЗППП",
+  "description": "Интерактивная карта укрытий (ЗС ГО и ЗППП) Красносельского района СПб: поиск ближайшего укрытия и пешеходный маршрут.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "theme_color": "#0f172a",
+  "background_color": "#f4f6f9",
+  "lang": "ru",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
