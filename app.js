@@ -68,6 +68,7 @@
     zoom: 12,
     zoomControl: true,
   });
+  map.attributionControl.setPrefix(false);
 
   L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19,
