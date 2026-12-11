@@ -92,7 +92,6 @@
   // DOM references
   const sidebarEl = document.getElementById('sidebar');
   const offlineBannerEl = document.getElementById('offline-banner');
-  const demoBannerEl = document.getElementById('demo-banner');
   const addressForm = document.getElementById('address-form');
   const addressInput = document.getElementById('address-input');
   const suggestionsList = document.getElementById('suggestions');
@@ -104,7 +103,6 @@
   const btnInfo = document.getElementById('btn-info');
   const btnInfoText = document.getElementById('btn-info-text');
   const btnAuthor = document.getElementById('btn-author');
-  const btnOpenCsvInline = document.getElementById('btn-open-csv-inline');
   const btnSaveHome = document.getElementById('btn-save-home');
   const btnPrintOrigin = document.getElementById('btn-print-origin');
   const btnPrintExec = document.getElementById('btn-print-exec');
@@ -133,9 +131,6 @@
   const kitChecklistEl = document.getElementById('kit-checklist');
   const kitProgressEl = document.getElementById('kit-progress');
   const btnKitReset = document.getElementById('btn-kit-reset');
-  const csvFileInput = document.getElementById('csv-file-input');
-  const csvStatusEl = document.getElementById('csv-status');
-  const btnResetDemo = document.getElementById('btn-reset-demo');
 
   // Map setup
   const map = L.map('map', {
@@ -851,9 +846,6 @@
       activeFilter === 'all'
         ? `На карте объектов: ${totalCount}`
         : `Показано: ${shownCount} из ${totalCount}`;
-
-    const hasDemo = activeShelters.some((s) => s.isDemo);
-    demoBannerEl.hidden = !hasDemo;
   }
 
   function updateMarkerSelectionVisuals() {
@@ -1598,7 +1590,6 @@
     btnAuthor.addEventListener('click', () => authorDialog.showModal());
     btnMemo.addEventListener('click', () => memoDialog.showModal());
   }
-  btnOpenCsvInline.addEventListener('click', () => infoDialog.showModal());
 
   allDialogs.forEach((dlg) => {
     dlg.addEventListener('close', () => {
@@ -1623,165 +1614,6 @@
       });
     }
   }
-
-  // Browser CSV preview loader
-  function parseCsvLines(text, delimiter) {
-    const rows = [];
-    let row = [];
-    let field = '';
-    let inQuotes = false;
-
-    for (let i = 0; i < text.length; i += 1) {
-      const ch = text[i];
-      const next = text[i + 1];
-      if (inQuotes) {
-        if (ch === '"' && next === '"') {
-          field += '"';
-          i += 1;
-        } else if (ch === '"') {
-          inQuotes = false;
-        } else {
-          field += ch;
-        }
-      } else if (ch === '"') {
-        inQuotes = true;
-      } else if (ch === delimiter) {
-        row.push(field.trim());
-        field = '';
-      } else if (ch === '\r' && next === '\n') {
-        row.push(field.trim());
-        rows.push(row);
-        row = [];
-        field = '';
-        i += 1;
-      } else if (ch === '\n' || ch === '\r') {
-        row.push(field.trim());
-        rows.push(row);
-        row = [];
-        field = '';
-      } else {
-        field += ch;
-      }
-    }
-    if (field.length > 0 || row.length > 0) {
-      row.push(field.trim());
-      rows.push(row);
-    }
-    return rows.filter((r) => r.some((cell) => cell !== ''));
-  }
-
-  function detectTypeFromCsv(raw) {
-    const v = normalizeText(raw);
-    if (v.includes('убеж') || v === 'shelter') return ['shelter', TYPE_META.shelter.label];
-    if (v.includes('пру') || v === 'pru') return ['pru', TYPE_META.pru.label];
-    if (v.includes('парк') && v.includes('2')) return ['group2_parking', TYPE_META.group2_parking.label];
-    if (v.includes('подвал') && v.includes('2')) return ['group2_basement', TYPE_META.group2_basement.label];
-    if (v.includes('парк')) return ['group3_parking', TYPE_META.group3_parking.label];
-    if (v.includes('подвал') || v.includes('мкд')) return ['group3_basement', TYPE_META.group3_basement.label];
-    return ['group3_basement', raw ? raw.trim() : TYPE_META.group3_basement.label];
-  }
-
-  csvFileInput.addEventListener('change', async (event) => {
-    const file = event.target.files && event.target.files[0];
-    if (!file) return;
-
-    try {
-      const buffer = await file.arrayBuffer();
-      let text = new TextDecoder('utf-8', { fatal: false }).decode(buffer);
-      if (text.includes('\uFFFD')) {
-        text = new TextDecoder('windows-1251').decode(buffer);
-      }
-      text = text.replace(/^\uFEFF/, '');
-
-      const sample = text.slice(0, 1500);
-      const delimiter = (sample.match(/;/g) || []).length >= (sample.match(/,/g) || []).length ? ';' : ',';
-      const rows = parseCsvLines(text, delimiter);
-      if (rows.length < 2) {
-        csvStatusEl.textContent = 'Файл пустой или не содержит строк данных.';
-        return;
-      }
-
-      const headers = rows[0].map((h) => normalizeText(h));
-      const findCol = (aliases) => headers.findIndex((h) => aliases.includes(h));
-
-      const colAddr = findCol(['address', 'адрес', 'местоположение', 'адрес зппп']);
-      const colLat = findCol(['lat', 'latitude', 'широта', 'y']);
-      const colLon = findCol(['lon', 'lng', 'longitude', 'долгота', 'x']);
-      const colType = findCol(['type', 'тип', 'тип зппп', 'вид']);
-      const colPart = findCol(['districtpart', 'микрорайон', 'часть района', 'мо']);
-      const colCap = findCol(['capacity', 'вместимость', 'мест']);
-      const colNote = findCol(['note', 'примечание', 'комментарий', 'ориентир']);
-      const colId = findCol(['id', 'номер', 'код', '№']);
-
-      if (colAddr === -1 || colLat === -1 || colLon === -1) {
-        csvStatusEl.textContent = 'Нужны колонки адреса и координат (например: адрес;широта;долгота).';
-        return;
-      }
-
-      const loaded = [];
-      let skipped = 0;
-      for (let i = 1; i < rows.length; i += 1) {
-        const r = rows[i];
-        const address = (r[colAddr] || '').trim();
-        const lat = Number.parseFloat((r[colLat] || '').replace(',', '.'));
-        const lon = Number.parseFloat((r[colLon] || '').replace(',', '.'));
-        if (!address || !Number.isFinite(lat) || !Number.isFinite(lon)) {
-          skipped += 1;
-          continue;
-        }
-        const [tCode, tLabel] = detectTypeFromCsv(colType >= 0 ? r[colType] : '');
-        const capRaw = colCap >= 0 ? (r[colCap] || '').replace(/[^\d]/g, '') : '';
-        loaded.push({
-          id: colId >= 0 && r[colId] ? r[colId] : `CSV-${loaded.length + 1}`,
-          address,
-          districtPart: colPart >= 0 && r[colPart] ? r[colPart] : 'Красносельский район',
-          type: tCode,
-          typeLabel: tLabel,
-          capacity: capRaw ? Number.parseInt(capRaw, 10) : null,
-          note: colNote >= 0 ? r[colNote] || '' : '',
-          lat,
-          lon,
-          isDemo: false,
-        });
-      }
-
-      if (loaded.length === 0) {
-        csvStatusEl.textContent = 'Не удалось загрузить ни одной строки с корректными координатами.';
-        return;
-      }
-
-      activeShelters = loaded;
-      routeCache.clear();
-      renderShelterMarkers();
-      if (currentOrigin) {
-        recomputeNearest();
-      } else {
-        const groupBounds = L.featureGroup(Array.from(markerById.values())).getBounds();
-        if (groupBounds.isValid()) {
-          map.fitBounds(groupBounds, { padding: [30, 30] });
-        }
-      }
-
-      btnResetDemo.hidden = false;
-      csvStatusEl.textContent = `Загружено точек: ${loaded.length}${skipped ? ` (пропущено строк без координат: ${skipped})` : ''}.`;
-      showToast(`Загружено точек из CSV: ${loaded.length}`);
-    } catch (err) {
-      csvStatusEl.textContent = `Ошибка чтения файла: ${err.message}`;
-    } finally {
-      csvFileInput.value = '';
-    }
-  });
-
-  btnResetDemo.addEventListener('click', () => {
-    activeShelters = baseShelters.slice();
-    routeCache.clear();
-    renderShelterMarkers();
-    if (currentOrigin) {
-      recomputeNearest();
-    }
-    btnResetDemo.hidden = true;
-    csvStatusEl.textContent = 'Возвращены данные плана.';
-  });
 
   // Data loading (HTTPS fetch with file:// global fallback)
   async function loadJsonWithFallback(url, fallbackGlobal) {

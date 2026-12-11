@@ -1,8 +1,8 @@
 'use strict';
 
-const APP_CACHE = 'zppp-map-app-v5';
-const DATA_CACHE = 'zppp-map-data-v5';
-const TILE_CACHE = 'zppp-map-tiles-v5';
+const APP_CACHE = 'zppp-map-app-v6';
+const DATA_CACHE = 'zppp-map-data-v6';
+const TILE_CACHE = 'zppp-map-tiles-v6';
 const MAX_TILE_ENTRIES = 250;
 
 const APP_SHELL_ASSETS = [

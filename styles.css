@@ -99,8 +99,8 @@ body {
   width: 44px;
   object-fit: contain;
   border-radius: 50%;
-  background: #ffffff;
-  padding: 1px;
+  background: transparent;
+  padding: 0;
   box-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
   display: block;
 }
@@ -203,18 +203,6 @@ body {
   font-size: 12px;
 }
 
-.demo-banner {
-  margin-bottom: 8px;
-  padding: 8px 10px;
-  border-radius: 8px;
-  background: var(--demo-bg);
-  border: 1px solid var(--demo-border);
-  color: var(--demo-text);
-  font-size: 12px;
-  line-height: 1.35;
-}
-
-.link-inline-btn,
 .inline-link {
   border: none;
   background: none;
@@ -1147,38 +1135,19 @@ dialog::backdrop {
   font-size: 13px;
 }
 
-.csv-controls {
+.glossary-list {
   display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 8px;
+  flex-direction: column;
+  gap: 6px;
 }
 
-.file-label {
-  display: inline-flex;
-  align-items: center;
-  height: 34px;
-  padding: 0 12px;
-  border-radius: 8px;
-  background: var(--primary);
-  color: #ffffff;
-  font-size: 13px;
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.file-label input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.csv-status {
-  margin: 8px 0 0;
-  font-size: 12px;
-  color: var(--text);
+.glossary-dot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  vertical-align: middle;
+  margin-right: 4px;
 }
 
 .dialog-footer {

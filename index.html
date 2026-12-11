@@ -21,7 +21,7 @@
         <div class="brand-bar">
           <div class="brand-left">
             <div id="org-logo-slot" class="org-logo-slot">
-              <img src="assets/org-logo.png" alt="Чистый Петербург — Красносельский район" width="44" height="44" />
+              <img src="assets/org-logo.png" alt="Эмблема Администрации Красносельского района Санкт-Петербурга" width="44" height="44" />
             </div>
             <div class="brand-titles">
               <p class="eyebrow">Санкт-Петербург • OpenStreetMap</p>
@@ -34,8 +34,8 @@
             class="icon-btn"
             command="show-modal"
             commandfor="info-dialog"
-            aria-label="Справка и загрузка своего CSV"
-            title="Справка и загрузка своего CSV"
+            aria-label="О карте и расшифровка обозначений"
+            title="О карте и расшифровка обозначений"
           >
             <span aria-hidden="true">ℹ</span>
           </button>
@@ -59,11 +59,6 @@
 
           <div id="offline-banner" class="offline-banner" hidden>
             <strong>Офлайн-режим:</strong> поиск адресов и список укрытий работают без интернета.
-          </div>
-
-          <div id="demo-banner" class="demo-banner" hidden>
-            <strong>Демо-режим:</strong> показаны тестовые точки. Загрузите свой реестр через
-            <button type="button" class="link-inline-btn" id="btn-open-csv-inline">кнопку «О карте / CSV»</button>.
           </div>
 
           <form id="address-form" class="search-form" novalidate>
@@ -104,7 +99,7 @@
               command="show-modal"
               commandfor="info-dialog"
             >
-              О карте / CSV
+              О карте
             </button>
           </div>
 
@@ -209,7 +204,7 @@
 
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
 
-  <!-- Справка и загрузка CSV -->
+  <!-- О карте и расшифровка обозначений -->
   <dialog id="info-dialog" closedby="any" aria-labelledby="info-dialog-title">
     <div class="dialog-inner">
       <div class="dialog-header">
@@ -221,25 +216,30 @@
 
       <div class="dialog-body">
         <section class="dialog-block">
-          <h2>Как пользоваться картой</h2>
-          <ul>
-            <li>Иконки на карте разделены по <strong>типу ЗС ГО и группе ЗППП</strong>: Убежища (щит), ПРУ (щит со знаком защиты), Паркинги («P»), Подвалы МКД (дом с укрытием).</li>
-            <li>Клик по укрытию открывает полную карточку: номер по плану, инвентарный номер, входы, встроенные сооружения, вместимость и закреплённые дома.</li>
-            <li>Кнопка <strong>«Мой дом»</strong> запоминает ваш адрес в браузере, а <strong>«Памятка / QR»</strong> формирует лист для печати на подъезд.</li>
-            <li>Приложение работает <strong>офлайн</strong> как PWA: список укрытий и поиск адресов сохраняются в кэше телефона.</li>
+          <h2>Расшифровка сокращений и обозначений</h2>
+          <ul class="glossary-list">
+            <li><strong>ЗС ГО</strong> — Защитные сооружения гражданской обороны (специальные капитальные инженерные сооружения повышенной защиты).</li>
+            <li><strong>ЗППП</strong> — Заглублённые помещения и другие сооружения подземного пространства (подвалы МКД, подземные паркинги и цокольные этажи, приспособленные для временного укрытия населения).</li>
+            <li><i class="glossary-dot dot-shelter" aria-hidden="true"></i> <strong>Убежище (щит)</strong> — капитальное защитное сооружение ГО с наивысшей степенью защиты.</li>
+            <li><i class="glossary-dot dot-pru" aria-hidden="true"></i> <strong>ПРУ (щит со знаком защиты)</strong> — Противорадиационное укрытие (ЗС ГО).</li>
+            <li><i class="glossary-dot dot-g2p" aria-hidden="true"></i> <strong>2 группа — Паркинг («P»)</strong> — заглублённые подземные паркинги 2-й группы с повышенной вместимостью и защитными свойствами.</li>
+            <li><i class="glossary-dot dot-g2b" aria-hidden="true"></i> <strong>2 группа — Подвал (дом)</strong> — заглублённые подвальные помещения 2-й группы повышенной вместимости.</li>
+            <li><i class="glossary-dot dot-g3p" aria-hidden="true"></i> <strong>3 группа — Паркинг («P»)</strong> — подземные паркинги 3-й группы (обычно при жилых комплексах).</li>
+            <li><i class="glossary-dot dot-g3b" aria-hidden="true"></i> <strong>3 группа — Подвал (дом)</strong> — подвалы многоквартирных жилых домов (МКД) шаговой доступности.</li>
+            <li><strong>Кластер (круг с цифрой)</strong> — несколько укрытий рядом; нажмите на круг, чтобы приблизить карту и увидеть каждый объект отдельно.</li>
+            <li><strong>«Закреплено по плану»</strong> — укрытие, за которым ваш дом официально закреплён в районном плане укрытия населения.</li>
+            <li><strong>Инв. №</strong> — учётный инвентарный номер ЗС ГО; <strong>Вместимость</strong> — расчётное количество укрываемых человек; <strong>«В том числе»</strong> — встроенные ЗС ГО по тому же адресу.</li>
           </ul>
         </section>
 
         <section class="dialog-block">
-          <h2>Быстрая проверка своего CSV-файла в браузере</h2>
-          <div class="csv-controls">
-            <label for="csv-file-input" class="file-label">
-              <span>Выбрать CSV-файл</span>
-              <input id="csv-file-input" type="file" accept=".csv,text/csv" />
-            </label>
-            <button type="button" id="btn-reset-demo" class="btn-secondary" hidden>Вернуть данные плана</button>
-          </div>
-          <p id="csv-status" class="csv-status" role="status"></p>
+          <h2>Как пользоваться картой</h2>
+          <ul>
+            <li>Введите ваш адрес в поиск или нажмите на любую точку карты — список автоматически покажет <strong>5 ближайших укрытий</strong> и пешеходный маршрут.</li>
+            <li>Кнопка <strong>«🚨 Ближайшее сейчас»</strong> определяет ваше местоположение в один клик и сразу показывает ближайший объект (при сбое или помехах GPS предложит сохранённый дом или ввод вручную).</li>
+            <li>Кнопка <strong>«Мой дом»</strong> запоминает ваш адрес в браузере, а <strong>«Памятка / QR»</strong> формирует лист для печати на подъезд.</li>
+            <li>Приложение работает <strong>офлайн</strong> как PWA: карта укрытий, памятка МЧС и поиск адресов района сохраняются в кэше устройства.</li>
+          </ul>
         </section>
       </div>
 
@@ -277,6 +277,7 @@
           <ul class="author-facts">
             <li><strong>Охват базы:</strong> 761 укрытие и 15 680+ адресов района</li>
             <li><strong>Возможности:</strong> поиск ближайших 5 укрытий, пешие маршруты, переходы в Яндекс.Карты и 2ГИС, печатные QR-памятки и офлайн-режим</li>
+            <li><strong>Контакты для связи и предложений:</strong> <a class="inline-link" href="mailto:klemanso@mail.ru">klemanso@mail.ru</a></li>
           </ul>
           <p class="muted-note">
             <strong>© 2026 Александр Малышев. Все права защищены.</strong> Копирование, распространение и перепубликация материалов проекта без согласия автора запрещены.
