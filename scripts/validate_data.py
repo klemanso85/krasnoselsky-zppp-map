@@ -30,6 +30,7 @@ REQUIRED_FILES = [
     "assets/favicon.svg",
     "assets/icon-192.png",
     "assets/icon-512.png",
+    "assets/org-logo.png",
     "vendor/leaflet/leaflet.js",
     "vendor/leaflet/leaflet.css",
     "vendor/leaflet/images/marker-icon.png",

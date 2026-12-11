@@ -1,8 +1,8 @@
 'use strict';
 
-const APP_CACHE = 'zppp-map-app-v4';
-const DATA_CACHE = 'zppp-map-data-v4';
-const TILE_CACHE = 'zppp-map-tiles-v4';
+const APP_CACHE = 'zppp-map-app-v5';
+const DATA_CACHE = 'zppp-map-data-v5';
+const TILE_CACHE = 'zppp-map-tiles-v5';
 const MAX_TILE_ENTRIES = 250;
 
 const APP_SHELL_ASSETS = [
@@ -14,6 +14,7 @@ const APP_SHELL_ASSETS = [
   './assets/favicon.svg',
   './assets/icon-192.png',
   './assets/icon-512.png',
+  './assets/org-logo.png',
   './vendor/leaflet/leaflet.css',
   './vendor/leaflet/leaflet.js',
   './vendor/leaflet/images/marker-icon.png',
