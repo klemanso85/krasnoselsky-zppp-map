@@ -63,10 +63,9 @@
       '<path d="M8 5h5.2a4.6 4.6 0 0 1 0 9.2H10.8V19H8V5zm2.8 2.6v4h2.3a2 2 0 1 0 0-4h-2.3z"/>' +
       '</svg>',
     basement:
-      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
-      '<path d="M3 10.5L12 4l9 6.5"/>' +
-      '<path d="M6.5 11v7.5h11V11"/>' +
-      '<path d="M12 10.5v5.5m0 0l-2.2-2.2M12 16l2.2-2.2"/>' +
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+      '<path d="M3 10h5v4h5v4h7"/>' +
+      '<path d="M11 4.5l7.5 7.5M18.5 7.2V12h-4.8"/>' +
       '</svg>',
   };
 
